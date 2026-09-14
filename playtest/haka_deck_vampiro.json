@@ -1,0 +1,3157 @@
+﻿[
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "Se houver Noite em qualquer campo, seu oponente perde 2 pontos de vida.\u003cbr\u003eDepois, descarte essa carta.\u003cbr\u003e\u003cbr\u003eEsse efeito pode ser anulado.",
+        "type":  "Efeito de ativação",
+        "turns":  null,
+        "number":  "26",
+        "updatedField":  null,
+        "where_to_find":  "Deck Precon Eras Místicas",
+        "class":  "",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/e094d59e5_Fome_eterna_thumb.webp",
+        "level":  "",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  null,
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  null,
+                                                "id":  "fome_eterna_noite",
+                                                "type":  "activated_ability",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  "any",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  null,
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  "Noite",
+                                                                       "message":  "Para ativar essa carta é necessário ter um Terreno/Noite em um dos campos",
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  null,
+                                                                    "field":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "direct_attack_fixed",
+                                                                    "message":  null,
+                                                                    "value":  2.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "opponent_player",
+                                                               "filters":  null
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://ethertcgoficial.vercel.app/assets/fome-eterna-deck-COAxaqXx.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "",
+        "revisao":  "Finalizada",
+        "special":  "",
+        "power_life":  "",
+        "image_processing_error":  null,
+        "evolution_line":  "",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/f66327f60_Fome_eterna.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "",
+        "name":  "Fome eterna",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac827",
+        "created_date":  "2025-11-30T03:31:11.902000",
+        "updated_date":  "2026-08-28T03:59:57.161000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "Se houver Noite em qualquer campo, seu oponente perde 2 pontos de vida.\u003cbr\u003eDepois, descarte essa carta.\u003cbr\u003e\u003cbr\u003eEsse efeito pode ser anulado.",
+        "type":  "Efeito de ativação",
+        "turns":  null,
+        "number":  "26",
+        "updatedField":  null,
+        "where_to_find":  "Deck Precon Eras Místicas",
+        "class":  "",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/e094d59e5_Fome_eterna_thumb.webp",
+        "level":  "",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  null,
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  null,
+                                                "id":  "fome_eterna_noite",
+                                                "type":  "activated_ability",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  "any",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  null,
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  "Noite",
+                                                                       "message":  "Para ativar essa carta é necessário ter um Terreno/Noite em um dos campos",
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  null,
+                                                                    "field":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "direct_attack_fixed",
+                                                                    "message":  null,
+                                                                    "value":  2.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "opponent_player",
+                                                               "filters":  null
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://ethertcgoficial.vercel.app/assets/fome-eterna-deck-COAxaqXx.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "",
+        "revisao":  "Finalizada",
+        "special":  "",
+        "power_life":  "",
+        "image_processing_error":  null,
+        "evolution_line":  "",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/f66327f60_Fome_eterna.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "",
+        "name":  "Fome eterna",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac827",
+        "created_date":  "2025-11-30T03:31:11.902000",
+        "updated_date":  "2026-08-28T03:59:57.161000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Pilha",
+        "turns":  null,
+        "number":  "002",
+        "updatedField":  null,
+        "where_to_find":  "Pacote de Totens",
+        "class":  "",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/8c39440e2_Sangue_thumb.webp",
+        "level":  "",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/4bf5fd725_346eb26f3_250x-TTSangue-OK.jpg",
+        "evolution_data":  null,
+        "collection":  "Cartas Externas",
+        "evolution":  "",
+        "revisao":  null,
+        "special":  "",
+        "power_life":  "",
+        "image_processing_error":  null,
+        "evolution_line":  "",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/1bc3c3998_Sangue.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "",
+        "name":  "Sangue",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "69c199e0a1a87ab887591233",
+        "created_date":  "2026-03-23T19:52:00.734000",
+        "updated_date":  "2026-07-16T18:01:46.491000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Pilha",
+        "turns":  null,
+        "number":  "002",
+        "updatedField":  null,
+        "where_to_find":  "Pacote de Totens",
+        "class":  "",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/8c39440e2_Sangue_thumb.webp",
+        "level":  "",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/4bf5fd725_346eb26f3_250x-TTSangue-OK.jpg",
+        "evolution_data":  null,
+        "collection":  "Cartas Externas",
+        "evolution":  "",
+        "revisao":  null,
+        "special":  "",
+        "power_life":  "",
+        "image_processing_error":  null,
+        "evolution_line":  "",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/1bc3c3998_Sangue.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "",
+        "name":  "Sangue",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "69c199e0a1a87ab887591233",
+        "created_date":  "2026-03-23T19:52:00.734000",
+        "updated_date":  "2026-07-16T18:01:46.491000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Pilha",
+        "turns":  null,
+        "number":  "002",
+        "updatedField":  null,
+        "where_to_find":  "Pacote de Totens",
+        "class":  "",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/8c39440e2_Sangue_thumb.webp",
+        "level":  "",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/4bf5fd725_346eb26f3_250x-TTSangue-OK.jpg",
+        "evolution_data":  null,
+        "collection":  "Cartas Externas",
+        "evolution":  "",
+        "revisao":  null,
+        "special":  "",
+        "power_life":  "",
+        "image_processing_error":  null,
+        "evolution_line":  "",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/1bc3c3998_Sangue.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "",
+        "name":  "Sangue",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "69c199e0a1a87ab887591233",
+        "created_date":  "2026-03-23T19:52:00.734000",
+        "updated_date":  "2026-07-16T18:01:46.491000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Pilha",
+        "turns":  null,
+        "number":  "002",
+        "updatedField":  null,
+        "where_to_find":  "Pacote de Totens",
+        "class":  "",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/8c39440e2_Sangue_thumb.webp",
+        "level":  "",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/4bf5fd725_346eb26f3_250x-TTSangue-OK.jpg",
+        "evolution_data":  null,
+        "collection":  "Cartas Externas",
+        "evolution":  "",
+        "revisao":  null,
+        "special":  "",
+        "power_life":  "",
+        "image_processing_error":  null,
+        "evolution_line":  "",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/1bc3c3998_Sangue.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "",
+        "name":  "Sangue",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "69c199e0a1a87ab887591233",
+        "created_date":  "2026-03-23T19:52:00.734000",
+        "updated_date":  "2026-07-16T18:01:46.491000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "No seu turno os seus Vampiros ganham +2.\u003cbr\u003eDepois, descarte essa carta.\u003cbr\u003e\u003cbr\u003eEsse efeito pode ser anulado.",
+        "type":  "Efeito de ativação",
+        "turns":  null,
+        "number":  "25",
+        "updatedField":  null,
+        "where_to_find":  "Deck Precon Eras Místicas",
+        "class":  "",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/dbea1e246_Noite_sem_Fim_thumb.webp",
+        "level":  "",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  {
+                                                                 "activation_restriction":  "own_turn_only"
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  null,
+                                                "id":  "noite_sem_fim_vampiros",
+                                                "type":  "activated_ability",
+                                                "conditions":  [
+
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  "persistent",
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "field":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  2.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "friendly_creatures",
+                                                               "filters":  {
+                                                                               "class":  "Vampiro"
+                                                                           }
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://ethertcgoficial.vercel.app/assets/noite-sem-fim-deck-Dd8TubJQ.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "",
+        "revisao":  "Finalizada",
+        "special":  "",
+        "power_life":  "",
+        "image_processing_error":  null,
+        "evolution_line":  "",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/a8fd067ca_Noite_sem_Fim.webp",
+        "additional_info":  "Ative no seu turno para os seus Vampiros ganharem +2 permanentemente.\u003cbr\u003eEsse efeito pode ser anulado",
+        "lastUpdatedWhen":  null,
+        "effect":  "",
+        "name":  "Noite sem Fim",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac828",
+        "created_date":  "2025-11-30T03:31:11.902000",
+        "updated_date":  "2026-08-28T03:43:12.904000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "No seu turno os seus Vampiros ganham +2.\u003cbr\u003eDepois, descarte essa carta.\u003cbr\u003e\u003cbr\u003eEsse efeito pode ser anulado.",
+        "type":  "Efeito de ativação",
+        "turns":  null,
+        "number":  "25",
+        "updatedField":  null,
+        "where_to_find":  "Deck Precon Eras Místicas",
+        "class":  "",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/dbea1e246_Noite_sem_Fim_thumb.webp",
+        "level":  "",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  {
+                                                                 "activation_restriction":  "own_turn_only"
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  null,
+                                                "id":  "noite_sem_fim_vampiros",
+                                                "type":  "activated_ability",
+                                                "conditions":  [
+
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  "persistent",
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "field":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  2.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "friendly_creatures",
+                                                               "filters":  {
+                                                                               "class":  "Vampiro"
+                                                                           }
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://ethertcgoficial.vercel.app/assets/noite-sem-fim-deck-Dd8TubJQ.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "",
+        "revisao":  "Finalizada",
+        "special":  "",
+        "power_life":  "",
+        "image_processing_error":  null,
+        "evolution_line":  "",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/a8fd067ca_Noite_sem_Fim.webp",
+        "additional_info":  "Ative no seu turno para os seus Vampiros ganharem +2 permanentemente.\u003cbr\u003eEsse efeito pode ser anulado",
+        "lastUpdatedWhen":  null,
+        "effect":  "",
+        "name":  "Noite sem Fim",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac828",
+        "created_date":  "2025-11-30T03:31:11.902000",
+        "updated_date":  "2026-08-28T03:43:12.904000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "Se houver Noite em qualquer campo, crie 2 Pilha Sangue.\u003cbr\u003eDepois, descarte essa carta.\u003cbr\u003e\u003cbr\u003eEsse efeito pode ser anulado.",
+        "type":  "Efeito de ativação",
+        "turns":  null,
+        "number":  "24",
+        "updatedField":  null,
+        "where_to_find":  "Deck Precon Eras Místicas",
+        "class":  "",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/51cce4645_Banho_de_Sangue_thumb.webp",
+        "level":  "",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  null,
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  null,
+                                                "id":  "banho_sangue_noite",
+                                                "type":  "activated_ability",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  "any",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  null,
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  "Noite",
+                                                                       "message":  "Para ativar essa carta é necessário ter um Terreno/Noite em um dos campos",
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  null,
+                                                                    "field":  null,
+                                                                    "count":  2.0,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "summon_token",
+                                                                    "message":  null,
+                                                                    "value":  null,
+                                                                    "card_id":  "692bba7f0d78f8c124fac887",
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  null
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://ethertcgoficial.vercel.app/assets/banho-de-sangue-deck-CHL_vjS2.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "",
+        "revisao":  "Finalizada",
+        "special":  "",
+        "power_life":  "",
+        "image_processing_error":  null,
+        "evolution_line":  "",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/22a3f9f65_Banho_de_Sangue.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "",
+        "name":  "Banho de Sangue",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac7dc",
+        "created_date":  "2025-11-30T03:31:11.902000",
+        "updated_date":  "2026-08-28T04:03:47.158000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "Cure 2 pontos de vida para cada Vampiro que você controlar no seu campo.\u003cbr\u003eDepois, descarte essa carta.\u003cbr\u003eO efeito de ativação desta carta não pode ser anulado.",
+        "type":  "Efeito de ativação",
+        "turns":  null,
+        "number":  "64",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "",
+        "creation":  null,
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/20384d7b2_Banquete_Carmesim_thumb.webp",
+        "level":  "",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/4c71a7d93_Banquetecarmesin.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "",
+        "revisao":  null,
+        "special":  "",
+        "power_life":  "",
+        "image_processing_error":  null,
+        "evolution_line":  "",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/23422d08c_Banquete_Carmesim.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "",
+        "name":  "Banquete Carmesim",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac890",
+        "created_date":  "2025-11-30T03:31:11.904000",
+        "updated_date":  "2026-07-16T18:17:53.418000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "Ganhe Noite no seu campo.\u003cbr\u003eVampiros recebem +1 enquanto este Terreno estiver no seu campo.\u003cbr\u003e\u003cbr\u003eColoque essa carta no seu campo ou no do oponente.",
+        "type":  "Terreno/Noite",
+        "turns":  null,
+        "number":  "73",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "",
+        "creation":  null,
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/67918d3f9_Castelo_Not_vago_thumb.webp",
+        "level":  "",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/64ad99536_CasteloNotivago4.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "",
+        "revisao":  null,
+        "special":  "",
+        "power_life":  "",
+        "image_processing_error":  null,
+        "evolution_line":  "",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/352f5fa20_Castelo_Not_vago.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "",
+        "name":  "Castelo Notívago",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac893",
+        "created_date":  "2025-11-30T03:31:11.904000",
+        "updated_date":  "2026-07-16T18:16:26.482000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "Ganhe Noite no seu campo.\u003cbr\u003eVampiros recebem +1 enquanto este Terreno estiver no seu campo.\u003cbr\u003e\u003cbr\u003eColoque essa carta no seu campo ou no do oponente.",
+        "type":  "Terreno/Noite",
+        "turns":  null,
+        "number":  "22",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/4853eebc8_Castelo_de__bano_thumb.webp",
+        "level":  "",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  null,
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  null,
+                                                "id":  "castelo_ebano_aura",
+                                                "type":  "aura",
+                                                "conditions":  [
+
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "field":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "friendly_creatures",
+                                                               "filters":  {
+                                                                               "class":  "Vampiro"
+                                                                           }
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://ethertcgoficial.vercel.app/assets/castelo-de-ebano-deck-BDXzJ2a2.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "",
+        "revisao":  null,
+        "special":  "",
+        "power_life":  "",
+        "image_processing_error":  null,
+        "evolution_line":  "",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/74e889167_Castelo_de__bano.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "",
+        "name":  "Castelo de Ébano",
+        "rarity":  "Texturizada",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "69716b4d0fbf4f7600b274a0",
+        "created_date":  "2026-01-22T00:11:57.579000",
+        "updated_date":  "2026-08-28T04:11:35.138000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "Coloque a Criança Rubra da sua mão no seu campo para comprar uma carta.\u003cbr\u003e\u003cbr\u003eEsse efeito pode ser anulado.",
+        "type":  "Efeito de ativação",
+        "turns":  null,
+        "number":  "27",
+        "updatedField":  "Descrição",
+        "where_to_find":  "Deck Precon Eras Místicas",
+        "class":  "",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/5146239a7_Convoca__o_Rubra_thumb.webp",
+        "level":  "",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  null,
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  null,
+                                                "id":  "convocacao_rubra_invocar",
+                                                "type":  "activated_ability",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  null,
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  "Criança Rubra",
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_hand",
+                                                                       "card_type":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  null,
+                                                                    "field":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  "Criança Rubra",
+                                                                    "from":  null,
+                                                                    "type":  "place_card_from_hand_to_field",
+                                                                    "message":  null,
+                                                                    "value":  null,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                },
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  null,
+                                                                    "field":  null,
+                                                                    "count":  1.0,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "draw_card",
+                                                                    "message":  null,
+                                                                    "value":  null,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  null
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://ethertcgoficial.vercel.app/assets/convocacao-rubra-deck-DGjMNBYY.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "",
+        "revisao":  "Finalizada",
+        "special":  "",
+        "power_life":  "",
+        "image_processing_error":  null,
+        "evolution_line":  "",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/11854205e_Convoca__o_Rubra.webp",
+        "additional_info":  "Texto corrigido: Colocar uma Criança Rubra no campo é pré-condição para comprar uma carta.",
+        "lastUpdatedWhen":  "2026-06-05",
+        "effect":  "",
+        "name":  "Convocação Rubra",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac813",
+        "created_date":  "2025-11-30T03:31:11.902000",
+        "updated_date":  "2026-08-28T03:53:17.824000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2026",
+        "description":  "Descarte todos os Vampiros NV2 e NV3 do seu baralho, depois embarelhe e compre 1 carta.\u003cbr\u003eEsse efeito não pode ser anulado.",
+        "type":  "Efeito de ativação",
+        "turns":  null,
+        "number":  "496",
+        "updatedField":  "Carta nova",
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/de3e5fddd_O__Ltimo_Suspiro_thumb.webp",
+        "level":  "",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/aeb6f1c49_OultimoSuspiro.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "",
+        "revisao":  "Finalizada",
+        "special":  "",
+        "power_life":  "",
+        "image_processing_error":  null,
+        "evolution_line":  "",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/03eaee24b_O__Ltimo_Suspiro.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  "2026-07-30",
+        "effect":  "",
+        "name":  "O Último Suspiro",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "6a18ddcafd1bfcfd0e0dab39",
+        "created_date":  "2026-05-29T00:28:58.378000",
+        "updated_date":  "2026-07-30T16:16:21.370000",
+        "created_by_id":  "6917c1854dc47878eb19971e",
+        "created_by":  "wellferreirasantos7@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2026",
+        "description":  "Descarte todos os Vampiros NV2 e NV3 do seu baralho, depois embarelhe e compre 1 carta.\u003cbr\u003eEsse efeito não pode ser anulado.",
+        "type":  "Efeito de ativação",
+        "turns":  null,
+        "number":  "496",
+        "updatedField":  "Carta nova",
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/de3e5fddd_O__Ltimo_Suspiro_thumb.webp",
+        "level":  "",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/aeb6f1c49_OultimoSuspiro.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "",
+        "revisao":  "Finalizada",
+        "special":  "",
+        "power_life":  "",
+        "image_processing_error":  null,
+        "evolution_line":  "",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/03eaee24b_O__Ltimo_Suspiro.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  "2026-07-30",
+        "effect":  "",
+        "name":  "O Último Suspiro",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "6a18ddcafd1bfcfd0e0dab39",
+        "created_date":  "2026-05-29T00:28:58.378000",
+        "updated_date":  "2026-07-30T16:16:21.370000",
+        "created_by_id":  "6917c1854dc47878eb19971e",
+        "created_by":  "wellferreirasantos7@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "Se houver Terreno Noite em qualquer campo, retorne 1 Vampiro do seu descarte para o seu campo ativo.\u003cbr\u003eEsse efeito pode ser anulado.\u003cbr\u003eEfeitos são colocados no descarte após a ativação.",
+        "type":  "Efeito de ativação",
+        "turns":  null,
+        "number":  "032",
+        "updatedField":  null,
+        "where_to_find":  "Playmat Suzana da Velvare (Carta Promo)",
+        "class":  "",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/c5749e931_O_Retorno_thumb.webp",
+        "level":  "",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/8723d11dc_7d145e77a_150x-Oretornorascunho.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "",
+        "revisao":  null,
+        "special":  "",
+        "power_life":  "",
+        "image_processing_error":  null,
+        "evolution_line":  "",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/a4dd992ae_O_Retorno.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "",
+        "name":  "O Retorno",
+        "rarity":  "Exclusiva",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "69c197a3e33680eec4030691",
+        "created_date":  "2026-03-23T19:42:27.357000",
+        "updated_date":  "2026-07-16T18:04:56.958000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "011",
+        "updatedField":  "Criação",
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Vampiro",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/84a2dd009_Kamilla__Dama_do_Fim_thumb.webp",
+        "level":  "NV3",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  {
+
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Especial",
+                                                "id":  "kamilla_especial_noite",
+                                                "type":  "on_play",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  "any",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  null,
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  "Noite",
+                                                                       "message":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  "persistent",
+                                                                    "max_count":  null,
+                                                                    "stat":  null,
+                                                                    "field":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "persistent_damage",
+                                                                    "message":  null,
+                                                                    "value":  3.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "opponent_creatures",
+                                                               "filters":  {
+
+                                                                           }
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  {
+
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Efeito",
+                                                "id":  "kamilla_efeito_celestiais",
+                                                "type":  "on_play",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  "any",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  "Celestiais",
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  null,
+                                                                       "message":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "field":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  -1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  {
+
+                                                                           }
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/40c807b24_KamillaDamadoFim2-OKjpg.jpeg",
+        "evolution_data":  {
+                               "conditions":  [
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  null,
+                                                      "field":  null,
+                                                      "card_name":  null,
+                                                      "countItself":  null,
+                                                      "from":  null,
+                                                      "type":  "survive_turns",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  4.0
+                                                  }
+                                              ],
+                               "actions":  [
+                                               {
+                                                   "duration":  null,
+                                                   "from":  "hand_or_field",
+                                                   "type":  "discard_all_type",
+                                                   "card_type":  "Criatura",
+                                                   "value":  null,
+                                                   "target":  "self"
+                                               }
+                                           ],
+                               "evolution_type":  "substitute",
+                               "condition_operator":  "AND"
+                           },
+        "collection":  "Eras Místicas",
+        "evolution":  "RENASCER: Permaneça por 4 turnos e cumpra as Condições* da Suzana II para trazer ela a vida.",
+        "revisao":  "Finalizada",
+        "special":  "Se houver Noite no seu campo, cause -3 a todas as criaturas do oponente.",
+        "power_life":  "2",
+        "image_processing_error":  null,
+        "evolution_line":  "Suzana II, A Matriarca",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/4228eebe2_Kamilla__Dama_do_Fim.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  "2026-06-12",
+        "effect":  "-1 com Celestiais no campo",
+        "name":  "Kamilla, Dama do Fim",
+        "rarity":  "Texturizada",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "698b56da27d5f87f08bf8bc3",
+        "created_date":  "2026-02-10T16:03:38.777000",
+        "updated_date":  "2026-08-29T04:43:05.070000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "011",
+        "updatedField":  "Criação",
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Vampiro",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/84a2dd009_Kamilla__Dama_do_Fim_thumb.webp",
+        "level":  "NV3",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  {
+
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Especial",
+                                                "id":  "kamilla_especial_noite",
+                                                "type":  "on_play",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  "any",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  null,
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  "Noite",
+                                                                       "message":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  "persistent",
+                                                                    "max_count":  null,
+                                                                    "stat":  null,
+                                                                    "field":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "persistent_damage",
+                                                                    "message":  null,
+                                                                    "value":  3.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "opponent_creatures",
+                                                               "filters":  {
+
+                                                                           }
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  {
+
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Efeito",
+                                                "id":  "kamilla_efeito_celestiais",
+                                                "type":  "on_play",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  "any",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  "Celestiais",
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  null,
+                                                                       "message":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "field":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  -1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  {
+
+                                                                           }
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/40c807b24_KamillaDamadoFim2-OKjpg.jpeg",
+        "evolution_data":  {
+                               "conditions":  [
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  null,
+                                                      "field":  null,
+                                                      "card_name":  null,
+                                                      "countItself":  null,
+                                                      "from":  null,
+                                                      "type":  "survive_turns",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  4.0
+                                                  }
+                                              ],
+                               "actions":  [
+                                               {
+                                                   "duration":  null,
+                                                   "from":  "hand_or_field",
+                                                   "type":  "discard_all_type",
+                                                   "card_type":  "Criatura",
+                                                   "value":  null,
+                                                   "target":  "self"
+                                               }
+                                           ],
+                               "evolution_type":  "substitute",
+                               "condition_operator":  "AND"
+                           },
+        "collection":  "Eras Místicas",
+        "evolution":  "RENASCER: Permaneça por 4 turnos e cumpra as Condições* da Suzana II para trazer ela a vida.",
+        "revisao":  "Finalizada",
+        "special":  "Se houver Noite no seu campo, cause -3 a todas as criaturas do oponente.",
+        "power_life":  "2",
+        "image_processing_error":  null,
+        "evolution_line":  "Suzana II, A Matriarca",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/4228eebe2_Kamilla__Dama_do_Fim.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  "2026-06-12",
+        "effect":  "-1 com Celestiais no campo",
+        "name":  "Kamilla, Dama do Fim",
+        "rarity":  "Texturizada",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "698b56da27d5f87f08bf8bc3",
+        "created_date":  "2026-02-10T16:03:38.777000",
+        "updated_date":  "2026-08-29T04:43:05.070000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "002",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Vampiro",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/5e098e0b3_Suzana_II__A_Matriarca_thumb.webp",
+        "level":  "NVE",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  {
+
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Especial",
+                                                "id":  "suzana_especial_dano_total",
+                                                "type":  "on_play",
+                                                "conditions":  [
+
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  null,
+                                                                    "field":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "direct_attack_from_creature",
+                                                                    "message":  null,
+                                                                    "value":  null,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "opponent_player",
+                                                               "filters":  {
+
+                                                                           }
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  {
+                                                                 "description":  "Suzana não pode bloquear ataques, apenas realizar ataques."
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Efeito Contínuo",
+                                                "id":  "suzana_cannot_block",
+                                                "type":  "cannot_block",
+                                                "conditions":  [
+
+                                                               ],
+                                                "actions":  [
+
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  {
+
+                                                                           }
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6912332dab8c933c5d5a16ad/abbd1af60_suzana.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "CONDIÇÕES: Tenha o NV3 em campo. Descarte todas as criaturas da sua mão e do seu campo para trazer Suzana II, de volta a vida.",
+        "revisao":  "Em validação",
+        "special":  "Ataque diretamente os pontos de vida do seu oponente.\u003cbr\u003e\u003cbr\u003eSuzana, não pode bloquear ataques.",
+        "power_life":  "9",
+        "image_processing_error":  null,
+        "evolution_line":  "",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/5bdedfc6e_Suzana_II__A_Matriarca.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "",
+        "name":  "Suzana II, A Matriarca",
+        "rarity":  "Rara",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "698fa0213b1f2d4802c99894",
+        "created_date":  "2026-02-13T22:05:21.446000",
+        "updated_date":  "2026-08-28T03:33:30.946000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "54",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Vampiro",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/ad4f0396b_Selene__a_Dama_Carmesim_thumb.webp",
+        "level":  "NV3",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/ac2cdb45e_Selene-OK.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "RENASCER: Permaneça por 2 turnos e cumpra as Condições* da Suzana II, a Matriarca para trazer ela a vida.",
+        "revisao":  "Finalizada",
+        "special":  "Pague X pontos de vida e cause o total escolhido nos pontos de vida do oponente ou em uma carta.",
+        "power_life":  "2",
+        "image_processing_error":  null,
+        "evolution_line":  "Suzana II, a Matriarca",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/b7021bc6e_Selene__a_Dama_Carmesim.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "-1 com Celestiais no campo",
+        "name":  "Selene, a Dama Carmesim",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac854",
+        "created_date":  "2025-11-30T03:31:11.903000",
+        "updated_date":  "2026-07-16T18:01:15.182000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "10",
+        "updatedField":  "Especial",
+        "where_to_find":  "Deck Precon Eras Místicas",
+        "class":  "Vampiro",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/ae7abd8e5_Rastejante_Rubro_thumb.webp",
+        "level":  "NV2",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  {
+
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Especial",
+                                                "id":  "rastejante_rubro_especial_pilha_sangue",
+                                                "type":  "on_play",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  "friendly",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  "Sangue",
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  {
+
+                                                                           }
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  {
+
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Efeito",
+                                                "id":  "rastejante_rubro_debuff_celestiais",
+                                                "type":  "on_play",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  "any",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  "Celestiais",
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  -1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  {
+
+                                                                           }
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/ea16dbeca_360x-RastejanteRubro-Ok.jpg",
+        "evolution_data":  {
+                               "conditions":  [
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  null,
+                                                      "field":  null,
+                                                      "card_name":  null,
+                                                      "countItself":  null,
+                                                      "from":  null,
+                                                      "type":  "survive_turns",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  4.0
+                                                  }
+                                              ],
+                               "actions":  [
+
+                                           ],
+                               "evolution_type":  "substitute",
+                               "condition_operator":  "AND"
+                           },
+        "collection":  "Eras Místicas",
+        "evolution":  "SUBSTITUIR: Permaneça por 4 turnos, substitua e descarte essa carta.",
+        "revisao":  "Finalizada",
+        "special":  "+1 se houver Pilha Sangue no seu campo",
+        "power_life":  "2",
+        "image_processing_error":  null,
+        "evolution_line":  "Kamilla, Dama do Fim",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/a8a1bb08f_Rastejante_Rubro.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  "2026-06-06",
+        "effect":  "-1 com Celestiais no campo",
+        "name":  "Rastejante Rubro",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac81e",
+        "created_date":  "2025-11-30T03:31:11.902000",
+        "updated_date":  "2026-08-28T03:05:26.743000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "10",
+        "updatedField":  "Especial",
+        "where_to_find":  "Deck Precon Eras Místicas",
+        "class":  "Vampiro",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/ae7abd8e5_Rastejante_Rubro_thumb.webp",
+        "level":  "NV2",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  {
+
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Especial",
+                                                "id":  "rastejante_rubro_especial_pilha_sangue",
+                                                "type":  "on_play",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  "friendly",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  "Sangue",
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  {
+
+                                                                           }
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  {
+
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Efeito",
+                                                "id":  "rastejante_rubro_debuff_celestiais",
+                                                "type":  "on_play",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  "any",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  "Celestiais",
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  -1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  {
+
+                                                                           }
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/ea16dbeca_360x-RastejanteRubro-Ok.jpg",
+        "evolution_data":  {
+                               "conditions":  [
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  null,
+                                                      "field":  null,
+                                                      "card_name":  null,
+                                                      "countItself":  null,
+                                                      "from":  null,
+                                                      "type":  "survive_turns",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  4.0
+                                                  }
+                                              ],
+                               "actions":  [
+
+                                           ],
+                               "evolution_type":  "substitute",
+                               "condition_operator":  "AND"
+                           },
+        "collection":  "Eras Místicas",
+        "evolution":  "SUBSTITUIR: Permaneça por 4 turnos, substitua e descarte essa carta.",
+        "revisao":  "Finalizada",
+        "special":  "+1 se houver Pilha Sangue no seu campo",
+        "power_life":  "2",
+        "image_processing_error":  null,
+        "evolution_line":  "Kamilla, Dama do Fim",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/a8a1bb08f_Rastejante_Rubro.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  "2026-06-06",
+        "effect":  "-1 com Celestiais no campo",
+        "name":  "Rastejante Rubro",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac81e",
+        "created_date":  "2025-11-30T03:31:11.902000",
+        "updated_date":  "2026-08-28T03:05:26.743000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2026",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "454",
+        "updatedField":  "Onde Encontrar, Criação",
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Vampiro/Ocultos",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/5b5a11c50_Coveiro_De_Umbra_thumb.webp",
+        "level":  "NV2",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/21877ca1e_CoveirodeUmbra-OK.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "SUBSTITUIR: Permaneça por 2 turnos, substitua e descarte essa carta.",
+        "revisao":  "Em validação",
+        "special":  "Toda vez que uma criatura sua for para descarte, ganhe +1.",
+        "power_life":  "3",
+        "image_processing_error":  null,
+        "evolution_line":  "Malakar, Trono de Ossos",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/113346a9c_Coveiro_De_Umbra.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  "2026-04-24",
+        "effect":  "Se houver Noite em campo, envie uma criatura NV1 para o Éther",
+        "name":  "Coveiro De Umbra",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "6980eff90ebed89b1aaf773f",
+        "created_date":  "2026-02-02T18:42:01.186000",
+        "updated_date":  "2026-07-16T18:14:43.381000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2026",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "453",
+        "updatedField":  "Informações Adicionais",
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Vampiro",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/5b43ac4ce_Zumbi_de_Umbra_thumb.webp",
+        "level":  "NV1",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/55a5a3a37_360x-ZumbideUnbra-OK.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "SUBSTITUIR: Permaneça por 2 turnos, substitua e descarte essa carta.",
+        "revisao":  "Em validação",
+        "special":  "Toda vez, ao ser derrotado, retorne essa carta ao campo ativo com +1\nO total ganho é permanente, não resseta ao voltar.",
+        "power_life":  "1",
+        "image_processing_error":  null,
+        "evolution_line":  "Coveiro de Umbra",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/ba47eae4f_Zumbi_de_Umbra.webp",
+        "additional_info":  "Simulando uma partida:\n\nZumbi atacou e o oponente bloqueou com outra carta\nO Zumbi foi a zero (derrotado) e vai para o descarte\nNo turno do jogador, ele retorna com 2 de vida\nSe for derrotado novamente, no próximo turno retorna com 3 de vida\nImportante: \n* Sinergias, buffs de terrenos e efeitos de ativação não contam ao retornar - são momentâneos.\n* Se o Zumbi for derrotado por Pântano Sussurante, o Especial não é ativado.\n\nComo utilizar o Contador\nNo ARENA: Use o contador de turno - toda vez que ele retornar, coloque 1 contador.\n\nNo físico: Você pode:\n* Colocar um dado no descarte\n* Deixar a carta fora do descarte, ao lado\n\nÉ obrigatorio o uso de marcador para a carta não retornar com o valor indevido ",
+        "lastUpdatedWhen":  "2026-05-13",
+        "effect":  "-1 com Celestiais no campo",
+        "name":  "Zumbi de Umbra",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "697abb94ac2c33c59b980942",
+        "created_date":  "2026-01-29T01:44:52.759000",
+        "updated_date":  "2026-07-16T17:56:15.926000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2026",
+        "description":  "SUBSTITUIR: Permaneça por 2 turnos, substitua e descarte essa carta.",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "495",
+        "updatedField":  "Carta nova",
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Vampiro",
+        "creation":  null,
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/6c0052425_card_thumb.webp",
+        "level":  "NV1",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/9ed7e8d02_AprendizdeYra.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "Substituir - Nv2 Escarlate de Umbra",
+        "revisao":  "Finalizada",
+        "special":  "Suas criaturas ativas recebem -1.",
+        "power_life":  "4",
+        "image_processing_error":  null,
+        "evolution_line":  "Escarlate de Umbra",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/bf76274a1_card.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  "2026-07-18",
+        "effect":  "-1 com Celestiais no campo",
+        "name":  "Aprendiz De Yra",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "6a5add8124f9b4b61bee3fb9",
+        "created_date":  "2026-07-18T01:57:21.025000",
+        "updated_date":  "2026-07-18T01:57:21.025000",
+        "created_by_id":  "6917c1854dc47878eb19971e",
+        "created_by":  "wellferreirasantos7@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "49",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Vampiro",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/f3cb52222_Lacaio_Noct_vago_thumb.webp",
+        "level":  "NV1",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/395379e62_LacaioNoctivago-OK.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "SUBSTITUIR: Permaneça por 2 turnos, substitua e descarte essa carta.",
+        "revisao":  "Em validação",
+        "special":  "Se houver Noite no seu campo, seu oponente perde 1 de vida e a sua carta em Preparação recebe +1.",
+        "power_life":  "1",
+        "image_processing_error":  null,
+        "evolution_line":  "Vampiro Sicário",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/81e66c215_Lacaio_Noct_vago.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "-1 com Celestiais no campo",
+        "name":  "Lacaio Noctívago",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac7d2",
+        "created_date":  "2025-11-30T03:31:11.901000",
+        "updated_date":  "2026-07-16T18:08:47.809000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "52",
+        "updatedField":  "Especial",
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Vampiro",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/8f3b61974_Vampiro_Ca_ador_thumb.webp",
+        "level":  "NV1",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/d42d26cca_VampiroCaador-Ok.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "SUBSTITUIR: Permaneça por 2 turnos, substitua e descarte essa carta.",
+        "revisao":  "Em validação",
+        "special":  "Se houver Terreno Noite no seu campo, seu oponente perde 1 de vida para suas criaturas em Preparação receberem +1.",
+        "power_life":  "1",
+        "image_processing_error":  null,
+        "evolution_line":  "Vampiro Aristocrata",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/3a0916206_Vampiro_Ca_ador.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  "2026-06-12",
+        "effect":  "-1 com Celestiais no campo",
+        "name":  "Vampiro Caçador",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac817",
+        "created_date":  "2025-11-30T03:31:11.902000",
+        "updated_date":  "2026-07-16T17:57:53.159000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "9",
+        "updatedField":  null,
+        "where_to_find":  "Deck Precon Eras Místicas",
+        "class":  "Vampiro",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/337b6102c_Crian_a_Rubra_thumb.webp",
+        "level":  "NV1",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  {
+
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Especial",
+                                                "id":  "buff_sangue_oponente",
+                                                "type":  "on_play",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  "opponent",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  "Sangue",
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  2.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  {
+
+                                                                           }
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  {
+
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Efeito",
+                                                "id":  "debuff_celestiais",
+                                                "type":  "on_play",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  "any",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  "Celestiais",
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  -1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  {
+
+                                                                           }
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/4f0c30baa_crianca-rubra-deck-BVdhUU6-.jpg",
+        "evolution_data":  {
+                               "conditions":  [
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  null,
+                                                      "field":  null,
+                                                      "card_name":  null,
+                                                      "countItself":  null,
+                                                      "from":  null,
+                                                      "type":  "survive_turns",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  2.0
+                                                  }
+                                              ],
+                               "actions":  [
+
+                                           ],
+                               "evolution_type":  "substitute",
+                               "condition_operator":  "AND"
+                           },
+        "collection":  "Eras Místicas",
+        "evolution":  "SUBSTITUIR: Permaneça por 2 turnos, substitua e descarte essa carta.",
+        "revisao":  "Em validação",
+        "special":  "Se houver Sangue no campo do seu oponente esta carta ganha +2.",
+        "power_life":  "1",
+        "image_processing_error":  null,
+        "evolution_line":  "Rastejante Rubro",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/98162f6c3_Crian_a_Rubra.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "-1 com Celestiais no campo.",
+        "name":  "Criança Rubra",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac87a",
+        "created_date":  "2025-11-30T03:31:11.903000",
+        "updated_date":  "2026-08-28T02:46:38.649000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "9",
+        "updatedField":  null,
+        "where_to_find":  "Deck Precon Eras Místicas",
+        "class":  "Vampiro",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/337b6102c_Crian_a_Rubra_thumb.webp",
+        "level":  "NV1",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  {
+
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Especial",
+                                                "id":  "buff_sangue_oponente",
+                                                "type":  "on_play",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  "opponent",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  "Sangue",
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  2.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  {
+
+                                                                           }
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  {
+
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Efeito",
+                                                "id":  "debuff_celestiais",
+                                                "type":  "on_play",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  "any",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  "Celestiais",
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  -1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  {
+
+                                                                           }
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/4f0c30baa_crianca-rubra-deck-BVdhUU6-.jpg",
+        "evolution_data":  {
+                               "conditions":  [
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  null,
+                                                      "field":  null,
+                                                      "card_name":  null,
+                                                      "countItself":  null,
+                                                      "from":  null,
+                                                      "type":  "survive_turns",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  2.0
+                                                  }
+                                              ],
+                               "actions":  [
+
+                                           ],
+                               "evolution_type":  "substitute",
+                               "condition_operator":  "AND"
+                           },
+        "collection":  "Eras Místicas",
+        "evolution":  "SUBSTITUIR: Permaneça por 2 turnos, substitua e descarte essa carta.",
+        "revisao":  "Em validação",
+        "special":  "Se houver Sangue no campo do seu oponente esta carta ganha +2.",
+        "power_life":  "1",
+        "image_processing_error":  null,
+        "evolution_line":  "Rastejante Rubro",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/98162f6c3_Crian_a_Rubra.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "-1 com Celestiais no campo.",
+        "name":  "Criança Rubra",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac87a",
+        "created_date":  "2025-11-30T03:31:11.903000",
+        "updated_date":  "2026-08-28T02:46:38.649000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "9",
+        "updatedField":  null,
+        "where_to_find":  "Deck Precon Eras Místicas",
+        "class":  "Vampiro",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/337b6102c_Crian_a_Rubra_thumb.webp",
+        "level":  "NV1",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  {
+
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Especial",
+                                                "id":  "buff_sangue_oponente",
+                                                "type":  "on_play",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  "opponent",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  "Sangue",
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  2.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  {
+
+                                                                           }
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  {
+
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Efeito",
+                                                "id":  "debuff_celestiais",
+                                                "type":  "on_play",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  "any",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  "Celestiais",
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  -1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  {
+
+                                                                           }
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/4f0c30baa_crianca-rubra-deck-BVdhUU6-.jpg",
+        "evolution_data":  {
+                               "conditions":  [
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  null,
+                                                      "field":  null,
+                                                      "card_name":  null,
+                                                      "countItself":  null,
+                                                      "from":  null,
+                                                      "type":  "survive_turns",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  2.0
+                                                  }
+                                              ],
+                               "actions":  [
+
+                                           ],
+                               "evolution_type":  "substitute",
+                               "condition_operator":  "AND"
+                           },
+        "collection":  "Eras Místicas",
+        "evolution":  "SUBSTITUIR: Permaneça por 2 turnos, substitua e descarte essa carta.",
+        "revisao":  "Em validação",
+        "special":  "Se houver Sangue no campo do seu oponente esta carta ganha +2.",
+        "power_life":  "1",
+        "image_processing_error":  null,
+        "evolution_line":  "Rastejante Rubro",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/98162f6c3_Crian_a_Rubra.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "-1 com Celestiais no campo.",
+        "name":  "Criança Rubra",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac87a",
+        "created_date":  "2025-11-30T03:31:11.903000",
+        "updated_date":  "2026-08-28T02:46:38.649000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "16",
+        "updatedField":  "Especial",
+        "where_to_find":  "Deck Precon Eras Místicas",
+        "class":  "Vampiro",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/0030eaf72_Sacerdotisa_Rubra_thumb.webp",
+        "level":  "NV1",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  null,
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  null,
+                                                "id":  "sacerdotisa_rubra_pilha_sangue_prep",
+                                                "type":  "aura",
+                                                "conditions":  [
+
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "field":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  "Sangue",
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost_per_card_in_discard",
+                                                                    "message":  null,
+                                                                    "value":  1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "friendly_creatures",
+                                                               "filters":  null
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  null,
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  null,
+                                                "id":  "sacerdotisa_rubra_celestiais_debuff",
+                                                "type":  "aura",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  "Celestiais",
+                                                                       "field":  "any",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  null,
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  null,
+                                                                       "message":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "field":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  -1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  null
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/cd611d38e_sacerdotisa.jpg",
+        "evolution_data":  {
+                               "conditions":  [
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  null,
+                                                      "field":  null,
+                                                      "card_name":  null,
+                                                      "countItself":  null,
+                                                      "from":  null,
+                                                      "type":  "survive_turns",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  2.0
+                                                  }
+                                              ],
+                               "actions":  [
+
+                                           ],
+                               "evolution_type":  "substitute",
+                               "condition_operator":  "AND"
+                           },
+        "collection":  "Eras Místicas",
+        "evolution":  "SUBSTITUIR: Permaneça por 2 turnos, substitua e descarte essa carta.",
+        "revisao":  "Finalizada",
+        "special":  "Por cada Pilha Sangue no descarte, sua carta em preparação recebe +1.",
+        "power_life":  "1",
+        "image_processing_error":  null,
+        "evolution_line":  "Alta Classe Rubra",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/86f4ba3cf_Sacerdotisa_Rubra.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  "2026-06-06",
+        "effect":  "-1 com Celestiais no campo",
+        "name":  "Sacerdotisa Rubra",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac859",
+        "created_date":  "2025-11-30T03:31:11.903000",
+        "updated_date":  "2026-08-28T16:11:42.876000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "16",
+        "updatedField":  "Especial",
+        "where_to_find":  "Deck Precon Eras Místicas",
+        "class":  "Vampiro",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/0030eaf72_Sacerdotisa_Rubra_thumb.webp",
+        "level":  "NV1",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  null,
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  null,
+                                                "id":  "sacerdotisa_rubra_pilha_sangue_prep",
+                                                "type":  "aura",
+                                                "conditions":  [
+
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "field":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  "Sangue",
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost_per_card_in_discard",
+                                                                    "message":  null,
+                                                                    "value":  1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "friendly_creatures",
+                                                               "filters":  null
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  null,
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  null,
+                                                "id":  "sacerdotisa_rubra_celestiais_debuff",
+                                                "type":  "aura",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  "Celestiais",
+                                                                       "field":  "any",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  null,
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  null,
+                                                                       "message":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "field":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  -1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  null
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/cd611d38e_sacerdotisa.jpg",
+        "evolution_data":  {
+                               "conditions":  [
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  null,
+                                                      "field":  null,
+                                                      "card_name":  null,
+                                                      "countItself":  null,
+                                                      "from":  null,
+                                                      "type":  "survive_turns",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  2.0
+                                                  }
+                                              ],
+                               "actions":  [
+
+                                           ],
+                               "evolution_type":  "substitute",
+                               "condition_operator":  "AND"
+                           },
+        "collection":  "Eras Místicas",
+        "evolution":  "SUBSTITUIR: Permaneça por 2 turnos, substitua e descarte essa carta.",
+        "revisao":  "Finalizada",
+        "special":  "Por cada Pilha Sangue no descarte, sua carta em preparação recebe +1.",
+        "power_life":  "1",
+        "image_processing_error":  null,
+        "evolution_line":  "Alta Classe Rubra",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/86f4ba3cf_Sacerdotisa_Rubra.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  "2026-06-06",
+        "effect":  "-1 com Celestiais no campo",
+        "name":  "Sacerdotisa Rubra",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac859",
+        "created_date":  "2025-11-30T03:31:11.903000",
+        "updated_date":  "2026-08-28T16:11:42.876000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "16",
+        "updatedField":  "Especial",
+        "where_to_find":  "Deck Precon Eras Místicas",
+        "class":  "Vampiro",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/0030eaf72_Sacerdotisa_Rubra_thumb.webp",
+        "level":  "NV1",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  null,
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  null,
+                                                "id":  "sacerdotisa_rubra_pilha_sangue_prep",
+                                                "type":  "aura",
+                                                "conditions":  [
+
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "field":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  "Sangue",
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost_per_card_in_discard",
+                                                                    "message":  null,
+                                                                    "value":  1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "friendly_creatures",
+                                                               "filters":  null
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  null,
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  null,
+                                                "id":  "sacerdotisa_rubra_celestiais_debuff",
+                                                "type":  "aura",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  "Celestiais",
+                                                                       "field":  "any",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  null,
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  null,
+                                                                       "message":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "field":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  -1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  null
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/cd611d38e_sacerdotisa.jpg",
+        "evolution_data":  {
+                               "conditions":  [
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  null,
+                                                      "field":  null,
+                                                      "card_name":  null,
+                                                      "countItself":  null,
+                                                      "from":  null,
+                                                      "type":  "survive_turns",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  2.0
+                                                  }
+                                              ],
+                               "actions":  [
+
+                                           ],
+                               "evolution_type":  "substitute",
+                               "condition_operator":  "AND"
+                           },
+        "collection":  "Eras Místicas",
+        "evolution":  "SUBSTITUIR: Permaneça por 2 turnos, substitua e descarte essa carta.",
+        "revisao":  "Finalizada",
+        "special":  "Por cada Pilha Sangue no descarte, sua carta em preparação recebe +1.",
+        "power_life":  "1",
+        "image_processing_error":  null,
+        "evolution_line":  "Alta Classe Rubra",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/86f4ba3cf_Sacerdotisa_Rubra.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  "2026-06-06",
+        "effect":  "-1 com Celestiais no campo",
+        "name":  "Sacerdotisa Rubra",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac859",
+        "created_date":  "2025-11-30T03:31:11.903000",
+        "updated_date":  "2026-08-28T16:11:42.876000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "12",
+        "updatedField":  null,
+        "where_to_find":  "Deck Precon Eras Místicas",
+        "class":  "Vampiro",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/4f52ce154_Vassalo_de_Sangue_thumb.webp",
+        "level":  "NV1",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  {
+
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Especial",
+                                                "id":  "vassalo_sangue_especial",
+                                                "type":  "on_play",
+                                                "conditions":  [
+
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  -2.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                },
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  null,
+                                                                    "count":  2.0,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "discard_top_cards_from_opponent_deck",
+                                                                    "message":  null,
+                                                                    "value":  null,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  {
+
+                                                                           }
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  {
+
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Efeito",
+                                                "id":  "debuff_celestiais",
+                                                "type":  "on_play",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  "any",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  "Celestiais",
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  -1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  {
+
+                                                                           }
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/174d2c836_360xVassalodeSangue-OK.jpg",
+        "evolution_data":  {
+                               "conditions":  [
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  null,
+                                                      "field":  null,
+                                                      "card_name":  null,
+                                                      "countItself":  null,
+                                                      "from":  null,
+                                                      "type":  "survive_turns",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  2.0
+                                                  }
+                                              ],
+                               "actions":  [
+
+                                           ],
+                               "evolution_type":  "substitute",
+                               "condition_operator":  "AND"
+                           },
+        "collection":  "Eras Místicas",
+        "evolution":  "SUBSTITUIR: Permaneça por 2 turnos, substitua e descarte essa carta.",
+        "revisao":  "Finalizada",
+        "special":  "Cause -2 a essa carta e descarte as duas cartas do topo do baralho do seu oponente.",
+        "power_life":  "2",
+        "image_processing_error":  null,
+        "evolution_line":  "Sombrio do Banquete",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/9ac1a8fbc_Vassalo_de_Sangue.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "-1 com Celestiais no campo",
+        "name":  "Vassalo de Sangue",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac807",
+        "created_date":  "2025-11-30T03:31:11.902000",
+        "updated_date":  "2026-08-28T02:46:44.967000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "12",
+        "updatedField":  null,
+        "where_to_find":  "Deck Precon Eras Místicas",
+        "class":  "Vampiro",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/4f52ce154_Vassalo_de_Sangue_thumb.webp",
+        "level":  "NV1",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  {
+
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Especial",
+                                                "id":  "vassalo_sangue_especial",
+                                                "type":  "on_play",
+                                                "conditions":  [
+
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  -2.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                },
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  null,
+                                                                    "count":  2.0,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "discard_top_cards_from_opponent_deck",
+                                                                    "message":  null,
+                                                                    "value":  null,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  {
+
+                                                                           }
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  {
+
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Efeito",
+                                                "id":  "debuff_celestiais",
+                                                "type":  "on_play",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  "any",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  "Celestiais",
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  -1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  {
+
+                                                                           }
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/174d2c836_360xVassalodeSangue-OK.jpg",
+        "evolution_data":  {
+                               "conditions":  [
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  null,
+                                                      "field":  null,
+                                                      "card_name":  null,
+                                                      "countItself":  null,
+                                                      "from":  null,
+                                                      "type":  "survive_turns",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  2.0
+                                                  }
+                                              ],
+                               "actions":  [
+
+                                           ],
+                               "evolution_type":  "substitute",
+                               "condition_operator":  "AND"
+                           },
+        "collection":  "Eras Místicas",
+        "evolution":  "SUBSTITUIR: Permaneça por 2 turnos, substitua e descarte essa carta.",
+        "revisao":  "Finalizada",
+        "special":  "Cause -2 a essa carta e descarte as duas cartas do topo do baralho do seu oponente.",
+        "power_life":  "2",
+        "image_processing_error":  null,
+        "evolution_line":  "Sombrio do Banquete",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/9ac1a8fbc_Vassalo_de_Sangue.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "-1 com Celestiais no campo",
+        "name":  "Vassalo de Sangue",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac807",
+        "created_date":  "2025-11-30T03:31:11.902000",
+        "updated_date":  "2026-08-28T02:46:44.967000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "12",
+        "updatedField":  null,
+        "where_to_find":  "Deck Precon Eras Místicas",
+        "class":  "Vampiro",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/4f52ce154_Vassalo_de_Sangue_thumb.webp",
+        "level":  "NV1",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  {
+
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Especial",
+                                                "id":  "vassalo_sangue_especial",
+                                                "type":  "on_play",
+                                                "conditions":  [
+
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  -2.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                },
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  null,
+                                                                    "count":  2.0,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "discard_top_cards_from_opponent_deck",
+                                                                    "message":  null,
+                                                                    "value":  null,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  {
+
+                                                                           }
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  {
+
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Efeito",
+                                                "id":  "debuff_celestiais",
+                                                "type":  "on_play",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  "any",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  "Celestiais",
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  -1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  {
+
+                                                                           }
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/174d2c836_360xVassalodeSangue-OK.jpg",
+        "evolution_data":  {
+                               "conditions":  [
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  null,
+                                                      "field":  null,
+                                                      "card_name":  null,
+                                                      "countItself":  null,
+                                                      "from":  null,
+                                                      "type":  "survive_turns",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  2.0
+                                                  }
+                                              ],
+                               "actions":  [
+
+                                           ],
+                               "evolution_type":  "substitute",
+                               "condition_operator":  "AND"
+                           },
+        "collection":  "Eras Místicas",
+        "evolution":  "SUBSTITUIR: Permaneça por 2 turnos, substitua e descarte essa carta.",
+        "revisao":  "Finalizada",
+        "special":  "Cause -2 a essa carta e descarte as duas cartas do topo do baralho do seu oponente.",
+        "power_life":  "2",
+        "image_processing_error":  null,
+        "evolution_line":  "Sombrio do Banquete",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/9ac1a8fbc_Vassalo_de_Sangue.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "-1 com Celestiais no campo",
+        "name":  "Vassalo de Sangue",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac807",
+        "created_date":  "2025-11-30T03:31:11.902000",
+        "updated_date":  "2026-08-28T02:46:44.967000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    }
+]

@@ -1,0 +1,3019 @@
+[
+    {
+        "synergy":  "Folclore do seu campo recebem +1",
+        "year":  "2026",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "348",
+        "updatedField":  "Carta nova",
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  null,
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/7fc049d39_card_thumb.webp",
+        "level":  "NV3",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/cb71c66b7_Boitata.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "RENASCER: Permaneça por 3 turnos e cumpra as Condições* do Boitatá, Espírito Protetor para substituir esta carta.",
+        "revisao":  "Finalizada",
+        "special":  "Cause -3 em todas as criaturas do campo. Depois, compre uma carta.",
+        "power_life":  "8",
+        "image_processing_error":  null,
+        "evolution_line":  "Boitatá, Espírito Protetor",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/5ea572102_card.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  "2026-07-18",
+        "effect":  "",
+        "name":  "Boitatá, Vigia Das Chamas",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "6a5ae9dbdaa25d32435410c2",
+        "created_date":  "2026-07-18T02:50:03.550000",
+        "updated_date":  "2026-07-18T02:50:03.550000",
+        "created_by_id":  "6917c1854dc47878eb19971e",
+        "created_by":  "wellferreirasantos7@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Folclores do seu campo recebem +1",
+        "year":  "2026",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "221",
+        "updatedField":  "Nome",
+        "where_to_find":  "Deck Precon Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/7d11a145a_Protetor_das_Matas_thumb.webp",
+        "level":  "NV1",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  {
+                                                                 "description":  "Ao entrar em campo: ganhe 1 ponto de vida (máximo 20)."
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Especial",
+                                                "id":  "protetor_matas_heal",
+                                                "type":  "on_play",
+                                                "conditions":  [
+
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "heal",
+                                                                    "message":  null,
+                                                                    "value":  1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "friendly_player",
+                                                               "filters":  null
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  {
+
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Efeito",
+                                                "id":  "ciencia_down",
+                                                "type":  "aura",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  "Ciência",
+                                                                       "field":  "any",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  null,
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  -1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  {
+
+                                                                           }
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  {
+                                                                 "description":  "Criaturas Folclore ativas recebem +1."
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  null,
+                                                "id":  "sinergia_folclore",
+                                                "type":  "sinergia",
+                                                "conditions":  [
+
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "friendly_creatures",
+                                                               "filters":  {
+                                                                               "class":  "Folclore"
+                                                                           }
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/4bb66fed5_ProtetordasMatas.jpg",
+        "evolution_data":  {
+                               "conditions":  [
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  null,
+                                                      "field":  null,
+                                                      "card_name":  null,
+                                                      "countItself":  null,
+                                                      "from":  null,
+                                                      "type":  "survive_turns",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  4.0
+                                                  },
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  null,
+                                                      "field":  null,
+                                                      "card_name":  null,
+                                                      "countItself":  null,
+                                                      "from":  null,
+                                                      "type":  "player_hp_below",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  10.0
+                                                  }
+                                              ],
+                               "actions":  [
+
+                                           ],
+                               "evolution_type":  "sequence",
+                               "condition_operator":  "OR"
+                           },
+        "collection":  "Eras Místicas",
+        "evolution":  "SEQUÊNCIA: Permaneça por 4 turnos ou tenha menos de 10 pontos de vida.",
+        "revisao":  "Finalizada",
+        "special":  "Ganhe 1 ponto de vida.",
+        "power_life":  "2",
+        "image_processing_error":  null,
+        "evolution_line":  "Guardião da Floresta",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/0722e8385_Protetor_das_Matas.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  "2026-05-28",
+        "effect":  "-1 com Ciência no campo.",
+        "name":  "Protetor das Matas",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "698f581335f7b8f257eddacc",
+        "created_date":  "2026-02-13T16:57:55.410000",
+        "updated_date":  "2026-07-16T18:02:58.759000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Folclores do seu campo recebem +1",
+        "year":  "2026",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "372",
+        "updatedField":  "Informações Adicionais",
+        "where_to_find":  "Deck Precon Eras Místicas",
+        "class":  "Folclore/Vazio",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/42d44fe48_Canto_do_Menino_thumb.webp",
+        "level":  "NV2",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  {
+                                                                 "description":  "Acumula 2 Pesadelos no seu campo e vai para o Éther."
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Especial",
+                                                "id":  "canto_menino_special",
+                                                "type":  "on_play",
+                                                "conditions":  [
+
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "canto_menino_activate",
+                                                                    "message":  null,
+                                                                    "value":  null,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  null
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  {
+                                                                 "description":  "Retorne do Éther ativo com +2 de HP."
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  null,
+                                                "id":  "canto_menino_retorno",
+                                                "type":  "activated_ability",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  null,
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  null,
+                                                                       "countItself":  null,
+                                                                       "type":  "canto_menino_can_return",
+                                                                       "card_type":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "canto_menino_return",
+                                                                    "message":  null,
+                                                                    "value":  null,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  null
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  null,
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  null,
+                                                "id":  "sinergia_folclore",
+                                                "type":  "sinergia",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  null,
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  null,
+                                                                       "countItself":  null,
+                                                                       "type":  "on_creature_enter",
+                                                                       "card_type":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "friendly_creatures",
+                                                               "filters":  {
+                                                                               "class":  "Folclore"
+                                                                           }
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/cea391228_Vantodomenino.jpg",
+        "evolution_data":  {
+                               "conditions":  [
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  null,
+                                                      "field":  null,
+                                                      "card_name":  null,
+                                                      "countItself":  null,
+                                                      "from":  null,
+                                                      "type":  "nightmare_tokens_on_field",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  6.0
+                                                  }
+                                              ],
+                               "actions":  [
+
+                                           ],
+                               "evolution_type":  "sequence",
+                               "condition_operator":  "OR"
+                           },
+        "collection":  "Eras Místicas",
+        "evolution":  "SEQUÊNCIA: Tenha acumulado 6 pesadelos.",
+        "revisao":  "Em validação",
+        "special":  "Acumule 2 Pesadelo. Depois envie essa carta para o Éther.",
+        "power_life":  "2",
+        "image_processing_error":  null,
+        "evolution_line":  "Mimirã, O Pesadelo",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/a8bffd614_Canto_do_Menino.webp",
+        "additional_info":  "Ao entrar essa carta acumula 2 Pesadelos no seu campo e no campo do oponente.\nDepois é enviado ao Éther.\n- Apenas o Canto do Menino é enviado ao Éther\n- Sua NV1 fica ativa novamente\n\nNo próximo turno, Canto do Menino retorna do Éther em um slot vazio, ativo com +2 e assim desativando o Especial e o Efeito, para não criar um loop infinito.\n\nSinergia segue normal.",
+        "lastUpdatedWhen":  "2026-05-28",
+        "effect":  "Retorne do Éther ativo, com +2",
+        "name":  "Canto do Menino",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "698e33c88e4967d80b5268c2",
+        "created_date":  "2026-02-12T20:10:48.245000",
+        "updated_date":  "2026-07-16T18:16:46.245000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2026",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "373",
+        "updatedField":  null,
+        "where_to_find":  "Deck Precon Eras Místicas",
+        "class":  "Folclore/Vazio",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/44d0f0b4a_Mimir___O_Pesadelo_thumb.webp",
+        "level":  "NV3",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  {
+                                                                 "message":  "Escolha uma criatura da classe Vazio para não sofrer danos (igual o efeito da Borboleta Etérea)"
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Efeito",
+                                                "id":  "mimira_no_damage",
+                                                "type":  "on_play",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  null,
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  null,
+                                                                       "countItself":  null,
+                                                                       "type":  "select_target",
+                                                                       "card_type":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "apply_no_damage_to_target",
+                                                                    "message":  null,
+                                                                    "value":  null,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "friendly_creatures",
+                                                               "filters":  {
+                                                                               "class_contains":  "Vazio"
+                                                                           }
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  {
+                                                                 "message":  "Escolha uma carta para receber o ESPECIAL de Mimirã"
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Especial",
+                                                "id":  "mimira_nightmare_damage",
+                                                "type":  "trigger",
+                                                "conditions":  [
+
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "deal_damage",
+                                                                    "message":  null,
+                                                                    "value":  3.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "all_creatures_including_prep",
+                                                               "filters":  null
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/dd0548ca1_mimira.jpg",
+        "evolution_data":  {
+                               "conditions":  [
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  null,
+                                                      "field":  null,
+                                                      "card_name":  null,
+                                                      "countItself":  null,
+                                                      "from":  null,
+                                                      "type":  "survive_turns",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  4.0
+                                                  }
+                                              ],
+                               "actions":  [
+
+                                           ],
+                               "evolution_type":  "sequence",
+                               "condition_operator":  "OR"
+                           },
+        "collection":  "Eras Místicas",
+        "evolution":  "SEQUÊNCIA: Permaneça por 4 turnos",
+        "revisao":  "Em validação",
+        "special":  "Toda vez que acumular 1 Pesadelo ou mais, cause 3 de dano a uma criatura.",
+        "power_life":  "2",
+        "image_processing_error":  null,
+        "evolution_line":  "KOV, Rei do Vazio",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/1ce9812cc_Mimir___O_Pesadelo.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "Escolha uma criatura Vazio sua, para não sofrer dano de ataque.",
+        "name":  "Mimirã, O Pesadelo",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "698e327500a970fa0d70555a",
+        "created_date":  "2026-02-12T20:05:09.756000",
+        "updated_date":  "2026-07-16T18:06:50.252000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Vazio do seu campo recebem +1",
+        "year":  "2026",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "371",
+        "updatedField":  "Classe, Efeito",
+        "where_to_find":  "Deck Precon Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/dce2cd6f3_Menino_Exilado_thumb.webp",
+        "level":  "NV1",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  {
+                                                                 "description":  "Ao entrar em campo: descarte uma criatura NV1 do campo (qualquer lado) para esta carta ganhar +1 de poder."
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Especial",
+                                                "id":  "menino_exilado_discard_nv1",
+                                                "type":  "on_play",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  "any",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  null,
+                                                                       "countItself":  null,
+                                                                       "type":  "select_target",
+                                                                       "card_type":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  "field",
+                                                                    "type":  "discard_card",
+                                                                    "message":  null,
+                                                                    "value":  null,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "all_creatures",
+                                                               "filters":  {
+                                                                               "level":  "NV1"
+                                                                           }
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  null,
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Especial",
+                                                "id":  "meninoExilado_powerup",
+                                                "type":  "aura",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  null,
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  null,
+                                                                       "countItself":  null,
+                                                                       "type":  "when_effect_applied",
+                                                                       "card_type":  null,
+                                                                       "effect_id":  "menino_exilado_discard_nv1"
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  null
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  {
+                                                                 "description":  "Criaturas da classe Vazio do seu campo recebem +1."
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  null,
+                                                "id":  "menino_exilado_sinergia_vazio",
+                                                "type":  "sinergia",
+                                                "conditions":  [
+
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "friendly_creatures",
+                                                               "filters":  {
+                                                                               "class":  "Vazio"
+                                                                           }
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/d4f4ef283_Meninoexilado.jpg",
+        "evolution_data":  {
+                               "conditions":  [
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  null,
+                                                      "field":  null,
+                                                      "card_name":  null,
+                                                      "countItself":  null,
+                                                      "from":  null,
+                                                      "type":  "survive_turns",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  2.0
+                                                  }
+                                              ],
+                               "actions":  [
+
+                                           ],
+                               "evolution_type":  "sequence",
+                               "condition_operator":  "AND"
+                           },
+        "collection":  "Eras Místicas",
+        "evolution":  "SEQUÊNCIA: Permaneça por 2 turnos.",
+        "revisao":  "Finalizada",
+        "special":  "Descarte uma criatura NV1 do campo para essa carta ganhar +1",
+        "power_life":  "1",
+        "image_processing_error":  null,
+        "evolution_line":  "Canto do Menino",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/78651e92b_Menino_Exilado.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  "2026-05-05",
+        "effect":  "",
+        "name":  "Menino Exilado",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "698e31f8316160d98d34e5cc",
+        "created_date":  "2026-02-12T20:03:04.011000",
+        "updated_date":  "2026-07-16T18:07:02.084000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Folclore do seu campo recebem +1",
+        "year":  "2026",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "374",
+        "updatedField":  "",
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/4550cd085_Matinta_Pereira__Lenda_thumb.webp",
+        "level":  "NV3",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/1e6f30af3_MatintaPereira.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "SEQUÊNCIA: Permaneça por 4 turnos ou tenha 2 Híbrido no seu campo.",
+        "revisao":  "Finalizada",
+        "special":  "Toda vez, no início do seu turno, acumule 1 Pesadelo no campo.",
+        "power_life":  "8",
+        "image_processing_error":  null,
+        "evolution_line":  "Cuca, Monstro do Lago",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/1be7f4112_Matinta_Pereira__Lenda.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  "",
+        "effect":  "Troque 1 criatura do seu campo pela criatura do oponente nesse turno.",
+        "name":  "Matinta Pereira, Lenda",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "698e31751fa66626ea662426",
+        "created_date":  "2026-02-12T20:00:53.817000",
+        "updated_date":  "2026-07-16T18:07:07.427000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Goblins do seu campo recebem +1",
+        "year":  "2025",
+        "description":  "CONDIÇÃO: Tenha 10 Pilha Moeda no seu campo e descarte 1 criatura da sua mão para Mãe do Ouro entrar ativa no campo.",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "370",
+        "updatedField":  "",
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/2fd1a3c29_M_e_do_Ouro_thumb.webp",
+        "level":  "NVE",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/021ab199d_maedoouro.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "",
+        "revisao":  "Finalizada",
+        "special":  "Se houver Pilha Moeda no seu campo, Goblins do seu campo não sofrem dano por 2 turnos seguidos.",
+        "power_life":  "6",
+        "image_processing_error":  null,
+        "evolution_line":  "",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/6a0fa43d9_M_e_do_Ouro.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  "",
+        "effect":  "",
+        "name":  "Mãe do Ouro",
+        "rarity":  "Rara",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "698e30e8bb513fe9b9c6c14f",
+        "created_date":  "2026-02-12T19:58:32.613000",
+        "updated_date":  "2026-07-16T18:05:54.193000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Folclore do seu campo recebem +1",
+        "year":  "2026",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "361",
+        "updatedField":  "Linha Evolutiva",
+        "where_to_find":  "Deck Precon Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/10067aac5_Homem_do_Lago_thumb.webp",
+        "level":  "NV2",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  null,
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Efeito",
+                                                "id":  "homem_lago_protecao",
+                                                "type":  "aura",
+                                                "conditions":  [
+
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "block_direct_attack_from_creature",
+                                                                    "message":  null,
+                                                                    "value":  null,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "friendly_player",
+                                                               "filters":  null
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  null,
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  null,
+                                                "id":  "homem_lago_sinergia_folclore",
+                                                "type":  "sinergia",
+                                                "conditions":  [
+
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "friendly_creatures",
+                                                               "filters":  {
+                                                                               "class":  "Folclore"
+                                                                           }
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/ec7efb8ea_HomemdoLago.jpg",
+        "evolution_data":  {
+                               "conditions":  [
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  null,
+                                                      "field":  null,
+                                                      "card_name":  null,
+                                                      "countItself":  null,
+                                                      "from":  null,
+                                                      "type":  "survive_turns",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  4.0
+                                                  }
+                                              ],
+                               "actions":  [
+
+                                           ],
+                               "evolution_type":  "sequence",
+                               "condition_operator":  "OR"
+                           },
+        "collection":  "Eras Místicas",
+        "evolution":  "SEQUÊNCIA: Permaneça por 4 turnos.",
+        "revisao":  "Finalizada",
+        "special":  "",
+        "power_life":  "5",
+        "image_processing_error":  null,
+        "evolution_line":  "Barba Ruiva, Encanto",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/dc0f7a974_Homem_do_Lago.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  "2026-06-23",
+        "effect":  "Enquanto essa carta estiver em campo, você não sofre dano de Efeito ou Especiai de criaturas diretamente nos pontos de vida.",
+        "name":  "Homem do Lago",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "698e2efa31fb90e7708d329b",
+        "created_date":  "2026-02-12T19:50:18.677000",
+        "updated_date":  "2026-07-16T18:10:11.576000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Folclore do seu campo recebem +1",
+        "year":  "2026",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "360 ",
+        "updatedField":  null,
+        "where_to_find":  "Deck Precon Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/f45dca6c9_Crian_a_da_Lagoa_thumb.webp",
+        "level":  "NV1",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  {
+                                                                 "description":  "Se houver Beira do Rio em qualquer campo, compre 2 cartas."
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Efeito",
+                                                "id":  "on_play_draw_beira_rio",
+                                                "type":  "on_play",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  "any",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  "Beira do Rio",
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  null,
+                                                                    "count":  2.0,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "draw_card",
+                                                                    "message":  null,
+                                                                    "value":  null,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "friendly_player",
+                                                               "filters":  null
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  {
+                                                                 "description":  "Criaturas Folclore ativas recebem +1."
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  null,
+                                                "id":  "sinergia_folclore",
+                                                "type":  "sinergia",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  null,
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  null,
+                                                                       "countItself":  null,
+                                                                       "type":  "on_creature_enter",
+                                                                       "card_type":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "friendly_creatures",
+                                                               "filters":  {
+                                                                               "class":  "Folclore"
+                                                                           }
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/46ae56d5d_CrianadaLagoa.jpg",
+        "evolution_data":  {
+                               "conditions":  [
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  null,
+                                                      "field":  "friendly",
+                                                      "card_name":  "Criança da Lagoa",
+                                                      "countItself":  false,
+                                                      "from":  null,
+                                                      "type":  "card_in_field",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  1.0
+                                                  },
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  null,
+                                                      "field":  null,
+                                                      "card_name":  null,
+                                                      "countItself":  null,
+                                                      "from":  null,
+                                                      "type":  "survive_turns",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  2.0
+                                                  }
+                                              ],
+                               "actions":  [
+
+                                           ],
+                               "evolution_type":  "sequence",
+                               "condition_operator":  "OR"
+                           },
+        "collection":  "Eras Místicas",
+        "evolution":  "SEQUÊNCIA: Permaneça por 2 turnos ou tenha outra Criança da Lagoa no campo",
+        "revisao":  "Em validação",
+        "special":  "",
+        "power_life":  "2",
+        "image_processing_error":  null,
+        "evolution_line":  "Homem do Lago",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/ee3379bc8_Crian_a_da_Lagoa.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "Se houver no campo o Terreno Beira do Rio, compre 2 cartas.",
+        "name":  "Criança da Lagoa",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "698e2b676290ca7e5021aaef",
+        "created_date":  "2026-02-12T19:35:03.926000",
+        "updated_date":  "2026-07-16T18:14:37.485000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2026",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "369",
+        "updatedField":  "Onde Encontrar",
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/a8ab78cb3_Centelha_Dourada_thumb.webp",
+        "level":  "NV1",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/fe3403c47_CentelhaDourada.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "ÚNICA: Cartas sem sequência.",
+        "revisao":  "Finalizada",
+        "special":  "Crie 2 Pilha Moeda. Depois ganhe 1 ponto de vida.",
+        "power_life":  "2",
+        "image_processing_error":  null,
+        "evolution_line":  "",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/42eed5b1f_Centelha_Dourada.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  "2026-04-24",
+        "effect":  "Se houver outra Centelha Dourada e Mãe do Ouro no seu campo, ative o especial da Mãe do Ouro",
+        "name":  "Centelha Dourada",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "698e2ac335ea60f48e853604",
+        "created_date":  "2026-02-12T19:32:19.837000",
+        "updated_date":  "2026-07-16T18:15:54.649000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Folclore do seu campo recebem +1",
+        "year":  "2026",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "358",
+        "updatedField":  null,
+        "where_to_find":  "Deck Precon Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/3f08e0bb8_Coruja_da_Noite_thumb.webp",
+        "level":  "NV1",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  {
+                                                                 "description":  "Se houver Pesadelo no campo, veja as cartas da mão do oponente até o fim do turno."
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Especial",
+                                                "id":  "reveal_hand_pesadelo",
+                                                "type":  "on_play",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  "any",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  "Pesadelo",
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "reveal_hand_pesadelo",
+                                                                    "message":  null,
+                                                                    "value":  null,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "friendly_player",
+                                                               "filters":  null
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  {
+
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Efeito",
+                                                "id":  "ciencia_down",
+                                                "type":  "aura",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  "Ciência",
+                                                                       "field":  "any",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  null,
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  -1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  {
+
+                                                                           }
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  {
+                                                                 "description":  "Criaturas Folclore ativas recebem +1."
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  null,
+                                                "id":  "sinergia_folclore",
+                                                "type":  "sinergia",
+                                                "conditions":  [
+
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "friendly_creatures",
+                                                               "filters":  {
+                                                                               "class":  "Folclore"
+                                                                           }
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/966510c31_CorujadaNoite.jpg",
+        "evolution_data":  {
+                               "conditions":  [
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  "Híbrido",
+                                                      "field":  "friendly",
+                                                      "card_name":  null,
+                                                      "countItself":  null,
+                                                      "from":  null,
+                                                      "type":  "class_in_field",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  null
+                                                  },
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  null,
+                                                      "field":  null,
+                                                      "card_name":  null,
+                                                      "countItself":  null,
+                                                      "from":  null,
+                                                      "type":  "survive_turns",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  2.0
+                                                  }
+                                              ],
+                               "actions":  [
+
+                                           ],
+                               "evolution_type":  "sequence",
+                               "condition_operator":  "OR"
+                           },
+        "collection":  "Eras Místicas",
+        "evolution":  "SEQUÊNCIA: Permaneça por 2 turnos ou tenha Híbrido no seu campo.",
+        "revisao":  "Finalizada",
+        "special":  "Se houver Pesadelo no campo, veja as cartas da mão do oponente.",
+        "power_life":  "2",
+        "image_processing_error":  null,
+        "evolution_line":  "Assobio Sombrio",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/0d64aefaf_Coruja_da_Noite.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "-1 com Ciência no campo.",
+        "name":  "Coruja da Noite",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "698e2a32a9d10fccd955f696",
+        "created_date":  "2026-02-12T19:29:54.116000",
+        "updated_date":  "2026-07-16T18:14:48.005000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Folclore do seu campo recebem +1",
+        "year":  "2026",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "359",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/981b30225_Coruja_da_Noite_thumb.webp",
+        "level":  "NV1",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  {
+                                                                 "description":  "Se houver Pesadelo no campo, veja as cartas da mão do oponente até o fim do turno."
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Especial",
+                                                "id":  "reveal_hand_pesadelo",
+                                                "type":  "on_play",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  "any",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  "Pesadelo",
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "reveal_hand_pesadelo",
+                                                                    "message":  null,
+                                                                    "value":  null,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "friendly_player",
+                                                               "filters":  null
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  {
+
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Efeito",
+                                                "id":  "ciencia_down",
+                                                "type":  "aura",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  "Ciência",
+                                                                       "field":  "any",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  null,
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  -1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  {
+
+                                                                           }
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  {
+                                                                 "description":  "Criaturas Folclore ativas recebem +1."
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  null,
+                                                "id":  "sinergia_folclore",
+                                                "type":  "sinergia",
+                                                "conditions":  [
+
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "friendly_creatures",
+                                                               "filters":  {
+                                                                               "class":  "Folclore"
+                                                                           }
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/31f6b05e1_CorujadaNoite2.jpg",
+        "evolution_data":  {
+                               "conditions":  [
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  "Híbrido",
+                                                      "field":  "friendly",
+                                                      "card_name":  null,
+                                                      "countItself":  null,
+                                                      "from":  null,
+                                                      "type":  "class_in_field",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  null
+                                                  },
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  null,
+                                                      "field":  null,
+                                                      "card_name":  null,
+                                                      "countItself":  null,
+                                                      "from":  null,
+                                                      "type":  "survive_turns",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  2.0
+                                                  }
+                                              ],
+                               "actions":  [
+
+                                           ],
+                               "evolution_type":  "sequence",
+                               "condition_operator":  "OR"
+                           },
+        "collection":  "Eras Místicas",
+        "evolution":  "SEQUÊNCIA: Permaneça por 2 turnos ou tenha Híbrido no seu campo.",
+        "revisao":  "Finalizada",
+        "special":  "Se houver Pesadelo no campo, veja as cartas da mão do oponente.",
+        "power_life":  "2",
+        "image_processing_error":  null,
+        "evolution_line":  "Assobio Sombrio",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/bbb687a85_Coruja_da_Noite.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "-1 com Ciência no campo.",
+        "name":  "Coruja da Noite",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "698e29f5eb50ea85db693c3b",
+        "created_date":  "2026-02-12T19:28:53.450000",
+        "updated_date":  "2026-07-16T18:14:45.619000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Folclore do seu campo recebem +1",
+        "year":  "2026",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "362",
+        "updatedField":  null,
+        "where_to_find":  "Deck Precon Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/44acd9f7e_Barba_Ruiva__Encanto_thumb.webp",
+        "level":  "NV3",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  {
+                                                                 "description":  "Some todos os Pesadelos dos dois campos e adiciona ao HP desta criatura."
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Especial",
+                                                "id":  "barba_ruiva_absorb",
+                                                "type":  "on_play",
+                                                "conditions":  [
+
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "absorb_nightmare_tokens",
+                                                                    "message":  null,
+                                                                    "value":  null,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  null
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  {
+                                                                 "description":  "Folclores do seu campo recebem +1."
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  null,
+                                                "id":  "barba_ruiva_sinergia",
+                                                "type":  "synergy",
+                                                "conditions":  [
+
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  "until_removed",
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "friendly_creatures",
+                                                               "filters":  {
+                                                                               "class":  "Folclore"
+                                                                           }
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/9cbe5d349_BarbaRuiva.jpg",
+        "evolution_data":  {
+                               "conditions":  [
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  null,
+                                                      "field":  null,
+                                                      "card_name":  null,
+                                                      "countItself":  null,
+                                                      "from":  null,
+                                                      "type":  "survive_turns",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  4.0
+                                                  },
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  null,
+                                                      "field":  null,
+                                                      "card_name":  null,
+                                                      "countItself":  null,
+                                                      "from":  null,
+                                                      "type":  "nightmare_tokens_on_field",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  10.0
+                                                  }
+                                              ],
+                               "actions":  [
+
+                                           ],
+                               "evolution_type":  "sequence",
+                               "condition_operator":  "OR"
+                           },
+        "collection":  "Eras Místicas",
+        "evolution":  "SEQUÊNCIA: Permaneça por 4 turnos ou tenha mais de 10 Pesadelo.",
+        "revisao":  "Em validação",
+        "special":  "+1 por cada Pesadelo acumulado na partida.",
+        "power_life":  "4",
+        "image_processing_error":  null,
+        "evolution_line":  "Boto, Sedutor Mortal",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/a8444b902_Barba_Ruiva__Encanto.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "",
+        "name":  "Barba Ruiva, Encanto",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "698e2944521152e15421991e",
+        "created_date":  "2026-02-12T19:25:56.539000",
+        "updated_date":  "2026-07-16T18:17:44.283000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Folclore do seu campo recebem +1",
+        "year":  "2026",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "437",
+        "updatedField":  "Onde Encontrar",
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/fdfc8b0f7_Assobio_Sombrio_thumb.webp",
+        "level":  "NV2",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/cddbf39c3_AssobioSombrio.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "SEQUÊNCIA: Permaneça por 3 turnos ou tenha Coruja da Noite no seu campo.",
+        "revisao":  "Finalizada",
+        "special":  "Retorne o Terreno do seu campo para o baralho. Depois descarte 1 carta do seu baralho.",
+        "power_life":  "4",
+        "image_processing_error":  null,
+        "evolution_line":  "Matinta Pereira, Lenda",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/492968a40_Assobio_Sombrio.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  "2026-04-24",
+        "effect":  "",
+        "name":  "Assobio Sombrio",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "698e28e758443bd7cf6aacae",
+        "created_date":  "2026-02-12T19:24:23.818000",
+        "updated_date":  "2026-07-16T18:18:12.805000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Vazio do seu campo recebem +1",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "363",
+        "updatedField":  "Informações Adicionais",
+        "where_to_find":  "Deck Precon Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/9457d8cd3_Cuca__Bruxa_do_Lago_thumb.webp",
+        "level":  "NVE",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  {
+                                                                 "message":  "Você não sofre dano de efeitos de Especial direto na vida"
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Efeito",
+                                                "id":  "cuca_block_especial_damage",
+                                                "type":  "aura",
+                                                "conditions":  [
+
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "block_especial_player_damage",
+                                                                    "message":  null,
+                                                                    "value":  null,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "friendly_player",
+                                                               "filters":  null
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  {
+                                                                 "message":  "Enquanto houver Terreno/Noite em campo, criaturas do seu campo recebem +1"
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Especial",
+                                                "id":  "cuca_terreno_noite_buff",
+                                                "type":  "aura",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  null,
+                                                                       "field":  "any",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  null,
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  "Terreno/Noite",
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "friendly_creatures",
+                                                               "filters":  null
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  {
+                                                                 "message":  "Criaturas da classe Vazio do seu campo recebem +1"
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  null,
+                                                "id":  "cuca_vazio_sinergia",
+                                                "type":  "sinergia",
+                                                "conditions":  [
+
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "friendly_creatures",
+                                                               "filters":  {
+                                                                               "class":  "Vazio"
+                                                                           }
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/30435b4f5_150x-CucaBruxadoLago-OK.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "CONDIÇÃO: Coloque essa carta em preparação.\u003cbr\u003eDepois descarte todas as cartas da sua mão.\u003cbr\u003eNo seu próximo turno, Cuca fica ativa.",
+        "revisao":  "Em validação",
+        "special":  "Enquanto essa carta estiver em campo, você não sofre dano por Especial.",
+        "power_life":  "7",
+        "image_processing_error":  null,
+        "evolution_line":  "",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/1d61eb451_Cuca__Bruxa_do_Lago.webp",
+        "additional_info":  "Sobre a Condição:\nPara colocar Cuca em preparação da sua mão para o campo, é obrigatório ter pelo menos 1 carta na mão para descartar.\nQuando Cuca vai para o campo do Éther ou Descarte, não é necessário descartar nenhuma carta para colocá-la em preparação.\n\nEm ambos os casos, no próximo turno, Cuca fica ativa.",
+        "lastUpdatedWhen":  "2026-06-04",
+        "effect":  "Enquanto houver Terreno/Noite, todas as suas criaturas do Éther recebem +1.",
+        "name":  "Cuca, Bruxa do Lago",
+        "rarity":  "Rara",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "6980f077d8c9210484762712",
+        "created_date":  "2026-02-02T18:44:07.341000",
+        "updated_date":  "2026-07-16T18:14:29.640000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "+1 com Lobisomem no seu campo.",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "242",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore/Lobisomem",
+        "creation":  null,
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/04ce6c626_Bacai__Transformado_thumb.webp",
+        "level":  "NV3",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/c8b12b9d3_BacaiTransformado.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "Retorne ao Nv1 Bacai, Ebanista quando Noite sair do seu campo a qualquer momento.",
+        "revisao":  "Em validação",
+        "special":  "Toda vez no seu turno, enquanto houver Terreno Noite no seu campo, cause -1 a todas criaturas do campo.",
+        "power_life":  "5",
+        "image_processing_error":  null,
+        "evolution_line":  "Bacai, Ebanista",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/f0d729169_Bacai__Transformado.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "",
+        "name":  "Bacai, Transformado",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "69700f6de0dc27b28da82952",
+        "created_date":  "2026-01-20T23:27:41.401000",
+        "updated_date":  "2026-07-16T18:17:58.156000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "+1 com Lobisomem no seu campo.",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "241",
+        "updatedField":  "Criação",
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Humano/Lobisomem",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/ea769e0bd_Bacai__Sanguin_Rio_thumb.webp",
+        "level":  "NV2",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/2c1724e76_BacaiSanguinario.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "CONDIÇÕES: Permaneça por 2 turnos e tenha Noite no seu campo.",
+        "revisao":  "Finalizada",
+        "special":  "Se houver Terreno Noite no seu campo, cause -1 a todas criaturas no campo do seu oponente.",
+        "power_life":  "3",
+        "image_processing_error":  null,
+        "evolution_line":  "Bacai, Transformado",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/40353dd76_Bacai__Sanguin_Rio.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  "2026-06-12",
+        "effect":  "",
+        "name":  "Bacai, SanguináRio",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "69700ee98d19d70cf7ec7cd5",
+        "created_date":  "2026-01-20T23:25:29.105000",
+        "updated_date":  "2026-07-16T18:18:00.548000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "+1 com Lobisomem no seu campo.",
+        "year":  "2025",
+        "description":  "CONDIÇÕES: Permaneça por 1 turno e tenha Noite no seu campo.",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "240",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Humano/Lobisomem",
+        "creation":  "EQUIPAMENTO: Coloque +2 em uma criatura sua em preparação.",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/63c39b491_Bacai__Ebanista_thumb.webp",
+        "level":  "NV1",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/054ee980e_BacaiEbanista.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "CONDIÇÕES: Permaneça por 1 turno e tenha Noite no seu campo.",
+        "revisao":  "Finalizada",
+        "special":  "Transformação - Nv2 Bacai, Sanguinário",
+        "power_life":  "1",
+        "image_processing_error":  null,
+        "evolution_line":  "Bacai, Sanguinário",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/0ea246f9e_Bacai__Ebanista.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "",
+        "name":  "Bacai, Ebanista",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "6970090a822328b74e36686a",
+        "created_date":  "2026-01-20T23:00:26.803000",
+        "updated_date":  "2026-07-16T18:18:03.090000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Híbridos do seu campo recebem +2",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "352",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/8d2a18bf2_Caipora__Guardi__das_Trilhas_thumb.webp",
+        "level":  "NV3",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/0fb449cb9_CaiporaNv3-OK.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "RENASCER: Permaneça por 4 turnos e cumpra as Condições da Caipora, Guardiã da Floresta",
+        "revisao":  "Em validação",
+        "special":  "No seu turno, ative uma carta Folclore do seu campo em Preparação.",
+        "power_life":  "6",
+        "image_processing_error":  null,
+        "evolution_line":  "Caipora, Guardiã da Floresta",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/06f4f0512_Caipora__Guardi__das_Trilhas.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "-2 com Ciência em campo",
+        "name":  "Caipora, Guardiã das Trilhas",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "695c42d7d5c0ad4c7daf3e4a",
+        "created_date":  "2026-01-05T23:01:43.237000",
+        "updated_date":  "2026-07-16T18:16:55.433000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Seres do Oceano do seu campo recebem +1",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "350",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  null,
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/b9bd02a03_Boto__Sedutor_dos_Rios_thumb.webp",
+        "level":  "NV3",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/2ca12e5fd_BotoSedutordosRios.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "RENASCER: Retorne o Boto, Sedutor dos Rios para sua mão e cumpra as Condições do Boto, Sedutor Mortal para colocar em campo",
+        "revisao":  "Em validação",
+        "special":  "Se houver Noite, escolha uma criatura do campo NV1 ou NV2, tenha o controle durante o seu turno.",
+        "power_life":  "5",
+        "image_processing_error":  null,
+        "evolution_line":  "Boto, Sedutor Mortal",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/4f4903fc1_Boto__Sedutor_dos_Rios.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "",
+        "name":  "Boto, Sedutor dos Rios",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "6944a2ca2ffeaaa59c2f1aa5",
+        "created_date":  "2025-12-19T00:56:42.133000",
+        "updated_date":  "2026-07-16T18:17:06.358000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Folclores do seu campo recebem +1",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "31",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/a425c2a99_Menino_do_Vento_thumb.webp",
+        "level":  "NV2",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/01f921a76_MeinodoVento.jpg",
+        "evolution_data":  null,
+        "collection":  "Éther 000",
+        "evolution":  "SEQUÊNCIA: Permaneça por 6 turnos ou com 4 Festa ativa no seu campo.",
+        "revisao":  null,
+        "special":  "Peque o Truque do Saci do descarte ou do baralho e coloque na sua mão.",
+        "power_life":  "2",
+        "image_processing_error":  null,
+        "evolution_line":  "Saci, Mestre da Confusão",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/ef41c4cf5_Menino_do_Vento.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "-1 com Ciência no campo.",
+        "name":  "Menino do Vento",
+        "rarity":  "Limitada",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "6943526f5ae27441d38cacae",
+        "created_date":  "2025-12-18T01:01:35.405000",
+        "updated_date":  "2026-07-16T18:06:57.230000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Seres do Oceano do seu campo recebem +2",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "38",
+        "updatedField":  "Especial",
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/250310b23_Iara__Voz_das_Profundezas_thumb.webp",
+        "level":  "NV3",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/c8c009469_Iara.jpg",
+        "evolution_data":  null,
+        "collection":  "Éther 000",
+        "evolution":  "Renascer: Permaneça por 5 turnos e cumpra as Condições* da Iara, Terror dos Homens para substituir esta carta.",
+        "revisao":  "Finalizada",
+        "special":  "Controle a criatura mais forte do oponente neste turno para atacar a vida ou outra carta.",
+        "power_life":  "5",
+        "image_processing_error":  null,
+        "evolution_line":  "Iara, Terror dos Homens",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/8dc100709_Iara__Voz_das_Profundezas.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  "2026-06-14",
+        "effect":  "",
+        "name":  "Iara, Voz das Profundezas",
+        "rarity":  "Limitada",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "6943526f5ae27441d38caca6",
+        "created_date":  "2025-12-18T01:01:35.405000",
+        "updated_date":  "2026-07-16T18:10:00.440000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Folclores do seu campo recebem +2",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "35",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/f2e42455a_Curupira__Mestre_das_Trilhas_thumb.webp",
+        "level":  "NV3",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/1bfdc2386_Curupira.jpg",
+        "evolution_data":  null,
+        "collection":  "Éther 000",
+        "evolution":  "RENASCER: Permaneça por 5 turnos e cumpra as Condições do Curupira, Senhor da Mata para substituir esta carta.",
+        "revisao":  "Finalizada",
+        "special":  "Coloque o Saci, Mestre da Confusão da sua mão em modo de preparação no seu campo.",
+        "power_life":  "7",
+        "image_processing_error":  null,
+        "evolution_line":  "Curupira, Senhor da Mata",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/a27e98896_Curupira__Mestre_das_Trilhas.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "",
+        "name":  "Curupira, Mestre das Trilhas",
+        "rarity":  "Limitada",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "6943526f5ae27441d38cacba",
+        "created_date":  "2025-12-18T01:01:35.405000",
+        "updated_date":  "2026-07-16T18:14:16.237000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Folclores do seu campo recebem +1",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "33",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/c4bcb9e9a_Protetor_das_Matas_thumb.webp",
+        "level":  "NV1",
+        "effect_data":  {
+                            "effects":  [
+                                            {
+                                                "metadata":  {
+                                                                 "description":  "Ao entrar em campo: ganhe 1 ponto de vida (máximo 20)."
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Especial",
+                                                "id":  "protetor_matas_heal",
+                                                "type":  "on_play",
+                                                "conditions":  [
+
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  null,
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "heal",
+                                                                    "message":  null,
+                                                                    "value":  1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "friendly_player",
+                                                               "filters":  null
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  {
+
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  "Efeito",
+                                                "id":  "ciencia_down",
+                                                "type":  "aura",
+                                                "conditions":  [
+                                                                   {
+                                                                       "turnPhase":  null,
+                                                                       "card_class":  "Ciência",
+                                                                       "field":  "any",
+                                                                       "excludeSelf":  null,
+                                                                       "card_name":  null,
+                                                                       "countItself":  null,
+                                                                       "type":  "if_card_in_field",
+                                                                       "card_type":  null,
+                                                                       "effect_id":  null
+                                                                   }
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  -1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "self",
+                                                               "filters":  {
+
+                                                                           }
+                                                           }
+                                            },
+                                            {
+                                                "metadata":  {
+                                                                 "description":  "Criaturas Folclore ativas recebem +1."
+                                                             },
+                                                "trapOptions":  [
+
+                                                                ],
+                                                "subType":  null,
+                                                "id":  "sinergia_folclore",
+                                                "type":  "sinergia",
+                                                "conditions":  [
+
+                                                               ],
+                                                "actions":  [
+                                                                {
+                                                                    "duration":  null,
+                                                                    "max_count":  null,
+                                                                    "stat":  "power",
+                                                                    "count":  null,
+                                                                    "card_name":  null,
+                                                                    "from":  null,
+                                                                    "type":  "stat_boost",
+                                                                    "message":  null,
+                                                                    "value":  1.0,
+                                                                    "card_id":  null,
+                                                                    "target":  null
+                                                                }
+                                                            ],
+                                                "target":  {
+                                                               "type":  "friendly_creatures",
+                                                               "filters":  {
+                                                                               "class":  "Folclore"
+                                                                           }
+                                                           }
+                                            }
+                                        ]
+                        },
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/07407873e_ProtetordasMatas.jpg",
+        "evolution_data":  {
+                               "conditions":  [
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  null,
+                                                      "field":  null,
+                                                      "card_name":  null,
+                                                      "countItself":  null,
+                                                      "from":  null,
+                                                      "type":  "survive_turns",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  4.0
+                                                  },
+                                                  {
+                                                      "owner":  null,
+                                                      "card_class":  null,
+                                                      "field":  null,
+                                                      "card_name":  null,
+                                                      "countItself":  null,
+                                                      "from":  null,
+                                                      "type":  "player_hp_below",
+                                                      "card_type":  null,
+                                                      "defeat_type":  null,
+                                                      "value":  10.0
+                                                  }
+                                              ],
+                               "actions":  [
+
+                                           ],
+                               "evolution_type":  "sequence",
+                               "condition_operator":  "OR"
+                           },
+        "collection":  "Éther 000",
+        "evolution":  "SEQUÊNCIA: Permaneça por 4 turnos ou tenha menos de 10 pontos de vida.",
+        "revisao":  "",
+        "special":  "Ao entrar no campo você ganha 1 ponto de vida.",
+        "power_life":  "2",
+        "image_processing_error":  null,
+        "evolution_line":  "Guardião da Floresta",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/bc52313e4_Protetor_das_Matas.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "-1 com Ciência no campo.",
+        "name":  "Protetor das Matas",
+        "rarity":  "Limitada",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "6943526f5ae27441d38cacb0",
+        "created_date":  "2025-12-18T01:01:35.405000",
+        "updated_date":  "2026-07-16T18:02:56.149000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Folclores do seu campo recebem +1",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "42",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/d00ba43c6_Serpente_de_Brasa_thumb.webp",
+        "level":  "NV1",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/e0a40abf3_SerpentedeBrasa.jpg",
+        "evolution_data":  null,
+        "collection":  "Éther 000",
+        "evolution":  "Sequência: Permaneça por 3 turnos ou consiga ativar o especial no seu turno.",
+        "revisao":  null,
+        "special":  "Sua criatura do lado direito recebe -1 e a última do oponente -2.",
+        "power_life":  "2",
+        "image_processing_error":  null,
+        "evolution_line":  "Guardião Flamejante",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/5d4279181_Serpente_de_Brasa.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "-1 com Ciência no campo.",
+        "name":  "Serpente de Brasa",
+        "rarity":  "Limitada",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "6943526f5ae27441d38cac9e",
+        "created_date":  "2025-12-18T01:01:35.405000",
+        "updated_date":  "2026-07-16T18:00:45.897000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Folclores do seu campo recebem +1",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "53",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/4d051dc01_Boitat___Vigia_das_Chamas_thumb.webp",
+        "level":  "NV3",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/d4bb1f7a7_Boitata.jpg",
+        "evolution_data":  null,
+        "collection":  "Éther 000",
+        "evolution":  "Renascer: Permaneça por 5 turnos e cumpra as Condições* do Boitatá, Espírito Protetor para substituir esta carta.",
+        "revisao":  "Em validação",
+        "special":  "Dê -3 em todas as cartas de criaturas suas e do seu oponente e compre uma carta.",
+        "power_life":  "8",
+        "image_processing_error":  null,
+        "evolution_line":  "Boitatá, Espírito Protetor",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/07665047c_Boitat___Vigia_das_Chamas.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "",
+        "name":  "Boitatá, Vigia das Chamas",
+        "rarity":  "Limitada",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "6943526f5ae27441d38cac9d",
+        "created_date":  "2025-12-18T01:01:35.405000",
+        "updated_date":  "2026-07-16T18:17:25.523000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Seres do Oceano do seu campo recebem +1",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "36",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/399b04504_Cantora_do_Rio_thumb.webp",
+        "level":  "NV1",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/fb65fb6a9_CantoradoRio.jpg",
+        "evolution_data":  null,
+        "collection":  "Éther 000",
+        "evolution":  "Sequência: Permaneça por 4 turnos ou com 2 Música ativa no seu campo.",
+        "revisao":  null,
+        "special":  "No próximo turno o oponente não pode atacar.",
+        "power_life":  "1",
+        "image_processing_error":  null,
+        "evolution_line":  "Sereia Encantadora",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/0256e5d8d_Cantora_do_Rio.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "-1 com Ciência no campo.",
+        "name":  "Cantora do Rio",
+        "rarity":  "Limitada",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "6943526f5ae27441d38caca3",
+        "created_date":  "2025-12-18T01:01:35.405000",
+        "updated_date":  "2026-07-16T18:16:40.671000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Folclores do seu campo recebem +1",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "34",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/44bc85db4_Guardi_o_da_Floresta_thumb.webp",
+        "level":  "NV2",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/706699f29_GuardiodaFloresta.jpg",
+        "evolution_data":  null,
+        "collection":  "Éther 000",
+        "evolution":  "SEQUÊNCIA: Permaneça por 6 turnos ou tenha apenas 5 pontos de vida.",
+        "revisao":  null,
+        "special":  "No turno do oponente ele não pode atacar e você ganha 1 ponto de vida.",
+        "power_life":  "4",
+        "image_processing_error":  null,
+        "evolution_line":  "Curupira, Mestre das Trilhas",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/581308c9c_Guardi_o_da_Floresta.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "-1 com Ciência no campo.",
+        "name":  "Guardião da Floresta",
+        "rarity":  "Limitada",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "6943526f5ae27441d38cacb1",
+        "created_date":  "2025-12-18T01:01:35.405000",
+        "updated_date":  "2026-07-16T18:10:25.678000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Folclores do seu campo recebem +1",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "30",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/39b85c8e1_Menino_do_Redemoinho_thumb.webp",
+        "level":  "NV1",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/52ed52fb0_MeninodoRedemoinho.jpg",
+        "evolution_data":  null,
+        "collection":  "Éther 000",
+        "evolution":  "Sequência: Permaneça por 2 turnos ou com 1 Festa ativa no seu campo.",
+        "revisao":  null,
+        "special":  "",
+        "power_life":  "1",
+        "image_processing_error":  null,
+        "evolution_line":  "Menino do Vento",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/a8bdca770_Menino_do_Redemoinho.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "+1 com cada Festa ativa no seu campo. -1 com Ciência no campo.",
+        "name":  "Menino do Redemoinho",
+        "rarity":  "Limitada",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "6943526f5ae27441d38caca4",
+        "created_date":  "2025-12-18T01:01:35.405000",
+        "updated_date":  "2026-07-16T18:06:59.753000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Folclores do seu campo recebem +1",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "32",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/b20c179da_Saci__Mestre_da_Confus_o_thumb.webp",
+        "level":  "NV3",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/561f46571_Saci.jpg",
+        "evolution_data":  null,
+        "collection":  "Éther 000",
+        "evolution":  "RENASCER: Permaneça por 5 turnos e cumpra as Condições do Saci, Espírito do Vento para substituir esta carta.",
+        "revisao":  null,
+        "special":  "Uma vez por turno, coloque o Truque do Saci do descarte ou baralho no campo e ative o efeito dela.",
+        "power_life":  "3",
+        "image_processing_error":  null,
+        "evolution_line":  "Saci, Espírito do Vento",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/458469482_Saci__Mestre_da_Confus_o.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "",
+        "name":  "Saci, Mestre da Confusão",
+        "rarity":  "Limitada",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "6943526f5ae27441d38cacb5",
+        "created_date":  "2025-12-18T01:01:35.405000",
+        "updated_date":  "2026-07-16T18:01:52.411000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Noturnos do seu campo recebem +1",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "40",
+        "updatedField":  "Informações Adicionais",
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/a3b39491f_Cuca__Senhora_dos_Sonhos_thumb.webp",
+        "level":  "NVE",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/48923c406_CucaSenhoradosSonhos.jpg",
+        "evolution_data":  null,
+        "collection":  "Éther 000",
+        "evolution":  "Condição: Descarte todas as cartas da sua mão para colocar essa carta em preparação.",
+        "revisao":  "Finalizada",
+        "special":  "Se você tiver a Cuca, Bruxa do lago no seu campo ative o especial dela.",
+        "power_life":  "7",
+        "image_processing_error":  null,
+        "evolution_line":  "Descartes",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/ced6840fe_Cuca__Senhora_dos_Sonhos.webp",
+        "additional_info":  "Sobre a Condição:\nPara colocar Cuca em preparação da sua mão para o campo, é obrigatório ter pelo menos 1 carta na mão para descartar.\nQuando Cuca vai para o campo do Éther ou Descarte, não é necessário descartar nenhuma carta para colocá-la em preparação.\n\nEm ambos os casos, no próximo turno, Cuca fica ativa.",
+        "lastUpdatedWhen":  "2026-06-04",
+        "effect":  "Enquanto houver Noite, todo descarte do oponente vai para o Éther.",
+        "name":  "Cuca, Senhora dos Sonhos",
+        "rarity":  "Limitada",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "6943526f5ae27441d38caca1",
+        "created_date":  "2025-12-18T01:01:35.405000",
+        "updated_date":  "2026-07-16T18:14:27.463000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Seres do Oceano do seu campo recebem +2",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "39",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/c6455cd57_Iara__Voz_das_Profundezas_thumb.webp",
+        "level":  "NV3",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/2db42e05d_Iara-Rascunho.jpg",
+        "evolution_data":  null,
+        "collection":  "Éther 000",
+        "evolution":  "Renascer: Permaneça por 5 turnos e cumpra as Condições* da Iara, Terror dos Homens para substituir esta carta.",
+        "revisao":  "Finalizada",
+        "special":  "Controle a criatura mais forte do oponente neste turno para atacar a vida ou outra carta.",
+        "power_life":  "5",
+        "image_processing_error":  null,
+        "evolution_line":  "Iara, Terror dos Homens",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/c72dcc348_Iara__Voz_das_Profundezas.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "",
+        "name":  "Iara, Voz das Profundezas",
+        "rarity":  "Limitada",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "6943526f5ae27441d38caca0",
+        "created_date":  "2025-12-18T01:01:35.405000",
+        "updated_date":  "2026-07-16T18:10:02.864000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Folclores do seu campo recebem +1",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "43",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/812fcbc93_Guardi_o_Flamejante_thumb.webp",
+        "level":  "NV2",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/6e6803cd9_GuardiaoFlamejante.jpg",
+        "evolution_data":  null,
+        "collection":  "Éther 000",
+        "evolution":  "SEQUÊNCIA: Permaneça por 3 turnos ou tenha 10 ou menos pontos de vida.",
+        "revisao":  null,
+        "special":  "Dê -5 a última criatura do oponente que entrou no campo.",
+        "power_life":  "4",
+        "image_processing_error":  null,
+        "evolution_line":  "Boitatá, Vigia das Chamas",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/4e2b21662_Guardi_o_Flamejante.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "-1 com Ciência no campo.",
+        "name":  "Guardião Flamejante",
+        "rarity":  "Limitada",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "6943526f5ae27441d38cacb9",
+        "created_date":  "2025-12-18T01:01:35.405000",
+        "updated_date":  "2026-07-16T18:10:31.123000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Seres do Oceano do seu campo recebem +1",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "37",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/b53f86905_Sereia_Encantadora_thumb.webp",
+        "level":  "NV2",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/10dfe6192_SereiaEncantadora.jpg",
+        "evolution_data":  null,
+        "collection":  "Éther 000",
+        "evolution":  "SEQUÊNCIA: Permaneça por 6 turnos ou com 3 Música ativa no seu campo.",
+        "revisao":  null,
+        "special":  "Desative as pilhas do adversário nesse turno ao entrar no campo.",
+        "power_life":  "2",
+        "image_processing_error":  null,
+        "evolution_line":  "Iara, Voz das Profundezas",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/72a30e711_Sereia_Encantadora.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "-1 com Ciência no campo.",
+        "name":  "Sereia Encantadora",
+        "rarity":  "Limitada",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "6943526f5ae27441d38cacb8",
+        "created_date":  "2025-12-18T01:01:35.405000",
+        "updated_date":  "2026-07-16T18:00:59.768000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Folclores do seu campo recebem +1",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "100",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/b91577527_Esp_rito_Travesso_thumb.webp",
+        "level":  "NV2",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/4fd43dbd3_EspiritoTravesso-OK.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "SEQUÊNCIA: Permaneça por 2 turnos ou tenha Híbrido no seu campo.",
+        "revisao":  "Finalizada",
+        "special":  "Descarte uma carta da sua mão para o oponente descartar um também.",
+        "power_life":  "3",
+        "image_processing_error":  null,
+        "evolution_line":  "Caipora, Guardiã das Trilhas",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/7b5e0c6c5_Esp_rito_Travesso.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "-2 com Ciência no campo.",
+        "name":  "Espírito Travesso",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac873",
+        "created_date":  "2025-11-30T03:31:11.903000",
+        "updated_date":  "2026-07-16T18:13:02.512000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Folclores do seu campo recebem +1",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "94",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/d640564a9_Crian_a_da_Mata_thumb.webp",
+        "level":  "NV1",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/42332e54f_crianca-da-mata-alternativa-BqXHXleS.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "SEQUÊNCIA: Permaneça por 2 turnos ou tenha Híbrido no seu campo.",
+        "revisao":  "Finalizada",
+        "special":  "Descarte uma carta da sua mão para o oponente descartar também.",
+        "power_life":  "2",
+        "image_processing_error":  null,
+        "evolution_line":  "Espírito Travesso",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/bf6eeb5e6_Crian_a_da_Mata.webp",
+        "additional_info":  "nota: atualizar imagem",
+        "lastUpdatedWhen":  null,
+        "effect":  "-2 com Ciência no campo.",
+        "name":  "Criança da Mata",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac83f",
+        "created_date":  "2025-11-30T03:31:11.903000",
+        "updated_date":  "2026-07-16T18:14:34.698000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Folclores do seu campo recebem +1",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "99",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/edf910039_Crian_a_da_Mata_thumb.webp",
+        "level":  "NV1",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/de9ed6e5b_CrianadaMata.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "SEQUÊNCIA: Permaneça por 2 turnos ou tenha Híbrido no seu campo.",
+        "revisao":  "Finalizada",
+        "special":  "Descarte uma carta da sua mão para o oponente descartar também.",
+        "power_life":  "2",
+        "image_processing_error":  null,
+        "evolution_line":  "Espírito Travesso",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/18656ed4b_Crian_a_da_Mata.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "-2 com Ciência no campo.",
+        "name":  "Criança da Mata",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac87e",
+        "created_date":  "2025-11-30T03:31:11.903000",
+        "updated_date":  "2026-07-16T18:14:32.220000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Folclores do seu campo recebem +1",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "102",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/e6eea8deb_Nai___Estrela_das__guas_thumb.webp",
+        "level":  "NVE",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/01adc119b_Naia-OK.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "CONDIÇÕES: Coloque essa carta no campo se houver Noite e Vitória-Régia, Renasce no seu campo",
+        "revisao":  null,
+        "special":  "Aumente em 1 os seus pontos de vida. No próximo turno essa carta fica em preparação.",
+        "power_life":  "2",
+        "image_processing_error":  null,
+        "evolution_line":  "",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/81d0b99a2_Nai___Estrela_das__guas.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "",
+        "name":  "Naiá, Estrela das Águas",
+        "rarity":  "Rara",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac7e8",
+        "created_date":  "2025-11-30T03:31:11.902000",
+        "updated_date":  "2026-07-16T18:05:32.341000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "354",
+        "updatedField":  "Classe, Especial",
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore/Ocultos",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/6704273c6_Corpo_Seco__Esquecido_thumb.webp",
+        "level":  "NVE",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/b5cbb4a89_Corpo-Seco-OK.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "CONDIÇÃO: Para colocar ativa no seu campo, perca 5 pontos de vida.",
+        "revisao":  "Finalizada",
+        "special":  "No seu turno, equipe esta carta a uma criatura; Ela recebe -1.\nSe a vida da criatura chegar a 0, mova esta carta para a próxima criatura à direita.\nEste efeito é ativado toda vez que Sangue for colocado no campo.",
+        "power_life":  "0",
+        "image_processing_error":  null,
+        "evolution_line":  "",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/f4ce2b2b7_Corpo_Seco__Esquecido.webp",
+        "additional_info":  "Mecânica da carta exemplificada:\nDa sua mão para o campo, você perde 5 de vida e coloca essa carta em uma criatura (se ele entrar sem criatura por ter 0 vai para descarte);\nColocando em uma criatura, imediatamente a criatura alvo recebe -1;\nSe a criatura conectada for derrotada, o Corpo-seco se move para a proxima a direita, tirando -1 da criatura alvo;\nSe for a ultima carta a direita, ele deve ser movido para a primeira criatura da esquerda. \nToda vez que colocar Pilha Sangue no campo, o especial é ativado, tirando -1 da criatura alvo novamente.",
+        "lastUpdatedWhen":  "2026-05-12",
+        "effect":  "",
+        "name":  "Corpo-Seco, Esquecido",
+        "rarity":  "Rara",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac803",
+        "created_date":  "2025-11-30T03:31:11.902000",
+        "updated_date":  "2026-07-16T18:15:19.073000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Noturno do seu campo recebem +1",
+        "year":  "2025",
+        "description":  "CONDIÇÃO: Coloque essa carta em preparação. Depois descarte todas as cartas da sua mão. No seu próximo turno, Cuca fica ativa.",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "353",
+        "updatedField":  "Informações Adicionais",
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/fbd2c9b56_Cuca__Senhora_dos_Sonhos_thumb.webp",
+        "level":  "NVE",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/4c08c393d_CucaSenhoradosSonhos-OK.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "",
+        "revisao":  "Em validação",
+        "special":  "Ative o especial da Cuca, Bruxa do lago você tiver ela ativa no seu campo.",
+        "power_life":  "7",
+        "image_processing_error":  null,
+        "evolution_line":  "",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/dfa39fbb9_Cuca__Senhora_dos_Sonhos.webp",
+        "additional_info":  "Sobre a Condição:\nPara colocar Cuca em preparação da sua mão para o campo, é obrigatório ter pelo menos 1 carta na mão para descartar.\nQuando Cuca vai para o campo do Éther ou Descarte, não é necessário descartar nenhuma carta para colocá-la em preparação.\n\nEm ambos os casos, no próximo turno, Cuca fica ativa.",
+        "lastUpdatedWhen":  "2026-06-04",
+        "effect":  "Enquanto houver Noite, todo descarte do oponente vai para o Éther.",
+        "name":  "Cuca, Senhora dos Sonhos",
+        "rarity":  "Rara",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac7fc",
+        "created_date":  "2025-11-30T03:31:11.902000",
+        "updated_date":  "2026-07-16T18:14:24.911000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Folclores do seu campo recebem +2",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "82",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/1e0d5ad19_Curupira__Mestre_das_Trilhas_thumb.webp",
+        "level":  "NV3",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/044b5c265_Curupira-Rabiscos.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "RENASCER: Permaneça por 5 turnos e cumpra as Condições do Curupira, Senhor da Mata.",
+        "revisao":  "Finalizada",
+        "special":  "Coloque o Saci, Mestre da Confusão da sua mão em preparação.",
+        "power_life":  "7",
+        "image_processing_error":  null,
+        "evolution_line":  "Curupira, Senhor da Mata",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/a1eff7097_Curupira__Mestre_das_Trilhas.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "",
+        "name":  "Curupira, Mestre das Trilhas",
+        "rarity":  "Rara",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac7e6",
+        "created_date":  "2025-11-30T03:31:11.902000",
+        "updated_date":  "2026-07-16T18:14:14.076000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Seres do Oceano do seu campo recebem +2",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "800",
+        "updatedField":  null,
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  null,
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/f387f0731_Iara__Voz_das_Profundezas_thumb.webp",
+        "level":  "NV3",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/663006f5c_iara-profundezas--ro8gJmK.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "RENASCER: Permanecer por 5 turnos e cumprir as Condições da Iara, Terror dos Homens para substituir esta carta.",
+        "revisao":  "Em validação",
+        "special":  "Controle a criatura mais forte do oponente neste turno para atacar a vida ou outra carta.",
+        "power_life":  "5",
+        "image_processing_error":  null,
+        "evolution_line":  "Iara, Terror dos Homens",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/d675b2f02_Iara__Voz_das_Profundezas.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  null,
+        "effect":  "",
+        "name":  "Iara, Voz das Profundezas",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac7cf",
+        "created_date":  "2025-11-30T03:31:11.901000",
+        "updated_date":  "2026-07-16T18:09:56.158000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    },
+    {
+        "synergy":  "Folclores do seu campo recebem +1",
+        "year":  "2025",
+        "description":  "",
+        "type":  "Criatura",
+        "turns":  null,
+        "number":  "96",
+        "updatedField":  "Especial",
+        "where_to_find":  "Booster Eras Místicas",
+        "class":  "Folclore",
+        "creation":  "",
+        "thumbnail":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/4cf2a6e70_Serpente_de_Brasa_thumb.webp",
+        "level":  "NV1",
+        "effect_data":  null,
+        "image_url":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/5a2abf81b_SerpentedeBrasa-OK.jpg",
+        "evolution_data":  null,
+        "collection":  "Eras Místicas",
+        "evolution":  "SEQUÊNCIA: Permaneça por 3 turnos ou consiga ativar o especial no seu turno",
+        "revisao":  "Finalizada",
+        "special":  "Sua criatura do seu lado direito recebe -1 para a última criatura do oponente colocada em campo receber -2.",
+        "power_life":  "2",
+        "image_processing_error":  null,
+        "evolution_line":  "Guardião Flamejante",
+        "img_url_webp":  "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/c3b1b513a_Serpente_de_Brasa.webp",
+        "additional_info":  "",
+        "lastUpdatedWhen":  "2026-06-12",
+        "effect":  "-1 com Ciência no campo.",
+        "name":  "Serpente de Brasa",
+        "rarity":  "Comum",
+        "illustrator":  "Wellington Ferreira",
+        "id":  "692bba7f0d78f8c124fac7d3",
+        "created_date":  "2025-11-30T03:31:11.901000",
+        "updated_date":  "2026-07-16T18:00:48.608000",
+        "created_by_id":  "6912332eab8c933c5d5a16ae",
+        "created_by":  "ketsumaru.lacerda@gmail.com",
+        "is_sample":  false
+    }
+]
