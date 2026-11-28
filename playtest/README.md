@@ -12,8 +12,8 @@ Ambiente de simulação automatizada e playtest competitivo de baralhos do **Ét
 
 - **[`simulador.ps1`](file:///c:/Users/Hakawa/workspace/agent-ether/playtest/simulador.ps1)**: Script PowerShell de execução dos testes e duelos.
 - **[`EtherSim.cs`](file:///c:/Users/Hakawa/workspace/agent-ether/playtest/EtherSim.cs)**: Motor de regras em C# e Avaliador de Estados com Pesos Neurais.
-- **[`deck_oceano.json`](file:///c:/Users/Hakawa/workspace/agent-ether/playtest/deck_oceano.json)**: Baralho focado na máxima sinergia de Seres do Oceano (40 cartas).
-- **[`deck_vampiro.json`](file:///c:/Users/Hakawa/workspace/agent-ether/playtest/deck_vampiro.json)**: Baralho focado no arquétipo de Vampiros / Sangue (40 cartas).
+- **[`deck_oceano.json`](file:///c:/Users/Hakawa/workspace/agent-ether/jsons/playtest/deck_oceano.json)**: Baralho focado na máxima sinergia de Seres do Oceano (40 cartas).
+- **[`deck_vampiro.json`](file:///c:/Users/Hakawa/workspace/agent-ether/jsons/playtest/deck_vampiro.json)**: Baralho focado no arquétipo de Vampiros / Sangue (40 cartas).
 - **[`deck_oceano_guia.md`](file:///c:/Users/Hakawa/workspace/agent-ether/playtest/deck_oceano_guia.md)**: Guia tático detalhado com combos e linhas de evolução do Oceano.
 
 ---
@@ -24,21 +24,21 @@ Ambiente de simulação automatizada e playtest competitivo de baralhos do **Ét
 Executa 1 partida narrando todas as decisões da IA (Mulligan, Turno 0, compras, ativações de Pilha, evoluções em slots, trades em combate e dano direto):
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File playtest/simulador.ps1 -DeckA "playtest/deck_oceano.json" -DeckB "playtest/deck_vampiro.json" -VerboseMatch
+powershell -ExecutionPolicy Bypass -File playtest/simulador.ps1 -DeckA "jsons/playtest/deck_oceano.json" -DeckB "jsons/playtest/deck_vampiro.json" -VerboseMatch
 ```
 
 ### 2. Simulação Monte Carlo (Torneio Estatístico)
 Executa $N$ partidas (ex: 100 jogos) alternando quem começa primeiro para determinar com precisão qual baralho é superior:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File playtest/simulador.ps1 -DeckA "playtest/deck_oceano.json" -DeckB "playtest/deck_vampiro.json" -TotalMatches 100
+powershell -ExecutionPolicy Bypass -File playtest/simulador.ps1 -DeckA "jsons/playtest/deck_oceano.json" -DeckB "jsons/playtest/deck_vampiro.json" -TotalMatches 100
 ```
 
 ### 3. Testando Outras Classes
 Você pode testar quaisquer dois baralhos JSON do workspace:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File playtest/simulador.ps1 -DeckA "fada/fada.json" -DeckB "folclore/folclore.json" -TotalMatches 50
+powershell -ExecutionPolicy Bypass -File playtest/simulador.ps1 -DeckA "cards/fada/fada.json" -DeckB "cards/folclore/folclore.json" -TotalMatches 50
 ```
 
 ---

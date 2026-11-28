@@ -1,0 +1,196 @@
+{
+    "deck_name": "Noite Cortante (Anti-Marionetes)",
+    "deck_type": "Vampiro Aggro / Anti-Marionetes",
+    "total_cards": 44,
+    "cards": [
+        {
+            "card_id": "692bba7f0d78f8c124fac87b",
+            "card_name": "Filha da Névoa",
+            "card_class": "Vampiro",
+            "card_type": "Criatura",
+            "card_level": "NV1",
+            "card_power_life": "2",
+            "quantity": 3
+        },
+        {
+            "card_id": "692bba7f0d78f8c124fac7f1",
+            "card_name": "Vampiro Devoto",
+            "card_class": "Vampiro",
+            "card_type": "Criatura",
+            "card_level": "NV1",
+            "card_power_life": "2",
+            "quantity": 3
+        },
+        {
+            "card_id": "692bba7f0d78f8c124fac858",
+            "card_name": "Vampiro de Konal",
+            "card_class": "Vampiro",
+            "card_type": "Criatura",
+            "card_level": "NV1",
+            "card_power_life": "2",
+            "quantity": 2
+        },
+        {
+            "card_id": "692bba7f0d78f8c124fac806",
+            "card_name": "Servo da Lua Pálida",
+            "card_class": "Vampiro",
+            "card_type": "Criatura",
+            "card_level": "NV1",
+            "card_power_life": "2",
+            "quantity": 2
+        },
+        {
+            "card_id": "692bba7f0d78f8c124fac82d",
+            "card_name": "Vampiro da Penumbra",
+            "card_class": "Vampiro",
+            "card_type": "Criatura",
+            "card_level": "NV1",
+            "card_power_life": "2",
+            "quantity": 2
+        },
+        {
+            "card_id": "692bba7f0d78f8c124fac83e",
+            "card_name": "Vampiro das Tumbas",
+            "card_class": "Vampiro",
+            "card_type": "Criatura",
+            "card_level": "NV1",
+            "card_power_life": "2",
+            "quantity": 2
+        },
+        {
+            "card_id": "692bba7f0d78f8c124fac807",
+            "card_name": "Vassalo de Sangue",
+            "card_class": "Vampiro",
+            "card_type": "Criatura",
+            "card_level": "NV1",
+            "card_power_life": "2",
+            "quantity": 2
+        },
+        {
+            "card_id": "692bba7f0d78f8c124fac80a",
+            "card_name": "Carrasco Noturno",
+            "card_class": "Vampiro",
+            "card_type": "Criatura",
+            "card_level": "NV2",
+            "card_power_life": "3",
+            "quantity": 2
+        },
+        {
+            "card_id": "692bba7f0d78f8c124fac84f",
+            "card_name": "Duque da Escuridão",
+            "card_class": "Vampiro",
+            "card_type": "Criatura",
+            "card_level": "NV2",
+            "card_power_life": "2",
+            "quantity": 2
+        },
+        {
+            "card_id": "692bba7f0d78f8c124fac7e4",
+            "card_name": "Guardião Escarlate",
+            "card_class": "Vampiro",
+            "card_type": "Criatura",
+            "card_level": "NV2",
+            "card_power_life": "3",
+            "quantity": 2
+        },
+        {
+            "card_id": "692bba7f0d78f8c124fac7ca",
+            "card_name": "Vampiro Noturno",
+            "card_class": "Vampiro",
+            "card_type": "Criatura",
+            "card_level": "NV2",
+            "card_power_life": "4",
+            "quantity": 2
+        },
+        {
+            "card_id": "692bba7f0d78f8c124fac85c",
+            "card_name": "Korn, Filho da Noite",
+            "card_class": "Vampiro",
+            "card_type": "Criatura",
+            "card_level": "NV3",
+            "card_power_life": "4",
+            "quantity": 2
+        },
+        {
+            "card_id": "698b56da27d5f87f08bf8bc3",
+            "card_name": "Kamilla, Dama do Fim",
+            "card_class": "Vampiro",
+            "card_type": "Criatura",
+            "card_level": "NV3",
+            "card_power_life": "2",
+            "quantity": 2
+        },
+        {
+            "card_id": "69558c61356c1aacdf14714f",
+            "card_name": "Varlock, Ancião Imortal",
+            "card_class": "Vampiro",
+            "card_type": "Criatura",
+            "card_level": "NVE",
+            "card_power_life": "9",
+            "quantity": 1
+        },
+        {
+            "card_id": "69716b4d0fbf4f7600b274a0",
+            "card_name": "Castelo de Ébano",
+            "card_class": "",
+            "card_type": "Terreno/Noite",
+            "card_level": "",
+            "card_power_life": "",
+            "quantity": 2
+        },
+        {
+            "card_id": "692bba7f0d78f8c124fac8a3",
+            "card_name": "Pântano Sussurante",
+            "card_class": "",
+            "card_type": "Terreno/Noite",
+            "card_level": "",
+            "card_power_life": "",
+            "quantity": 1
+        },
+        {
+            "card_id": "695c41077bf719c4430c298c",
+            "card_name": "Abraço da Noite",
+            "card_class": "",
+            "card_type": "Efeito de ativação",
+            "card_level": "",
+            "card_power_life": "",
+            "quantity": 2
+        },
+        {
+            "card_id": "694437d9f3aa1a58bf3f5600",
+            "card_name": "Névoa do Boitatá",
+            "card_class": "",
+            "card_type": "Efeito de ativação",
+            "card_level": "",
+            "card_power_life": "",
+            "quantity": 2
+        },
+        {
+            "card_id": "69c197a3e33680eec4030691",
+            "card_name": "O Retorno",
+            "card_class": "",
+            "card_type": "Efeito de ativação",
+            "card_level": "",
+            "card_power_life": "",
+            "quantity": 2
+        },
+        {
+            "card_id": "692bba7f0d78f8c124fac890",
+            "card_name": "Banquete Carmesim",
+            "card_class": "",
+            "card_type": "Efeito de ativação",
+            "card_level": "",
+            "card_power_life": "",
+            "quantity": 2
+        },
+        {
+            "card_id": "69c199e0a1a87ab887591233",
+            "card_name": "Sangue",
+            "card_class": "",
+            "card_type": "Pilha",
+            "card_level": "",
+            "card_power_life": "",
+            "quantity": 4
+        }
+    ]
+}

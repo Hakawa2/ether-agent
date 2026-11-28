@@ -1,0 +1,157 @@
+{
+	"1": {
+		"cover_image": "",
+		"name": "Novo delírio ",
+		"description": "",
+		"card_count": {
+			"source": "36.0",
+			"parsedValue": 36
+		},
+		"deck_type": "Handlock",
+		"sharing": "Público",
+		"password": "",
+		"my_collections": [],
+		"cards": [
+			{
+				"card_id": "6997ca70278ec2b1be01a998",
+				"quantity": {
+					"source": "2.0",
+					"parsedValue": 2
+				}
+			},
+			{
+				"card_id": "692bba7f0d78f8c124fac7fa",
+				"quantity": {
+					"source": "1.0",
+					"parsedValue": 1
+				}
+			},
+			{
+				"card_id": "698f4f2aa819a52c8c32c837",
+				"quantity": {
+					"source": "2.0",
+					"parsedValue": 2
+				}
+			},
+			{
+				"card_id": "692bba7f0d78f8c124fac7ec",
+				"quantity": {
+					"source": "1.0",
+					"parsedValue": 1
+				}
+			},
+			{
+				"card_id": "698e2f885abd036955a1d7d1",
+				"quantity": {
+					"source": "1.0",
+					"parsedValue": 1
+				}
+			},
+			{
+				"card_id": "692bba7f0d78f8c124fac884",
+				"quantity": {
+					"source": "1.0",
+					"parsedValue": 1
+				}
+			},
+			{
+				"card_id": "6abaa3c8288511b70de0bc39",
+				"quantity": {
+					"source": "2.0",
+					"parsedValue": 2
+				}
+			},
+			{
+				"card_id": "692bba7f0d78f8c124fac7eb",
+				"quantity": {
+					"source": "1.0",
+					"parsedValue": 1
+				}
+			},
+			{
+				"card_id": "692bba7f0d78f8c124fac7fe",
+				"quantity": {
+					"source": "1.0",
+					"parsedValue": 1
+				}
+			},
+			{
+				"card_id": "6a5ae55bd6945b6a29ee1694",
+				"quantity": {
+					"source": "3.0",
+					"parsedValue": 3
+				}
+			},
+			{
+				"card_id": "692bba7f0d78f8c124fac809",
+				"quantity": {
+					"source": "2.0",
+					"parsedValue": 2
+				}
+			},
+			{
+				"card_id": "698f581335f7b8f257eddacc",
+				"quantity": {
+					"source": "3.0",
+					"parsedValue": 3
+				}
+			},
+			{
+				"card_id": "692bba7f0d78f8c124fac83f",
+				"quantity": {
+					"source": "3.0",
+					"parsedValue": 3
+				}
+			},
+			{
+				"card_id": "698e2b676290ca7e5021aaef",
+				"quantity": {
+					"source": "3.0",
+					"parsedValue": 3
+				}
+			},
+			{
+				"card_id": "69ec08e36481009cc0cc5b1f",
+				"quantity": {
+					"source": "3.0",
+					"parsedValue": 3
+				}
+			},
+			{
+				"card_id": "698e31f8316160d98d34e5cc",
+				"quantity": {
+					"source": "2.0",
+					"parsedValue": 2
+				}
+			},
+			{
+				"card_id": "6abac5af9e1fcc03d8999997",
+				"quantity": {
+					"source": "2.0",
+					"parsedValue": 2
+				}
+			},
+			{
+				"card_id": "6abaa50693d9291f7a174ede",
+				"quantity": {
+					"source": "1.0",
+					"parsedValue": 1
+				}
+			},
+			{
+				"card_id": "698e2efa31fb90e7708d329b",
+				"quantity": {
+					"source": "2.0",
+					"parsedValue": 2
+				}
+			}
+		],
+		"playtest": "sim",
+		"id": "6af634277d3ea97723c572f6",
+		"created_date": "2026-11-12T21:48:23.445000",
+		"updated_date": "2026-11-12T21:48:23.445000",
+		"created_by_id": "6a03bb692b12fa3342de67a5",
+		"created_by": "hakawa.alves@gmail.com",
+		"is_sample": false
+	}
+}

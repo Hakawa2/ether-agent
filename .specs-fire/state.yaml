@@ -1,0 +1,319 @@
+project:
+  name: Éther Training Arena
+  description: Treino local de Éther TCG com regras verificadas.
+  created: 2026-11-27T18:15:19-03:00
+  fire_version: 0.1.8
+workspace:
+  type: greenfield
+  structure: monolith
+  autonomy_bias: balanced
+intents:
+  - id: partida-completa-no-terminal
+    title: Jogar uma partida completa no terminal
+    status: in_progress
+    work_items:
+      - id: base-node
+        title: Montar a base Node.js, TypeScript e Vitest
+        status: completed
+        complexity: low
+        mode: autopilot
+        depends_on: []
+        run_id: run-agent-ether-001
+        completed_at: 2026-11-27T21:34:18.147Z
+      - id: mapear-regras
+        title: Mapear as regras do Éther
+        status: completed
+        complexity: medium
+        mode: confirm
+        depends_on: []
+        run_id: run-agent-ether-002
+        completed_at: 2026-11-27T21:44:47.615Z
+      - id: organizar-repositorio
+        title: Organizar o repositório e manter comandos na raiz
+        status: completed
+        complexity: medium
+        mode: confirm
+        depends_on:
+          - base-node
+        run_id: run-agent-ether-003
+        completed_at: 2026-11-27T21:48:17.386Z
+      - id: decks-e-catalogo
+        title: Definir os decks e carregar o catálogo
+        status: completed
+        complexity: medium
+        mode: confirm
+        depends_on:
+          - base-node
+          - mapear-regras
+        run_id: run-agent-ether-004
+        completed_at: 2026-11-27T21:56:19.920Z
+      - id: sessao-e-mulligan
+        title: Abrir uma sessão e implementar mulligan
+        status: completed
+        complexity: medium
+        mode: confirm
+        depends_on:
+          - decks-e-catalogo
+        run_id: run-agent-ether-005
+        completed_at: 2026-11-27T21:59:27.175Z
+      - id: turno-zero
+        title: Preparar a partida e executar o Turno 0
+        status: completed
+        complexity: medium
+        mode: confirm
+        depends_on:
+          - sessao-e-mulligan
+        run_id: run-agent-ether-006
+        completed_at: 2026-11-27T22:03:50.109Z
+      - id: ciclo-de-turnos
+        title: Executar o ciclo de turnos
+        status: completed
+        complexity: medium
+        mode: confirm
+        depends_on:
+          - turno-zero
+        run_id: run-agent-ether-007
+        completed_at: 2026-11-27T22:13:27.495Z
+      - id: combate-e-vitoria
+        title: Resolver combate e vitória
+        status: pending
+        complexity: medium
+        mode: confirm
+        depends_on:
+          - ciclo-de-turnos
+      - id: evolucoes
+        title: Implementar as evoluções dos decks
+        status: pending
+        complexity: medium
+        mode: confirm
+        depends_on:
+          - ciclo-de-turnos
+      - id: efeitos-e-prioridades
+        title: Resolver efeitos e prioridades
+        status: completed
+        complexity: high
+        mode: validate
+        depends_on:
+          - ciclo-de-turnos
+        run_id: run-agent-ether-009
+        completed_at: 2026-11-27T22:42:57.051Z
+      - id: inventariar-ativacoes-armadilhas
+        title: Inventariar Efeitos de Ativação e Armadilhas
+        status: completed
+        complexity: low
+        mode: autopilot
+        depends_on: []
+        run_id: run-agent-ether-012
+        completed_at: 2026-11-27T22:51:20.292Z
+      - id: mapear-efeitos-de-ativacao
+        title: Mapear os 67 Efeitos de Ativação
+        status: pending
+        complexity: medium
+        mode: confirm
+        depends_on:
+          - inventariar-ativacoes-armadilhas
+      - id: mapear-armadilhas
+        title: Mapear as 3 Armadilhas
+        status: pending
+        complexity: medium
+        mode: confirm
+        depends_on:
+          - inventariar-ativacoes-armadilhas
+      - id: consolidar-mecanicas-de-efeitos
+        title: Consolidar as mecânicas de efeitos
+        status: pending
+        complexity: medium
+        mode: confirm
+        depends_on:
+          - mapear-efeitos-de-ativacao
+          - mapear-armadilhas
+      - id: partida-integrada
+        title: Verificar a partida inteira pelo terminal
+        status: pending
+        complexity: medium
+        mode: confirm
+        depends_on:
+          - combate-e-vitoria
+          - evolucoes
+          - efeitos-e-prioridades
+      - id: planejar-expansao
+        title: Planejar a cobertura além dos dois decks
+        status: pending
+        complexity: medium
+        mode: confirm
+        depends_on:
+          - partida-integrada
+  - id: mesa-web-ether
+    title: Jogar Éther na mesa web
+    status: in_progress
+    work_items:
+      - id: base-frontend
+        title: Montar a base do frontend
+        status: completed
+        complexity: medium
+        mode: confirm
+        depends_on:
+          - base-node
+        run_id: run-agent-ether-008
+        completed_at: 2026-11-27T22:25:58.407Z
+      - id: playmat-dois-jogadores
+        title: Renderizar o playmat dos dois jogadores
+        status: completed
+        complexity: medium
+        mode: confirm
+        depends_on:
+          - base-frontend
+        run_id: run-agent-ether-010
+        completed_at: 2026-11-27T22:35:32.126Z
+      - id: sessao-web
+        title: Conectar a sessão de partida à UI
+        status: completed
+        complexity: medium
+        mode: confirm
+        depends_on:
+          - base-frontend
+          - turno-zero
+        run_id: run-agent-ether-011
+        completed_at: 2026-11-27T22:42:34.136Z
+      - id: mulligan-web
+        title: Exibir a mão inicial e permitir mulligan
+        status: completed
+        complexity: medium
+        mode: confirm
+        depends_on:
+          - playmat-dois-jogadores
+          - sessao-web
+        run_id: run-agent-ether-013
+        completed_at: 2026-11-27T22:55:15.257Z
+      - id: turno-zero-web
+        title: Jogar o Turno 0 por cliques
+        status: completed
+        complexity: medium
+        mode: confirm
+        depends_on:
+          - mulligan-web
+        run_id: run-agent-ether-014
+        completed_at: 2026-11-27T22:59:56.297Z
+      - id: partida-completa-web
+        title: Jogar uma partida completa na mesa
+        status: pending
+        complexity: high
+        mode: validate
+        depends_on:
+          - turno-zero-web
+          - partida-integrada
+runs:
+  active: []
+  completed:
+    - id: run-agent-ether-001
+      scope: single
+      work_items:
+        - id: base-node
+          intent: partida-completa-no-terminal
+          mode: autopilot
+      started: 2026-11-27T21:32:52.583Z
+      completed: 2026-11-27T21:34:18.147Z
+    - id: run-agent-ether-002
+      scope: single
+      work_items:
+        - id: mapear-regras
+          intent: partida-completa-no-terminal
+          mode: confirm
+      started: 2026-11-27T21:42:10.133Z
+      completed: 2026-11-27T21:44:47.615Z
+    - id: run-agent-ether-003
+      scope: single
+      work_items:
+        - id: organizar-repositorio
+          intent: partida-completa-no-terminal
+          mode: confirm
+      started: 2026-11-27T21:46:11.721Z
+      completed: 2026-11-27T21:48:17.386Z
+    - id: run-agent-ether-004
+      scope: single
+      work_items:
+        - id: decks-e-catalogo
+          intent: partida-completa-no-terminal
+          mode: confirm
+      started: 2026-11-27T21:53:14.221Z
+      completed: 2026-11-27T21:56:19.920Z
+    - id: run-agent-ether-005
+      scope: single
+      work_items:
+        - id: sessao-e-mulligan
+          intent: partida-completa-no-terminal
+          mode: confirm
+      started: 2026-11-27T21:57:13.747Z
+      completed: 2026-11-27T21:59:27.175Z
+    - id: run-agent-ether-006
+      scope: single
+      work_items:
+        - id: turno-zero
+          intent: partida-completa-no-terminal
+          mode: confirm
+      started: 2026-11-27T22:00:47.811Z
+      completed: 2026-11-27T22:03:50.109Z
+    - id: run-agent-ether-007
+      scope: single
+      work_items:
+        - id: ciclo-de-turnos
+          intent: partida-completa-no-terminal
+          mode: confirm
+      started: 2026-11-27T22:10:36.242Z
+      completed: 2026-11-27T22:13:27.495Z
+    - id: run-agent-ether-008
+      scope: single
+      work_items:
+        - id: base-frontend
+          intent: mesa-web-ether
+          mode: confirm
+      started: 2026-11-27T22:16:57.736Z
+      completed: 2026-11-27T22:25:58.407Z
+    - id: run-agent-ether-010
+      scope: single
+      work_items:
+        - id: playmat-dois-jogadores
+          intent: mesa-web-ether
+          mode: confirm
+      started: 2026-11-27T22:33:57.397Z
+      completed: 2026-11-27T22:35:32.126Z
+    - id: run-agent-ether-011
+      scope: single
+      work_items:
+        - id: sessao-web
+          intent: mesa-web-ether
+          mode: confirm
+      started: 2026-11-27T22:38:09.378Z
+      completed: 2026-11-27T22:42:34.136Z
+    - id: run-agent-ether-009
+      scope: single
+      work_items:
+        - id: efeitos-e-prioridades
+          intent: partida-completa-no-terminal
+          mode: validate
+      started: 2026-11-27T22:17:06.458Z
+      completed: 2026-11-27T22:42:57.051Z
+    - id: run-agent-ether-012
+      scope: single
+      work_items:
+        - id: inventariar-ativacoes-armadilhas
+          intent: partida-completa-no-terminal
+          mode: autopilot
+      started: 2026-11-27T22:50:48.396Z
+      completed: 2026-11-27T22:51:20.292Z
+    - id: run-agent-ether-013
+      scope: single
+      work_items:
+        - id: mulligan-web
+          intent: mesa-web-ether
+          mode: confirm
+      started: 2026-11-27T22:50:56.634Z
+      completed: 2026-11-27T22:55:15.257Z
+    - id: run-agent-ether-014
+      scope: single
+      work_items:
+        - id: turno-zero-web
+          intent: mesa-web-ether
+          mode: confirm
+      started: 2026-11-27T22:56:19.220Z
+      completed: 2026-11-27T22:59:56.297Z

@@ -10,13 +10,13 @@
     - Modos: Partida detalhada com narração turno a turno ou Simulação Monte Carlo estatística.
 
 .EXAMPLE
-    powershell -ExecutionPolicy Bypass -File playtest/simulador.ps1 -DeckA "playtest/deck_oceano.json" -DeckB "playtest/deck_vampiro.json" -TotalMatches 100
-    powershell -ExecutionPolicy Bypass -File playtest/simulador.ps1 -DeckA "playtest/deck_oceano.json" -DeckB "playtest/deck_vampiro.json" -VerboseMatch
+    powershell -ExecutionPolicy Bypass -File playtest/simulador.ps1 -DeckA "jsons/playtest/deck_oceano.json" -DeckB "jsons/playtest/deck_vampiro.json" -TotalMatches 100
+    powershell -ExecutionPolicy Bypass -File playtest/simulador.ps1 -DeckA "jsons/playtest/deck_oceano.json" -DeckB "jsons/playtest/deck_vampiro.json" -VerboseMatch
 #>
 
 param(
-    [string]$DeckA = "playtest\deck_oceano.json",
-    [string]$DeckB = "playtest\deck_vampiro.json",
+    [string]$DeckA = "jsons\playtest\deck_oceano.json",
+    [string]$DeckB = "jsons\playtest\deck_vampiro.json",
     [int]$TotalMatches = 100,
     [switch]$VerboseMatch = $false
 )

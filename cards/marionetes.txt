@@ -1,0 +1,88 @@
+Base
+Marionetista e suas Regras
+
+O Marionetista é uma criatura que pode ser enviada ou descartada, mas não tem Poder ou Vida, então ele não recebe buff, não pode atacar e nem defender, já que a carta não tem poder ou vida nela.
+Marionetista
+
+O Marionetista é uma criatura, que fica no slot junto com outras criaturas, totalizando 5 espaços
+
+é a chave principal para as marionetes funcionarem.
+
+O Servan tem um custo para ativar o Especial de uma Marionete (criatura) e um custo para controlar a criatura do oponente.
+
+Todo turno assim que o Servan é colocado no campo, você cria uma Pilha Fios.
+
+No turno de preparação você pode colocar o Servan + Marionete e já descartar a Pilha Fios criado e ativar o especial da Marionete que colocou.
+
+Exemplo
+Bonecos de Pano
+
+Conecta em uma criatura e compra uma carta
+
+Você coloca o Servan, ele cria uma Pilha, coloca os Bonecos de Pano, conecta o Boneco no próprio Servan, e já compra uma carta.
+
+Para poder comprar novamente, precisa apenas Ter mais Pilhas Fios, e conectar em outra criatura, para o Especial ser ativado.
+Regras do Marionetista
+
+Regras
+O Marionetista tem algumas regras
+
+    1Só pode 1 Marionetista diferente em cada deck (a carta faz parte do Baralho), e até 3 cópias do mesmo Marionetista.
+    2Marionetista cria Pilha de Fios no Turno de Preparação (0) assim que entra no campo.
+    3Quando o Marionetista for descartado ou enviado ao Éther, você pode descartar uma Marionete da sua mão ou do seu campo e colocar no campo o Marionetista do descarte ou do Éther no seu turno de ataque, defesa ou no passe do oponente.
+    4Enquanto houver Marionete no seu campo, o Marionetista não pode ser enviado ao Éther ou descartado.
+    5O Marionetista tem Prioridade em ativar o especial de uma Marionete antes do especial ou efeito de criatura.
+
+Exemplo
+Menino Exilado
+
+O oponente desce uma Menino Exilado, que descarta uma Nv1. Então descarta o BoNecos de Panos, você pode descartar uma Pilha Fios e comprar a carta mas vai perder a criatura.
+
+Se o Menino Exilado, for no Boneco Costurado, você pode descartar 1 Pilha com o Servan, conectar o Costurado no Menino Exilado e causar 2 de dano no menino exilado.
+
+Mas o efeito de remoção do Menino exilado vai acontecer, a diferença é que o Costurado vai para descarte
+Controle
+
+Na Partida
+Agora vamos falar sobre o que você pode fazer durante a partida
+
+Se tiver Pilha Fios, você pode descartar com o Servan ativando um Especial de uma criatura, conectando em uma criatura sua ou do oponente, isso pode ir sendo feito enquanto houver Pilha Fios
+
+Controle
+Como funciona o Controle do Servan?
+
+Conectar é diferente de Controlar
+
+Conectar, você apenas conecta para ativar algum especial de Marionete.
+
+Controlar, você tem o controle da criatura.
+
+Para o Servan
+
+Você descarta 3 Pilhas Fios, escolha uma Marionete sua que controla uma criatura do oponente.
+
+Controle
+O que você pode fazer quando tem uma criatura controlada?
+
+Quando tem criatura controlada, você pode atacar apenas com a criatura controlada, no caso com a criatura do oponente, ele escolhe se ele quer defender com a criatura dele mesmo ou não.
+
+Mesmo controlada, ele pode atacar, descartar ou defender com a criatura dele.
+
+Quando uma criatura esta controlada, e esta sendo atacado, pode defender apenas com a Marionete não com a criatura que esta sendo controlada, a criatura controlada poder ser usada apenas para atacar.
+
+Você pode tirar o controle e controlar outra criatura se houver Pilhas Fios para descartar.
+Cartas Especiais
+
+Carta
+Lucy, Obra Prima - Nv3
+
+Ela das cartas de Mariontes, ela não depende do Marionetista para ativar o especial, apenas precisa ter Pilhas Fios.
+
+Carta
+Criação Secreta - Instantâneo
+
+O +1 as marionetes ganham no turno, depois o bônus é perdido.
+
+Exemplo
+
+Se a carta tiver 1 e for para 2 e tomar 1 de dano, final do turno ele perde o +1 e vai para descarte

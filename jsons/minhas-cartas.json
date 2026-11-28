@@ -1,0 +1,284 @@
+[
+    {
+        "deck_type": "eu tenho fé",
+        "password": "913319",
+        "cards": [
+            {
+                "card_id": "692bba7f0d78f8c124fac839",
+                "quantity": {
+                    "source": "1.0",
+                    "parsedValue": 1
+                }
+            },
+            {
+                "card_id": "698e31f8316160d98d34e5cc",
+                "quantity": {
+                    "source": "2.0",
+                    "parsedValue": 2
+                }
+            },
+            {
+                "card_id": "6a5ae55bd6945b6a29ee1694",
+                "quantity": {
+                    "source": "3.0",
+                    "parsedValue": 3
+                }
+            },
+            {
+                "card_id": "698e2b676290ca7e5021aaef",
+                "quantity": {
+                    "source": "3.0",
+                    "parsedValue": 3
+                }
+            },
+            {
+                "card_id": "692bba7f0d78f8c124fac83f",
+                "quantity": {
+                    "source": "3.0",
+                    "parsedValue": 3
+                }
+            },
+            {
+                "card_id": "698f581335f7b8f257eddacc",
+                "quantity": {
+                    "source": "3.0",
+                    "parsedValue": 3
+                }
+            },
+            {
+                "card_id": "698e33c88e4967d80b5268c2",
+                "quantity": {
+                    "source": "2.0",
+                    "parsedValue": 2
+                }
+            },
+            {
+                "card_id": "692bba7f0d78f8c124fac7c7",
+                "quantity": {
+                    "source": "1.0",
+                    "parsedValue": 1
+                }
+            },
+            {
+                "card_id": "692bba7f0d78f8c124fac862",
+                "quantity": {
+                    "source": "1.0",
+                    "parsedValue": 1
+                }
+            },
+            {
+                "card_id": "698e2a32a9d10fccd955f696",
+                "quantity": {
+                    "source": "3.0",
+                    "parsedValue": 3
+                }
+            },
+            {
+                "card_id": "692bba7f0d78f8c124fac809",
+                "quantity": {
+                    "source": "3.0",
+                    "parsedValue": 3
+                }
+            },
+            {
+                "card_id": "692bba7f0d78f8c124fac865",
+                "quantity": {
+                    "source": "3.0",
+                    "parsedValue": 3
+                }
+            },
+            {
+                "card_id": "692bba7f0d78f8c124fac7d1",
+                "quantity": {
+                    "source": "2.0",
+                    "parsedValue": 2
+                }
+            },
+            {
+                "card_id": "698f4f2aa819a52c8c32c837",
+                "quantity": {
+                    "source": "2.0",
+                    "parsedValue": 2
+                }
+            },
+            {
+                "card_id": "692bba7f0d78f8c124fac7ea",
+                "quantity": {
+                    "source": "2.0",
+                    "parsedValue": 2
+                }
+            },
+            {
+                "card_id": "692bba7f0d78f8c124fac826",
+                "quantity": {
+                    "source": "1.0",
+                    "parsedValue": 1
+                }
+            },
+            {
+                "card_id": "69ec08e36481009cc0cc5b1f",
+                "quantity": {
+                    "source": "3.0",
+                    "parsedValue": 3
+                }
+            }
+        ],
+        "name": "Delirio coletivo",
+        "description": "Existe uma ciencia, mas a mente do palhaço só ele entende",
+        "cover_image": "",
+        "my_collections": [],
+        "sharing": "Protegido",
+        "playtest": "não",
+        "card_count": {
+            "source": "38.0",
+            "parsedValue": 38
+        },
+        "id": "6ab45d4e46a92edecf8815ef",
+        "created_date": "2026-09-23T23:14:22.772000",
+        "updated_date": "2026-09-24T00:18:59.407000",
+        "created_by_id": "6a03bb692b12fa3342de67a5",
+        "created_by": "hakawa.alves@gmail.com",
+        "is_sample": false
+    },
+    {
+        "deck_type": "fé minha",
+        "password": "",
+        "cards": [
+            {
+                "card_id": "692bba7f0d78f8c124fac884",
+                "quantity": {
+                    "source": "2.0",
+                    "parsedValue": 2
+                }
+            },
+            {
+                "card_id": "692bba7f0d78f8c124fac7de",
+                "quantity": {
+                    "source": "2.0",
+                    "parsedValue": 2
+                }
+            },
+            {
+                "card_id": "6997ca70278ec2b1be01a998",
+                "quantity": {
+                    "source": "2.0",
+                    "parsedValue": 2
+                }
+            },
+            {
+                "card_id": "6a5ae99c9a9bb1c2b572f182",
+                "quantity": {
+                    "source": "3.0",
+                    "parsedValue": 3
+                }
+            },
+            {
+                "card_id": "692bba7f0d78f8c124fac882",
+                "quantity": {
+                    "source": "2.0",
+                    "parsedValue": 2
+                }
+            },
+            {
+                "card_id": "692bba7f0d78f8c124fac7cb",
+                "quantity": {
+                    "source": "3.0",
+                    "parsedValue": 3
+                }
+            },
+            {
+                "card_id": "692bba7f0d78f8c124fac840",
+                "quantity": {
+                    "source": "2.0",
+                    "parsedValue": 2
+                }
+            },
+            {
+                "card_id": "692bba7f0d78f8c124fac841",
+                "quantity": {
+                    "source": "2.0",
+                    "parsedValue": 2
+                }
+            },
+            {
+                "card_id": "692bba7f0d78f8c124fac818",
+                "quantity": {
+                    "source": "3.0",
+                    "parsedValue": 3
+                }
+            },
+            {
+                "card_id": "692bba7f0d78f8c124fac7c2",
+                "quantity": {
+                    "source": "3.0",
+                    "parsedValue": 3
+                }
+            },
+            {
+                "card_id": "692bba7f0d78f8c124fac89d",
+                "quantity": {
+                    "source": "3.0",
+                    "parsedValue": 3
+                }
+            },
+            {
+                "card_id": "698b580dbeafc227178305b2",
+                "quantity": {
+                    "source": "3.0",
+                    "parsedValue": 3
+                }
+            },
+            {
+                "card_id": "692bba7f0d78f8c124fac7fa",
+                "quantity": {
+                    "source": "1.0",
+                    "parsedValue": 1
+                }
+            },
+            {
+                "card_id": "692bba7f0d78f8c124fac7ec",
+                "quantity": {
+                    "source": "1.0",
+                    "parsedValue": 1
+                }
+            },
+            {
+                "card_id": "692bba7f0d78f8c124fac7c8",
+                "quantity": {
+                    "source": "2.0",
+                    "parsedValue": 2
+                }
+            },
+            {
+                "card_id": "698e31f8316160d98d34e5cc",
+                "quantity": {
+                    "source": "2.0",
+                    "parsedValue": 2
+                }
+            },
+            {
+                "card_id": "698e2f885abd036955a1d7d1",
+                "quantity": {
+                    "source": "1.0",
+                    "parsedValue": 1
+                }
+            }
+        ],
+        "name": "Maré Alta",
+        "description": "Delirio meu",
+        "cover_image": "",
+        "my_collections": [],
+        "sharing": "Público",
+        "playtest": "não",
+        "card_count": {
+            "source": "37.0",
+            "parsedValue": 37
+        },
+        "id": "6ab2bab0faa72995ecf56d82",
+        "created_date": "2026-09-22T17:28:16.522000",
+        "updated_date": "2026-09-22T17:47:14.646000",
+        "created_by_id": "6a03bb692b12fa3342de67a5",
+        "created_by": "hakawa.alves@gmail.com",
+        "is_sample": false
+    }
+]

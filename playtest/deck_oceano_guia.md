@@ -2,7 +2,7 @@
 
 Deck construído para playtest com foco na **máxima sinergia do arquétipo Seres do Oceano**, explorando acúmulo de **Pilhas de Maré**, buffs contínuos de **Sinergia (+1/+2)** e aceleração de compras de cartas.
 
-Arquivo do baralho: [deck_oceano.json](file:///c:/Users/Hakawa/workspace/agent-ether/playtest/deck_oceano.json) (40 cartas)
+Arquivo do baralho: [deck_oceano.json](file:///c:/Users/Hakawa/workspace/agent-ether/jsons/playtest/deck_oceano.json) (40 cartas)
 
 ---
 

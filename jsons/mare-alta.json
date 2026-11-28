@@ -1,0 +1,116 @@
+{
+    "cards": [
+        {
+            "card_id": "692bba7f0d78f8c124fac884",
+            "quantity": {
+                "source": "2.0",
+                "parsedValue": 2
+            }
+        },
+        {
+            "card_id": "692bba7f0d78f8c124fac7de",
+            "quantity": {
+                "source": "2.0",
+                "parsedValue": 2
+            }
+        },
+        {
+            "card_id": "6997ca70278ec2b1be01a998",
+            "quantity": {
+                "source": "2.0",
+                "parsedValue": 2
+            }
+        },
+        {
+            "card_id": "6a5ae99c9a9bb1c2b572f182",
+            "quantity": {
+                "source": "3.0",
+                "parsedValue": 3
+            }
+        },
+        {
+            "card_id": "692bba7f0d78f8c124fac882",
+            "quantity": {
+                "source": "2.0",
+                "parsedValue": 2
+            }
+        },
+        {
+            "card_id": "692bba7f0d78f8c124fac7cb",
+            "quantity": {
+                "source": "3.0",
+                "parsedValue": 3
+            }
+        },
+        {
+            "card_id": "692bba7f0d78f8c124fac840",
+            "quantity": {
+                "source": "2.0",
+                "parsedValue": 2
+            }
+        },
+        {
+            "card_id": "692bba7f0d78f8c124fac841",
+            "quantity": {
+                "source": "2.0",
+                "parsedValue": 2
+            }
+        },
+        {
+            "card_id": "692bba7f0d78f8c124fac818",
+            "quantity": {
+                "source": "3.0",
+                "parsedValue": 3
+            }
+        },
+        {
+            "card_id": "692bba7f0d78f8c124fac7c2",
+            "quantity": {
+                "source": "3.0",
+                "parsedValue": 3
+            }
+        },
+        {
+            "card_id": "692bba7f0d78f8c124fac89d",
+            "quantity": {
+                "source": "3.0",
+                "parsedValue": 3
+            }
+        },
+        {
+            "card_id": "698b580dbeafc227178305b2",
+            "quantity": {
+                "source": "3.0",
+                "parsedValue": 3
+            }
+        },
+        {
+            "card_id": "692bba7f0d78f8c124fac7fa",
+            "quantity": {
+                "source": "1.0",
+                "parsedValue": 1
+            }
+        },
+        {
+            "card_id": "692bba7f0d78f8c124fac7ec",
+            "quantity": {
+                "source": "1.0",
+                "parsedValue": 1
+            }
+        },
+        {
+            "card_id": "692bba7f0d78f8c124fac7c8",
+            "quantity": {
+                "source": "3.0",
+                "parsedValue": 3
+            }
+        },
+        {
+            "card_id": "698e2f885abd036955a1d7d1",
+            "quantity": {
+                "source": "1.0",
+                "parsedValue": 1
+            }
+        }
+    ]
+}

@@ -1,0 +1,157 @@
+{
+	"0": {
+		"cover_image": "",
+		"name": "NecroLock",
+		"description": "",
+		"card_count": {
+			"source": "36.0",
+			"parsedValue": 36
+		},
+		"deck_type": "handlock",
+		"sharing": "Público",
+		"password": "",
+		"my_collections": [],
+		"cards": [
+			{
+				"card_id": "69716addfb7903ae156d325b",
+				"quantity": {
+					"source": "1.0",
+					"parsedValue": 1
+				}
+			},
+			{
+				"card_id": "692bba7f0d78f8c124fac836",
+				"quantity": {
+					"source": "1.0",
+					"parsedValue": 1
+				}
+			},
+			{
+				"card_id": "695c41077bf719c4430c298c",
+				"quantity": {
+					"source": "2.0",
+					"parsedValue": 2
+				}
+			},
+			{
+				"card_id": "692bba7f0d78f8c124fac8a3",
+				"quantity": {
+					"source": "2.0",
+					"parsedValue": 2
+				}
+			},
+			{
+				"card_id": "692bba7f0d78f8c124fac7d1",
+				"quantity": {
+					"source": "2.0",
+					"parsedValue": 2
+				}
+			},
+			{
+				"card_id": "698e2f885abd036955a1d7d1",
+				"quantity": {
+					"source": "1.0",
+					"parsedValue": 1
+				}
+			},
+			{
+				"card_id": "692bba7f0d78f8c124fac7ec",
+				"quantity": {
+					"source": "1.0",
+					"parsedValue": 1
+				}
+			},
+			{
+				"card_id": "692bba7f0d78f8c124fac7fa",
+				"quantity": {
+					"source": "1.0",
+					"parsedValue": 1
+				}
+			},
+			{
+				"card_id": "692bba7f0d78f8c124fac7eb",
+				"quantity": {
+					"source": "1.0",
+					"parsedValue": 1
+				}
+			},
+			{
+				"card_id": "692bba7f0d78f8c124fac875",
+				"quantity": {
+					"source": "2.0",
+					"parsedValue": 2
+				}
+			},
+			{
+				"card_id": "6a5ae5a24dc49462edbf697e",
+				"quantity": {
+					"source": "2.0",
+					"parsedValue": 2
+				}
+			},
+			{
+				"card_id": "692bba7f0d78f8c124fac809",
+				"quantity": {
+					"source": "3.0",
+					"parsedValue": 3
+				}
+			},
+			{
+				"card_id": "699921e6dd51bf21238e150d",
+				"quantity": {
+					"source": "3.0",
+					"parsedValue": 3
+				}
+			},
+			{
+				"card_id": "697abb94ac2c33c59b980942",
+				"quantity": {
+					"source": "2.0",
+					"parsedValue": 2
+				}
+			},
+			{
+				"card_id": "698e31f8316160d98d34e5cc",
+				"quantity": {
+					"source": "2.0",
+					"parsedValue": 2
+				}
+			},
+			{
+				"card_id": "692bba7f0d78f8c124fac83f",
+				"quantity": {
+					"source": "3.0",
+					"parsedValue": 3
+				}
+			},
+			{
+				"card_id": "692bba7f0d78f8c124fac7cd",
+				"quantity": {
+					"source": "3.0",
+					"parsedValue": 3
+				}
+			},
+			{
+				"card_id": "692bba7f0d78f8c124fac89c",
+				"quantity": {
+					"source": "1.0",
+					"parsedValue": 1
+				}
+			},
+			{
+				"card_id": "6abac5af9e1fcc03d8999997",
+				"quantity": {
+					"source": "3.0",
+					"parsedValue": 3
+				}
+			}
+		],
+		"playtest": "sim",
+		"id": "6b05ee47aa70462c398d18af",
+		"created_date": "2026-11-24T20:06:31.317000",
+		"updated_date": "2026-11-25T23:23:22.267000",
+		"created_by_id": "6a03bb692b12fa3342de67a5",
+		"created_by": "hakawa.alves@gmail.com",
+		"is_sample": false
+	}
+}

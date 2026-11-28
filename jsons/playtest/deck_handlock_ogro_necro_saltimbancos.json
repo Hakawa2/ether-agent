@@ -1,0 +1,3039 @@
+[
+    {
+        "synergy": "",
+        "year": "2026",
+        "description": "",
+        "type": "Criatura",
+        "turns": null,
+        "number": "453",
+        "updatedField": "Informações Adicionais",
+        "where_to_find": "Booster Eras Místicas",
+        "class": "Vampiro",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/5b43ac4ce_Zumbi_de_Umbra_thumb.webp",
+        "level": "NV1",
+        "effect_data": null,
+        "image_url": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/55a5a3a37_360x-ZumbideUnbra-OK.jpg",
+        "evolution_data": null,
+        "collection": "Eras Místicas",
+        "evolution": "SUBSTITUIR: Permaneça por 2 turnos, substitua e descarte essa carta.",
+        "revisao": "Finalizada",
+        "special": "Toda vez, ao ser derrotado, retorne essa carta ao campo ativo com +1\nO total ganho é permanente, não resseta ao voltar.",
+        "power_life": "1",
+        "image_processing_error": null,
+        "evolution_line": "Coveiro de Umbra",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/ba47eae4f_Zumbi_de_Umbra.webp",
+        "additional_info": "Simulando uma partida:\n\nZumbi atacou e o oponente bloqueou com outra carta\nO Zumbi foi a zero (derrotado) e vai para o descarte\nNo turno do jogador, ele retorna com 2 de vida\nSe for derrotado novamente, no próximo turno retorna com 3 de vida\nImportante: \n* Sinergias, buffs de terrenos e efeitos de ativação não contam ao retornar - são momentâneos.\n* Se o Zumbi for derrotado por Pântano Sussurante, o Especial não é ativado.\n\nComo utilizar o Contador\nNo ARENA: Use o contador de turno - toda vez que ele retornar, coloque 1 contador.\n\nNo físico: Você pode:\n* Colocar um dado no descarte\n* Deixar a carta fora do descarte, ao lado\n\nÉ obrigatorio o uso de marcador para a carta não retornar com o valor indevido ",
+        "lastUpdatedWhen": "2026-05-13",
+        "effect": "-1 com Celestiais no campo",
+        "name": "Zumbi de Umbra",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "697abb94ac2c33c59b980942",
+        "created_date": "2026-01-29T01:44:52.759000",
+        "updated_date": "2026-07-16T17:56:15.926000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "",
+        "year": "2026",
+        "description": "",
+        "type": "Criatura",
+        "turns": null,
+        "number": "453",
+        "updatedField": "Informações Adicionais",
+        "where_to_find": "Booster Eras Místicas",
+        "class": "Vampiro",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/5b43ac4ce_Zumbi_de_Umbra_thumb.webp",
+        "level": "NV1",
+        "effect_data": null,
+        "image_url": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/55a5a3a37_360x-ZumbideUnbra-OK.jpg",
+        "evolution_data": null,
+        "collection": "Eras Místicas",
+        "evolution": "SUBSTITUIR: Permaneça por 2 turnos, substitua e descarte essa carta.",
+        "revisao": "Finalizada",
+        "special": "Toda vez, ao ser derrotado, retorne essa carta ao campo ativo com +1\nO total ganho é permanente, não resseta ao voltar.",
+        "power_life": "1",
+        "image_processing_error": null,
+        "evolution_line": "Coveiro de Umbra",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/ba47eae4f_Zumbi_de_Umbra.webp",
+        "additional_info": "Simulando uma partida:\n\nZumbi atacou e o oponente bloqueou com outra carta\nO Zumbi foi a zero (derrotado) e vai para o descarte\nNo turno do jogador, ele retorna com 2 de vida\nSe for derrotado novamente, no próximo turno retorna com 3 de vida\nImportante: \n* Sinergias, buffs de terrenos e efeitos de ativação não contam ao retornar - são momentâneos.\n* Se o Zumbi for derrotado por Pântano Sussurante, o Especial não é ativado.\n\nComo utilizar o Contador\nNo ARENA: Use o contador de turno - toda vez que ele retornar, coloque 1 contador.\n\nNo físico: Você pode:\n* Colocar um dado no descarte\n* Deixar a carta fora do descarte, ao lado\n\nÉ obrigatorio o uso de marcador para a carta não retornar com o valor indevido ",
+        "lastUpdatedWhen": "2026-05-13",
+        "effect": "-1 com Celestiais no campo",
+        "name": "Zumbi de Umbra",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "697abb94ac2c33c59b980942",
+        "created_date": "2026-01-29T01:44:52.759000",
+        "updated_date": "2026-07-16T17:56:15.926000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "",
+        "year": "2026",
+        "description": "",
+        "type": "Criatura",
+        "turns": null,
+        "number": "453",
+        "updatedField": "Informações Adicionais",
+        "where_to_find": "Booster Eras Místicas",
+        "class": "Vampiro",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/5b43ac4ce_Zumbi_de_Umbra_thumb.webp",
+        "level": "NV1",
+        "effect_data": null,
+        "image_url": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/55a5a3a37_360x-ZumbideUnbra-OK.jpg",
+        "evolution_data": null,
+        "collection": "Eras Místicas",
+        "evolution": "SUBSTITUIR: Permaneça por 2 turnos, substitua e descarte essa carta.",
+        "revisao": "Finalizada",
+        "special": "Toda vez, ao ser derrotado, retorne essa carta ao campo ativo com +1\nO total ganho é permanente, não resseta ao voltar.",
+        "power_life": "1",
+        "image_processing_error": null,
+        "evolution_line": "Coveiro de Umbra",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/ba47eae4f_Zumbi_de_Umbra.webp",
+        "additional_info": "Simulando uma partida:\n\nZumbi atacou e o oponente bloqueou com outra carta\nO Zumbi foi a zero (derrotado) e vai para o descarte\nNo turno do jogador, ele retorna com 2 de vida\nSe for derrotado novamente, no próximo turno retorna com 3 de vida\nImportante: \n* Sinergias, buffs de terrenos e efeitos de ativação não contam ao retornar - são momentâneos.\n* Se o Zumbi for derrotado por Pântano Sussurante, o Especial não é ativado.\n\nComo utilizar o Contador\nNo ARENA: Use o contador de turno - toda vez que ele retornar, coloque 1 contador.\n\nNo físico: Você pode:\n* Colocar um dado no descarte\n* Deixar a carta fora do descarte, ao lado\n\nÉ obrigatorio o uso de marcador para a carta não retornar com o valor indevido ",
+        "lastUpdatedWhen": "2026-05-13",
+        "effect": "-1 com Celestiais no campo",
+        "name": "Zumbi de Umbra",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "697abb94ac2c33c59b980942",
+        "created_date": "2026-01-29T01:44:52.759000",
+        "updated_date": "2026-07-16T17:56:15.926000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "Folclores do seu campo recebem +1",
+        "year": "2025",
+        "description": "",
+        "type": "Criatura",
+        "turns": null,
+        "number": "94",
+        "updatedField": null,
+        "where_to_find": "Booster Eras Místicas",
+        "class": "Folclore",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/d640564a9_Crian_a_da_Mata_thumb.webp",
+        "level": "NV1",
+        "effect_data": null,
+        "image_url": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/42332e54f_crianca-da-mata-alternativa-BqXHXleS.jpg",
+        "evolution_data": null,
+        "collection": "Eras Místicas",
+        "evolution": "SEQUÊNCIA: Permaneça por 2 turnos ou tenha Híbrido no seu campo.",
+        "revisao": "Finalizada",
+        "special": "Descarte uma carta da sua mão para o oponente descartar também.",
+        "power_life": "2",
+        "image_processing_error": null,
+        "evolution_line": "Espírito Travesso",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/bf6eeb5e6_Crian_a_da_Mata.webp",
+        "additional_info": "nota: atualizar imagem",
+        "lastUpdatedWhen": null,
+        "effect": "-2 com Ciência no campo.",
+        "name": "Criança da Mata",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "692bba7f0d78f8c124fac83f",
+        "created_date": "2025-11-30T03:31:11.903000",
+        "updated_date": "2026-07-16T18:14:34.698000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "Folclores do seu campo recebem +1",
+        "year": "2025",
+        "description": "",
+        "type": "Criatura",
+        "turns": null,
+        "number": "94",
+        "updatedField": null,
+        "where_to_find": "Booster Eras Místicas",
+        "class": "Folclore",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/d640564a9_Crian_a_da_Mata_thumb.webp",
+        "level": "NV1",
+        "effect_data": null,
+        "image_url": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/42332e54f_crianca-da-mata-alternativa-BqXHXleS.jpg",
+        "evolution_data": null,
+        "collection": "Eras Místicas",
+        "evolution": "SEQUÊNCIA: Permaneça por 2 turnos ou tenha Híbrido no seu campo.",
+        "revisao": "Finalizada",
+        "special": "Descarte uma carta da sua mão para o oponente descartar também.",
+        "power_life": "2",
+        "image_processing_error": null,
+        "evolution_line": "Espírito Travesso",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/bf6eeb5e6_Crian_a_da_Mata.webp",
+        "additional_info": "nota: atualizar imagem",
+        "lastUpdatedWhen": null,
+        "effect": "-2 com Ciência no campo.",
+        "name": "Criança da Mata",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "692bba7f0d78f8c124fac83f",
+        "created_date": "2025-11-30T03:31:11.903000",
+        "updated_date": "2026-07-16T18:14:34.698000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "Folclores do seu campo recebem +1",
+        "year": "2025",
+        "description": "",
+        "type": "Criatura",
+        "turns": null,
+        "number": "94",
+        "updatedField": null,
+        "where_to_find": "Booster Eras Místicas",
+        "class": "Folclore",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/d640564a9_Crian_a_da_Mata_thumb.webp",
+        "level": "NV1",
+        "effect_data": null,
+        "image_url": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/42332e54f_crianca-da-mata-alternativa-BqXHXleS.jpg",
+        "evolution_data": null,
+        "collection": "Eras Místicas",
+        "evolution": "SEQUÊNCIA: Permaneça por 2 turnos ou tenha Híbrido no seu campo.",
+        "revisao": "Finalizada",
+        "special": "Descarte uma carta da sua mão para o oponente descartar também.",
+        "power_life": "2",
+        "image_processing_error": null,
+        "evolution_line": "Espírito Travesso",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/bf6eeb5e6_Crian_a_da_Mata.webp",
+        "additional_info": "nota: atualizar imagem",
+        "lastUpdatedWhen": null,
+        "effect": "-2 com Ciência no campo.",
+        "name": "Criança da Mata",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "692bba7f0d78f8c124fac83f",
+        "created_date": "2025-11-30T03:31:11.903000",
+        "updated_date": "2026-07-16T18:14:34.698000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "Vazio do seu campo recebem +1",
+        "year": "2026",
+        "description": "",
+        "type": "Criatura",
+        "turns": null,
+        "number": "371",
+        "updatedField": "Classe, Efeito",
+        "where_to_find": "Deck Precon Eras Místicas",
+        "class": "Folclore",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/dce2cd6f3_Menino_Exilado_thumb.webp",
+        "level": "NV1",
+        "effect_data": {
+            "effects": [
+                {
+                    "metadata": {
+                        "description": "Ao entrar em campo: descarte uma criatura NV1 do campo (qualquer lado) para esta carta ganhar +1 de poder."
+                    },
+                    "trapOptions": [],
+                    "subType": "Especial",
+                    "id": "menino_exilado_discard_nv1",
+                    "type": "on_play",
+                    "conditions": [
+                        {
+                            "turnPhase": null,
+                            "card_class": null,
+                            "field": "any",
+                            "excludeSelf": null,
+                            "card_name": null,
+                            "countItself": null,
+                            "type": "select_target",
+                            "card_type": null,
+                            "effect_id": null
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": null,
+                            "count": null,
+                            "card_name": null,
+                            "from": "field",
+                            "type": "discard_card",
+                            "message": null,
+                            "value": null,
+                            "card_id": null,
+                            "target": null
+                        }
+                    ],
+                    "target": {
+                        "type": "all_creatures",
+                        "filters": {
+                            "level": "NV1"
+                        }
+                    }
+                },
+                {
+                    "metadata": null,
+                    "trapOptions": [],
+                    "subType": "Especial",
+                    "id": "meninoExilado_powerup",
+                    "type": "aura",
+                    "conditions": [
+                        {
+                            "turnPhase": null,
+                            "card_class": null,
+                            "field": null,
+                            "excludeSelf": null,
+                            "card_name": null,
+                            "countItself": null,
+                            "type": "when_effect_applied",
+                            "card_type": null,
+                            "effect_id": "menino_exilado_discard_nv1"
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": "power",
+                            "count": null,
+                            "card_name": null,
+                            "from": null,
+                            "type": "stat_boost",
+                            "message": null,
+                            "value": 1,
+                            "card_id": null,
+                            "target": null
+                        }
+                    ],
+                    "target": {
+                        "type": "self",
+                        "filters": null
+                    }
+                },
+                {
+                    "metadata": {
+                        "description": "Criaturas da classe Vazio do seu campo recebem +1."
+                    },
+                    "trapOptions": [],
+                    "subType": null,
+                    "id": "menino_exilado_sinergia_vazio",
+                    "type": "sinergia",
+                    "conditions": [],
+                    "actions": [
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": "power",
+                            "count": null,
+                            "card_name": null,
+                            "from": null,
+                            "type": "stat_boost",
+                            "message": null,
+                            "value": 1,
+                            "card_id": null,
+                            "target": null
+                        }
+                    ],
+                    "target": {
+                        "type": "friendly_creatures",
+                        "filters": {
+                            "class": "Vazio"
+                        }
+                    }
+                }
+            ]
+        },
+        "image_url": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/d4f4ef283_Meninoexilado.jpg",
+        "evolution_data": {
+            "conditions": [
+                {
+                    "owner": null,
+                    "card_class": null,
+                    "field": null,
+                    "card_name": null,
+                    "countItself": null,
+                    "from": null,
+                    "type": "survive_turns",
+                    "card_type": null,
+                    "defeat_type": null,
+                    "value": 2
+                }
+            ],
+            "actions": [],
+            "evolution_type": "sequence",
+            "condition_operator": "AND"
+        },
+        "collection": "Eras Místicas",
+        "evolution": "SEQUÊNCIA: Permaneça por 2 turnos.",
+        "revisao": "Finalizada",
+        "special": "Descarte uma criatura NV1 do campo para essa carta ganhar +1",
+        "power_life": "1",
+        "image_processing_error": null,
+        "evolution_line": "Canto do Menino",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/78651e92b_Menino_Exilado.webp",
+        "additional_info": "",
+        "lastUpdatedWhen": "2026-05-05",
+        "effect": "",
+        "name": "Menino Exilado",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "698e31f8316160d98d34e5cc",
+        "created_date": "2026-02-12T20:03:04.011000",
+        "updated_date": "2026-07-16T18:07:02.084000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "Vazio do seu campo recebem +1",
+        "year": "2026",
+        "description": "",
+        "type": "Criatura",
+        "turns": null,
+        "number": "371",
+        "updatedField": "Classe, Efeito",
+        "where_to_find": "Deck Precon Eras Místicas",
+        "class": "Folclore",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/dce2cd6f3_Menino_Exilado_thumb.webp",
+        "level": "NV1",
+        "effect_data": {
+            "effects": [
+                {
+                    "metadata": {
+                        "description": "Ao entrar em campo: descarte uma criatura NV1 do campo (qualquer lado) para esta carta ganhar +1 de poder."
+                    },
+                    "trapOptions": [],
+                    "subType": "Especial",
+                    "id": "menino_exilado_discard_nv1",
+                    "type": "on_play",
+                    "conditions": [
+                        {
+                            "turnPhase": null,
+                            "card_class": null,
+                            "field": "any",
+                            "excludeSelf": null,
+                            "card_name": null,
+                            "countItself": null,
+                            "type": "select_target",
+                            "card_type": null,
+                            "effect_id": null
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": null,
+                            "count": null,
+                            "card_name": null,
+                            "from": "field",
+                            "type": "discard_card",
+                            "message": null,
+                            "value": null,
+                            "card_id": null,
+                            "target": null
+                        }
+                    ],
+                    "target": {
+                        "type": "all_creatures",
+                        "filters": {
+                            "level": "NV1"
+                        }
+                    }
+                },
+                {
+                    "metadata": null,
+                    "trapOptions": [],
+                    "subType": "Especial",
+                    "id": "meninoExilado_powerup",
+                    "type": "aura",
+                    "conditions": [
+                        {
+                            "turnPhase": null,
+                            "card_class": null,
+                            "field": null,
+                            "excludeSelf": null,
+                            "card_name": null,
+                            "countItself": null,
+                            "type": "when_effect_applied",
+                            "card_type": null,
+                            "effect_id": "menino_exilado_discard_nv1"
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": "power",
+                            "count": null,
+                            "card_name": null,
+                            "from": null,
+                            "type": "stat_boost",
+                            "message": null,
+                            "value": 1,
+                            "card_id": null,
+                            "target": null
+                        }
+                    ],
+                    "target": {
+                        "type": "self",
+                        "filters": null
+                    }
+                },
+                {
+                    "metadata": {
+                        "description": "Criaturas da classe Vazio do seu campo recebem +1."
+                    },
+                    "trapOptions": [],
+                    "subType": null,
+                    "id": "menino_exilado_sinergia_vazio",
+                    "type": "sinergia",
+                    "conditions": [],
+                    "actions": [
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": "power",
+                            "count": null,
+                            "card_name": null,
+                            "from": null,
+                            "type": "stat_boost",
+                            "message": null,
+                            "value": 1,
+                            "card_id": null,
+                            "target": null
+                        }
+                    ],
+                    "target": {
+                        "type": "friendly_creatures",
+                        "filters": {
+                            "class": "Vazio"
+                        }
+                    }
+                }
+            ]
+        },
+        "image_url": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/d4f4ef283_Meninoexilado.jpg",
+        "evolution_data": {
+            "conditions": [
+                {
+                    "owner": null,
+                    "card_class": null,
+                    "field": null,
+                    "card_name": null,
+                    "countItself": null,
+                    "from": null,
+                    "type": "survive_turns",
+                    "card_type": null,
+                    "defeat_type": null,
+                    "value": 2
+                }
+            ],
+            "actions": [],
+            "evolution_type": "sequence",
+            "condition_operator": "AND"
+        },
+        "collection": "Eras Místicas",
+        "evolution": "SEQUÊNCIA: Permaneça por 2 turnos.",
+        "revisao": "Finalizada",
+        "special": "Descarte uma criatura NV1 do campo para essa carta ganhar +1",
+        "power_life": "1",
+        "image_processing_error": null,
+        "evolution_line": "Canto do Menino",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/78651e92b_Menino_Exilado.webp",
+        "additional_info": "",
+        "lastUpdatedWhen": "2026-05-05",
+        "effect": "",
+        "name": "Menino Exilado",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "698e31f8316160d98d34e5cc",
+        "created_date": "2026-02-12T20:03:04.011000",
+        "updated_date": "2026-07-16T18:07:02.084000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "",
+        "year": "2025",
+        "description": "",
+        "type": "Criatura",
+        "turns": null,
+        "number": "274",
+        "updatedField": null,
+        "where_to_find": "Booster Eras Místicas",
+        "class": "Seres da Floresta",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/5268904a7_Ogro_dos_Cr_nios_thumb.webp",
+        "level": "NV1",
+        "effect_data": {
+            "effects": [
+                {
+                    "metadata": {
+                        "message": "Toda vez que outra criatura sua for para o descarte do campo, ganhe +1"
+                    },
+                    "trapOptions": [],
+                    "subType": "Especial",
+                    "id": "ogro_cranios_descarte",
+                    "type": "trigger",
+                    "conditions": [
+                        {
+                            "owner": "friendly",
+                            "turnPhase": null,
+                            "card_class": null,
+                            "field": null,
+                            "excludeSelf": null,
+                            "card_name": null,
+                            "countItself": null,
+                            "type": "on_creature_defeated",
+                            "card_type": null,
+                            "defeat_type": "any",
+                            "message": null,
+                            "effect_id": null
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "duration": "persistent",
+                            "max_count": null,
+                            "stat": "power",
+                            "field": null,
+                            "count": null,
+                            "card_name": null,
+                            "from": null,
+                            "type": "stat_boost",
+                            "message": null,
+                            "value": 1,
+                            "card_id": null,
+                            "target": "self"
+                        }
+                    ],
+                    "target": {
+                        "type": "self",
+                        "filters": null
+                    }
+                },
+                {
+                    "metadata": {
+                        "message": "Crie 1 Pilha Ossos"
+                    },
+                    "trapOptions": [],
+                    "subType": "Efeito",
+                    "id": "ogro_cranios_ossos",
+                    "type": "on_play",
+                    "conditions": [],
+                    "actions": [
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": null,
+                            "field": null,
+                            "count": 1,
+                            "card_name": "Ossos",
+                            "from": null,
+                            "type": "summon_token",
+                            "message": null,
+                            "value": null,
+                            "card_id": null,
+                            "target": null
+                        }
+                    ],
+                    "target": {
+                        "type": "no_target",
+                        "filters": null
+                    }
+                }
+            ]
+        },
+        "image_url": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/412129913_OgrodosCranios-OK.jpg",
+        "evolution_data": {
+            "conditions": [
+                {
+                    "owner": "friendly",
+                    "card_class": null,
+                    "field": null,
+                    "card_name": null,
+                    "countItself": null,
+                    "from": null,
+                    "type": "creatures_defeated",
+                    "card_type": null,
+                    "defeat_type": "any",
+                    "value": 2
+                }
+            ],
+            "actions": [],
+            "evolution_type": "sequence",
+            "condition_operator": "AND"
+        },
+        "collection": "Eras Místicas",
+        "evolution": "SEQUÊNCIA: Quando 2 criaturas suas são derrotadas ou descartadas do seu campo.",
+        "revisao": "Finalizada",
+        "special": "Toda vez que outra criatura sua for para descarte do campo, ganhe +1.",
+        "power_life": "2",
+        "image_processing_error": null,
+        "evolution_line": "Ogro dos Cem Dentes",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/31a4bc7f0_Ogro_dos_Cr_nios.webp",
+        "additional_info": "",
+        "lastUpdatedWhen": null,
+        "effect": "Crie 1 Pilha Ossos.",
+        "name": "Ogro dos Crânios",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "692bba7f0d78f8c124fac7cd",
+        "created_date": "2025-11-30T03:31:11.901000",
+        "updated_date": "2026-09-16T17:02:47.748000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "",
+        "year": "2025",
+        "description": "",
+        "type": "Criatura",
+        "turns": null,
+        "number": "274",
+        "updatedField": null,
+        "where_to_find": "Booster Eras Místicas",
+        "class": "Seres da Floresta",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/5268904a7_Ogro_dos_Cr_nios_thumb.webp",
+        "level": "NV1",
+        "effect_data": {
+            "effects": [
+                {
+                    "metadata": {
+                        "message": "Toda vez que outra criatura sua for para o descarte do campo, ganhe +1"
+                    },
+                    "trapOptions": [],
+                    "subType": "Especial",
+                    "id": "ogro_cranios_descarte",
+                    "type": "trigger",
+                    "conditions": [
+                        {
+                            "owner": "friendly",
+                            "turnPhase": null,
+                            "card_class": null,
+                            "field": null,
+                            "excludeSelf": null,
+                            "card_name": null,
+                            "countItself": null,
+                            "type": "on_creature_defeated",
+                            "card_type": null,
+                            "defeat_type": "any",
+                            "message": null,
+                            "effect_id": null
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "duration": "persistent",
+                            "max_count": null,
+                            "stat": "power",
+                            "field": null,
+                            "count": null,
+                            "card_name": null,
+                            "from": null,
+                            "type": "stat_boost",
+                            "message": null,
+                            "value": 1,
+                            "card_id": null,
+                            "target": "self"
+                        }
+                    ],
+                    "target": {
+                        "type": "self",
+                        "filters": null
+                    }
+                },
+                {
+                    "metadata": {
+                        "message": "Crie 1 Pilha Ossos"
+                    },
+                    "trapOptions": [],
+                    "subType": "Efeito",
+                    "id": "ogro_cranios_ossos",
+                    "type": "on_play",
+                    "conditions": [],
+                    "actions": [
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": null,
+                            "field": null,
+                            "count": 1,
+                            "card_name": "Ossos",
+                            "from": null,
+                            "type": "summon_token",
+                            "message": null,
+                            "value": null,
+                            "card_id": null,
+                            "target": null
+                        }
+                    ],
+                    "target": {
+                        "type": "no_target",
+                        "filters": null
+                    }
+                }
+            ]
+        },
+        "image_url": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/412129913_OgrodosCranios-OK.jpg",
+        "evolution_data": {
+            "conditions": [
+                {
+                    "owner": "friendly",
+                    "card_class": null,
+                    "field": null,
+                    "card_name": null,
+                    "countItself": null,
+                    "from": null,
+                    "type": "creatures_defeated",
+                    "card_type": null,
+                    "defeat_type": "any",
+                    "value": 2
+                }
+            ],
+            "actions": [],
+            "evolution_type": "sequence",
+            "condition_operator": "AND"
+        },
+        "collection": "Eras Místicas",
+        "evolution": "SEQUÊNCIA: Quando 2 criaturas suas são derrotadas ou descartadas do seu campo.",
+        "revisao": "Finalizada",
+        "special": "Toda vez que outra criatura sua for para descarte do campo, ganhe +1.",
+        "power_life": "2",
+        "image_processing_error": null,
+        "evolution_line": "Ogro dos Cem Dentes",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/31a4bc7f0_Ogro_dos_Cr_nios.webp",
+        "additional_info": "",
+        "lastUpdatedWhen": null,
+        "effect": "Crie 1 Pilha Ossos.",
+        "name": "Ogro dos Crânios",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "692bba7f0d78f8c124fac7cd",
+        "created_date": "2025-11-30T03:31:11.901000",
+        "updated_date": "2026-09-16T17:02:47.748000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "",
+        "year": "2025",
+        "description": "",
+        "type": "Criatura",
+        "turns": null,
+        "number": "274",
+        "updatedField": null,
+        "where_to_find": "Booster Eras Místicas",
+        "class": "Seres da Floresta",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/5268904a7_Ogro_dos_Cr_nios_thumb.webp",
+        "level": "NV1",
+        "effect_data": {
+            "effects": [
+                {
+                    "metadata": {
+                        "message": "Toda vez que outra criatura sua for para o descarte do campo, ganhe +1"
+                    },
+                    "trapOptions": [],
+                    "subType": "Especial",
+                    "id": "ogro_cranios_descarte",
+                    "type": "trigger",
+                    "conditions": [
+                        {
+                            "owner": "friendly",
+                            "turnPhase": null,
+                            "card_class": null,
+                            "field": null,
+                            "excludeSelf": null,
+                            "card_name": null,
+                            "countItself": null,
+                            "type": "on_creature_defeated",
+                            "card_type": null,
+                            "defeat_type": "any",
+                            "message": null,
+                            "effect_id": null
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "duration": "persistent",
+                            "max_count": null,
+                            "stat": "power",
+                            "field": null,
+                            "count": null,
+                            "card_name": null,
+                            "from": null,
+                            "type": "stat_boost",
+                            "message": null,
+                            "value": 1,
+                            "card_id": null,
+                            "target": "self"
+                        }
+                    ],
+                    "target": {
+                        "type": "self",
+                        "filters": null
+                    }
+                },
+                {
+                    "metadata": {
+                        "message": "Crie 1 Pilha Ossos"
+                    },
+                    "trapOptions": [],
+                    "subType": "Efeito",
+                    "id": "ogro_cranios_ossos",
+                    "type": "on_play",
+                    "conditions": [],
+                    "actions": [
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": null,
+                            "field": null,
+                            "count": 1,
+                            "card_name": "Ossos",
+                            "from": null,
+                            "type": "summon_token",
+                            "message": null,
+                            "value": null,
+                            "card_id": null,
+                            "target": null
+                        }
+                    ],
+                    "target": {
+                        "type": "no_target",
+                        "filters": null
+                    }
+                }
+            ]
+        },
+        "image_url": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/412129913_OgrodosCranios-OK.jpg",
+        "evolution_data": {
+            "conditions": [
+                {
+                    "owner": "friendly",
+                    "card_class": null,
+                    "field": null,
+                    "card_name": null,
+                    "countItself": null,
+                    "from": null,
+                    "type": "creatures_defeated",
+                    "card_type": null,
+                    "defeat_type": "any",
+                    "value": 2
+                }
+            ],
+            "actions": [],
+            "evolution_type": "sequence",
+            "condition_operator": "AND"
+        },
+        "collection": "Eras Místicas",
+        "evolution": "SEQUÊNCIA: Quando 2 criaturas suas são derrotadas ou descartadas do seu campo.",
+        "revisao": "Finalizada",
+        "special": "Toda vez que outra criatura sua for para descarte do campo, ganhe +1.",
+        "power_life": "2",
+        "image_processing_error": null,
+        "evolution_line": "Ogro dos Cem Dentes",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/31a4bc7f0_Ogro_dos_Cr_nios.webp",
+        "additional_info": "",
+        "lastUpdatedWhen": null,
+        "effect": "Crie 1 Pilha Ossos.",
+        "name": "Ogro dos Crânios",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "692bba7f0d78f8c124fac7cd",
+        "created_date": "2025-11-30T03:31:11.901000",
+        "updated_date": "2026-09-16T17:02:47.748000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "",
+        "year": "2026",
+        "description": "Toda vez, ao colocar uma criatura no seu campo, crie uma Pilha Ossos no seu campo.<br>-1 com Celestiais no campo",
+        "type": "Criatura",
+        "turns": null,
+        "number": "197",
+        "updatedField": "Onde Encontrar, Criação",
+        "where_to_find": "Booster Eras Místicas",
+        "class": "Ocultos",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/3723f746f_Colecionador_De_Ossos_thumb.webp",
+        "level": "NV1",
+        "effect_data": null,
+        "image_url": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/0653931ce_ColeiconardeOssos1.jpg",
+        "evolution_data": null,
+        "collection": "Eras Místicas",
+        "evolution": "SEQUÊNCIA: Permaneça por 2 turnos ou tenha 3x Osso no campo.",
+        "revisao": "Finalizada",
+        "special": "Toda vez, ao colocar uma criatura no seu campo, crie uma Pilha Ossos no seu campo.",
+        "power_life": "3",
+        "image_processing_error": null,
+        "evolution_line": "Guardião de Ossos",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/3c05bbfc2_Colecionador_De_Ossos.webp",
+        "additional_info": "",
+        "lastUpdatedWhen": "2026-04-24",
+        "effect": "-1 com Celestiais no campo",
+        "name": "Colecionador De Ossos",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "699921e6dd51bf21238e150d",
+        "created_date": "2026-02-21T03:09:26.165000",
+        "updated_date": "2026-07-16T18:15:41.015000",
+        "created_by_id": "6917c1854dc47878eb19971e",
+        "created_by": "wellferreirasantos7@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "",
+        "year": "2026",
+        "description": "Toda vez, ao colocar uma criatura no seu campo, crie uma Pilha Ossos no seu campo.<br>-1 com Celestiais no campo",
+        "type": "Criatura",
+        "turns": null,
+        "number": "197",
+        "updatedField": "Onde Encontrar, Criação",
+        "where_to_find": "Booster Eras Místicas",
+        "class": "Ocultos",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/3723f746f_Colecionador_De_Ossos_thumb.webp",
+        "level": "NV1",
+        "effect_data": null,
+        "image_url": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/0653931ce_ColeiconardeOssos1.jpg",
+        "evolution_data": null,
+        "collection": "Eras Místicas",
+        "evolution": "SEQUÊNCIA: Permaneça por 2 turnos ou tenha 3x Osso no campo.",
+        "revisao": "Finalizada",
+        "special": "Toda vez, ao colocar uma criatura no seu campo, crie uma Pilha Ossos no seu campo.",
+        "power_life": "3",
+        "image_processing_error": null,
+        "evolution_line": "Guardião de Ossos",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/3c05bbfc2_Colecionador_De_Ossos.webp",
+        "additional_info": "",
+        "lastUpdatedWhen": "2026-04-24",
+        "effect": "-1 com Celestiais no campo",
+        "name": "Colecionador De Ossos",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "699921e6dd51bf21238e150d",
+        "created_date": "2026-02-21T03:09:26.165000",
+        "updated_date": "2026-07-16T18:15:41.015000",
+        "created_by_id": "6917c1854dc47878eb19971e",
+        "created_by": "wellferreirasantos7@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "-1 com Celestiais no campo",
+        "year": "2025",
+        "description": "",
+        "type": "Criatura",
+        "turns": null,
+        "number": "198",
+        "updatedField": null,
+        "where_to_find": "Deck Precon Eras Místicas",
+        "class": "Ocultos",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/9aa7d6f32_Novico_da_Tumba_Vazia_thumb.webp",
+        "level": "NV1",
+        "effect_data": {
+            "effects": [
+                {
+                    "metadata": {},
+                    "trapOptions": [],
+                    "subType": "Efeito",
+                    "id": "celestiais_down",
+                    "type": "aura",
+                    "conditions": [
+                        {
+                            "turnPhase": null,
+                            "card_class": "Celestiais",
+                            "field": "any",
+                            "excludeSelf": null,
+                            "card_name": null,
+                            "countItself": null,
+                            "type": "if_card_in_field",
+                            "card_type": null,
+                            "message": null,
+                            "effect_id": null
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": "power",
+                            "field": null,
+                            "count": null,
+                            "card_name": null,
+                            "from": null,
+                            "type": "stat_boost",
+                            "message": null,
+                            "value": -1,
+                            "card_id": null,
+                            "target": null
+                        }
+                    ],
+                    "target": {
+                        "type": "self",
+                        "filters": {}
+                    }
+                },
+                {
+                    "metadata": {
+                        "description": "Se houver Ossário no campo, descarte uma carta da sua mão."
+                    },
+                    "trapOptions": [],
+                    "subType": "Efeito",
+                    "id": "novico_descarta_ossario",
+                    "type": "on_play",
+                    "conditions": [
+                        {
+                            "turnPhase": null,
+                            "card_class": null,
+                            "field": "friendly",
+                            "excludeSelf": null,
+                            "card_name": null,
+                            "countItself": null,
+                            "type": "if_card_in_field",
+                            "card_type": "Terreno/Ossário",
+                            "message": "É necessário ter um Ossário em campo para ativar o efeito de descarte",
+                            "effect_id": null
+                        },
+                        {
+                            "turnPhase": null,
+                            "card_class": null,
+                            "field": "friendly",
+                            "excludeSelf": null,
+                            "card_name": null,
+                            "countItself": null,
+                            "type": "select_target",
+                            "card_type": null,
+                            "message": null,
+                            "effect_id": null
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": null,
+                            "field": null,
+                            "count": null,
+                            "card_name": null,
+                            "from": "hand",
+                            "type": "discard_card",
+                            "message": null,
+                            "value": null,
+                            "card_id": null,
+                            "target": null
+                        }
+                    ],
+                    "target": {
+                        "type": "any_card",
+                        "filters": {}
+                    }
+                }
+            ]
+        },
+        "image_url": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/417218a58_360x-NoviodaTumbaVazia-OK.jpg",
+        "evolution_data": {
+            "conditions": [
+                {
+                    "owner": null,
+                    "card_class": null,
+                    "field": null,
+                    "card_name": null,
+                    "countItself": null,
+                    "from": null,
+                    "type": "discard_count",
+                    "card_type": null,
+                    "defeat_type": null,
+                    "value": 2
+                },
+                {
+                    "owner": null,
+                    "card_class": null,
+                    "field": "friendly",
+                    "card_name": "Ossos",
+                    "countItself": null,
+                    "from": null,
+                    "type": "card_in_field",
+                    "card_type": null,
+                    "defeat_type": null,
+                    "value": 3
+                }
+            ],
+            "actions": [],
+            "evolution_type": "sequence",
+            "condition_operator": "OR"
+        },
+        "collection": "Eras Místicas",
+        "evolution": "SEQUÊNCIA: Descarte 2 cartas ou tenha 3x Ossos ativos no campo",
+        "revisao": "Finalizada",
+        "special": "Se houver Ossário no campo descarte uma carta da sua mão.",
+        "power_life": "2",
+        "image_processing_error": null,
+        "evolution_line": "Cultista Ossífero",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/d92f0505a_Novico_da_Tumba_Vazia.webp",
+        "additional_info": "",
+        "lastUpdatedWhen": null,
+        "effect": "",
+        "name": "Novico da Tumba Vazia",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "692bba7f0d78f8c124fac808",
+        "created_date": "2025-11-30T03:31:11.902000",
+        "updated_date": "2026-09-14T18:29:29.246000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "-1 com Celestiais no campo",
+        "year": "2025",
+        "description": "",
+        "type": "Criatura",
+        "turns": null,
+        "number": "198",
+        "updatedField": null,
+        "where_to_find": "Deck Precon Eras Místicas",
+        "class": "Ocultos",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/9aa7d6f32_Novico_da_Tumba_Vazia_thumb.webp",
+        "level": "NV1",
+        "effect_data": {
+            "effects": [
+                {
+                    "metadata": {},
+                    "trapOptions": [],
+                    "subType": "Efeito",
+                    "id": "celestiais_down",
+                    "type": "aura",
+                    "conditions": [
+                        {
+                            "turnPhase": null,
+                            "card_class": "Celestiais",
+                            "field": "any",
+                            "excludeSelf": null,
+                            "card_name": null,
+                            "countItself": null,
+                            "type": "if_card_in_field",
+                            "card_type": null,
+                            "message": null,
+                            "effect_id": null
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": "power",
+                            "field": null,
+                            "count": null,
+                            "card_name": null,
+                            "from": null,
+                            "type": "stat_boost",
+                            "message": null,
+                            "value": -1,
+                            "card_id": null,
+                            "target": null
+                        }
+                    ],
+                    "target": {
+                        "type": "self",
+                        "filters": {}
+                    }
+                },
+                {
+                    "metadata": {
+                        "description": "Se houver Ossário no campo, descarte uma carta da sua mão."
+                    },
+                    "trapOptions": [],
+                    "subType": "Efeito",
+                    "id": "novico_descarta_ossario",
+                    "type": "on_play",
+                    "conditions": [
+                        {
+                            "turnPhase": null,
+                            "card_class": null,
+                            "field": "friendly",
+                            "excludeSelf": null,
+                            "card_name": null,
+                            "countItself": null,
+                            "type": "if_card_in_field",
+                            "card_type": "Terreno/Ossário",
+                            "message": "É necessário ter um Ossário em campo para ativar o efeito de descarte",
+                            "effect_id": null
+                        },
+                        {
+                            "turnPhase": null,
+                            "card_class": null,
+                            "field": "friendly",
+                            "excludeSelf": null,
+                            "card_name": null,
+                            "countItself": null,
+                            "type": "select_target",
+                            "card_type": null,
+                            "message": null,
+                            "effect_id": null
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": null,
+                            "field": null,
+                            "count": null,
+                            "card_name": null,
+                            "from": "hand",
+                            "type": "discard_card",
+                            "message": null,
+                            "value": null,
+                            "card_id": null,
+                            "target": null
+                        }
+                    ],
+                    "target": {
+                        "type": "any_card",
+                        "filters": {}
+                    }
+                }
+            ]
+        },
+        "image_url": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/417218a58_360x-NoviodaTumbaVazia-OK.jpg",
+        "evolution_data": {
+            "conditions": [
+                {
+                    "owner": null,
+                    "card_class": null,
+                    "field": null,
+                    "card_name": null,
+                    "countItself": null,
+                    "from": null,
+                    "type": "discard_count",
+                    "card_type": null,
+                    "defeat_type": null,
+                    "value": 2
+                },
+                {
+                    "owner": null,
+                    "card_class": null,
+                    "field": "friendly",
+                    "card_name": "Ossos",
+                    "countItself": null,
+                    "from": null,
+                    "type": "card_in_field",
+                    "card_type": null,
+                    "defeat_type": null,
+                    "value": 3
+                }
+            ],
+            "actions": [],
+            "evolution_type": "sequence",
+            "condition_operator": "OR"
+        },
+        "collection": "Eras Místicas",
+        "evolution": "SEQUÊNCIA: Descarte 2 cartas ou tenha 3x Ossos ativos no campo",
+        "revisao": "Finalizada",
+        "special": "Se houver Ossário no campo descarte uma carta da sua mão.",
+        "power_life": "2",
+        "image_processing_error": null,
+        "evolution_line": "Cultista Ossífero",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/d92f0505a_Novico_da_Tumba_Vazia.webp",
+        "additional_info": "",
+        "lastUpdatedWhen": null,
+        "effect": "",
+        "name": "Novico da Tumba Vazia",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "692bba7f0d78f8c124fac808",
+        "created_date": "2025-11-30T03:31:11.902000",
+        "updated_date": "2026-09-14T18:29:29.246000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "",
+        "year": "2026",
+        "description": "",
+        "type": "Criatura",
+        "turns": null,
+        "number": "305",
+        "updatedField": "Carta nova",
+        "where_to_find": "Lançamento Futuro",
+        "class": "Saltimbancos",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/a511f76c6_card_thumb.webp",
+        "level": "NV1",
+        "effect_data": null,
+        "image_url": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/219fcc556_1ee730c30_Gatamalabarista.jpg",
+        "evolution_data": null,
+        "collection": "Eras Místicas",
+        "evolution": "SEQUÊNCIA: Tenha acumulado 3 Aplausos em qualquer campo.",
+        "revisao": "Finalizada",
+        "special": "Descarte a carta do topo do baralho do oponente, se for criatura acumule 2 Aplausos.",
+        "power_life": "2",
+        "image_processing_error": null,
+        "evolution_line": "Gato dos Truques",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/e2f7580ba_card.webp",
+        "additional_info": "",
+        "lastUpdatedWhen": "2026-09-28",
+        "effect": "Compre 1 carta do seu baralho.",
+        "name": "Gata Malabarista",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "6abaa58d25ace59de9758499",
+        "created_date": "2026-09-28T17:36:13.589000",
+        "updated_date": "2026-09-28T17:36:13.589000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "",
+        "year": "2026",
+        "description": "",
+        "type": "Criatura",
+        "turns": null,
+        "number": "305",
+        "updatedField": "Carta nova",
+        "where_to_find": "Lançamento Futuro",
+        "class": "Saltimbancos",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/a511f76c6_card_thumb.webp",
+        "level": "NV1",
+        "effect_data": null,
+        "image_url": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/219fcc556_1ee730c30_Gatamalabarista.jpg",
+        "evolution_data": null,
+        "collection": "Eras Místicas",
+        "evolution": "SEQUÊNCIA: Tenha acumulado 3 Aplausos em qualquer campo.",
+        "revisao": "Finalizada",
+        "special": "Descarte a carta do topo do baralho do oponente, se for criatura acumule 2 Aplausos.",
+        "power_life": "2",
+        "image_processing_error": null,
+        "evolution_line": "Gato dos Truques",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/e2f7580ba_card.webp",
+        "additional_info": "",
+        "lastUpdatedWhen": "2026-09-28",
+        "effect": "Compre 1 carta do seu baralho.",
+        "name": "Gata Malabarista",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "6abaa58d25ace59de9758499",
+        "created_date": "2026-09-28T17:36:13.589000",
+        "updated_date": "2026-09-28T17:36:13.589000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "",
+        "year": "2026",
+        "description": "",
+        "type": "Criatura",
+        "turns": null,
+        "number": "305",
+        "updatedField": "Carta nova",
+        "where_to_find": "Lançamento Futuro",
+        "class": "Saltimbancos",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/a511f76c6_card_thumb.webp",
+        "level": "NV1",
+        "effect_data": null,
+        "image_url": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/219fcc556_1ee730c30_Gatamalabarista.jpg",
+        "evolution_data": null,
+        "collection": "Eras Místicas",
+        "evolution": "SEQUÊNCIA: Tenha acumulado 3 Aplausos em qualquer campo.",
+        "revisao": "Finalizada",
+        "special": "Descarte a carta do topo do baralho do oponente, se for criatura acumule 2 Aplausos.",
+        "power_life": "2",
+        "image_processing_error": null,
+        "evolution_line": "Gato dos Truques",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/e2f7580ba_card.webp",
+        "additional_info": "",
+        "lastUpdatedWhen": "2026-09-28",
+        "effect": "Compre 1 carta do seu baralho.",
+        "name": "Gata Malabarista",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "6abaa58d25ace59de9758499",
+        "created_date": "2026-09-28T17:36:13.589000",
+        "updated_date": "2026-09-28T17:36:13.589000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "",
+        "year": "2026",
+        "description": "",
+        "type": "Criatura",
+        "turns": null,
+        "number": "297",
+        "updatedField": "Carta nova",
+        "where_to_find": "Lançamento Futuro",
+        "class": "Saltimbancos",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/5e221802f_card_thumb.webp",
+        "level": "NV1",
+        "effect_data": null,
+        "image_url": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/996ee1cf8_3b914b055_GatadasPoesias.jpg",
+        "evolution_data": null,
+        "collection": "Eras Místicas",
+        "evolution": "SEQUÊNCIA: Tenha acumulado 3 Aplausos em qualquer campo.",
+        "revisao": "Finalizada",
+        "special": "Acumule 1 Aplausos por cada criatura Saltimbancos de qualquer campo e no descarte.",
+        "power_life": "2",
+        "image_processing_error": null,
+        "evolution_line": "Gata Escultora",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/9a5284bed_card.webp",
+        "additional_info": "",
+        "lastUpdatedWhen": "2026-09-28",
+        "effect": "Compre 1 carta do seu baralho.",
+        "name": "Gata das Poesias",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "6abac5af9e1fcc03d8999997",
+        "created_date": "2026-09-28T19:53:19.280000",
+        "updated_date": "2026-09-28T19:53:19.280000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "",
+        "year": "2026",
+        "description": "",
+        "type": "Criatura",
+        "turns": null,
+        "number": "297",
+        "updatedField": "Carta nova",
+        "where_to_find": "Lançamento Futuro",
+        "class": "Saltimbancos",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/5e221802f_card_thumb.webp",
+        "level": "NV1",
+        "effect_data": null,
+        "image_url": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/996ee1cf8_3b914b055_GatadasPoesias.jpg",
+        "evolution_data": null,
+        "collection": "Eras Místicas",
+        "evolution": "SEQUÊNCIA: Tenha acumulado 3 Aplausos em qualquer campo.",
+        "revisao": "Finalizada",
+        "special": "Acumule 1 Aplausos por cada criatura Saltimbancos de qualquer campo e no descarte.",
+        "power_life": "2",
+        "image_processing_error": null,
+        "evolution_line": "Gata Escultora",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/9a5284bed_card.webp",
+        "additional_info": "",
+        "lastUpdatedWhen": "2026-09-28",
+        "effect": "Compre 1 carta do seu baralho.",
+        "name": "Gata das Poesias",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "6abac5af9e1fcc03d8999997",
+        "created_date": "2026-09-28T19:53:19.280000",
+        "updated_date": "2026-09-28T19:53:19.280000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "",
+        "year": "2025",
+        "description": "",
+        "type": "Criatura",
+        "turns": null,
+        "number": "279",
+        "updatedField": "Evolução",
+        "where_to_find": "Deck Precon Eras Místicas",
+        "class": "Seres da Floresta",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/edb816b97_Ogro_dos_Cem_Dentes_thumb.webp",
+        "level": "NV2",
+        "effect_data": {
+            "effects": [
+                {
+                    "metadata": {
+                        "message": "Se houver Ossário no campo, descarte uma carta do oponente"
+                    },
+                    "trapOptions": [],
+                    "subType": "Especial",
+                    "id": "ogro_cem_dentes_ossario",
+                    "type": "on_play",
+                    "conditions": [
+                        {
+                            "owner": null,
+                            "turnPhase": null,
+                            "card_class": null,
+                            "field": "any",
+                            "excludeSelf": null,
+                            "card_name": null,
+                            "countItself": null,
+                            "type": "if_card_in_field",
+                            "card_type": "Terreno/Ossário",
+                            "defeat_type": null,
+                            "message": "Requer Terreno/Ossário em campo",
+                            "effect_id": null
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": null,
+                            "field": null,
+                            "count": 1,
+                            "card_name": null,
+                            "from": null,
+                            "type": "force_opponent_discard",
+                            "message": "Descarte uma carta do oponente",
+                            "value": null,
+                            "card_id": null,
+                            "target": null
+                        }
+                    ],
+                    "target": {
+                        "type": "opponent_player",
+                        "filters": null
+                    }
+                },
+                {
+                    "metadata": {
+                        "message": "Crie 2 Pilha Ossos"
+                    },
+                    "trapOptions": [],
+                    "subType": "Efeito",
+                    "id": "ogro_cem_dentes_ossos",
+                    "type": "on_play",
+                    "conditions": [],
+                    "actions": [
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": null,
+                            "field": null,
+                            "count": 2,
+                            "card_name": "Ossos",
+                            "from": null,
+                            "type": "summon_token",
+                            "message": null,
+                            "value": null,
+                            "card_id": null,
+                            "target": null
+                        }
+                    ],
+                    "target": {
+                        "type": "no_target",
+                        "filters": null
+                    }
+                }
+            ]
+        },
+        "image_url": "https://ethertcgoficial.vercel.app/assets/dos-cem-dentes-deck-CPj_49es.jpg",
+        "evolution_data": {
+            "conditions": [
+                {
+                    "owner": "friendly",
+                    "card_class": null,
+                    "field": null,
+                    "card_name": null,
+                    "countItself": null,
+                    "from": null,
+                    "type": "creatures_defeated",
+                    "card_type": null,
+                    "defeat_type": "any",
+                    "value": 2
+                }
+            ],
+            "actions": [],
+            "evolution_type": "sequence",
+            "condition_operator": "AND"
+        },
+        "collection": "Eras Místicas",
+        "evolution": "SEQUÊNCIA: Veja 2 criaturas suas sendo derrotadas (0) ou descartadas do campo.",
+        "revisao": "Finalizada",
+        "special": "Se houver Ossário no campo, descarte uma carta do oponente.",
+        "power_life": "6",
+        "image_processing_error": null,
+        "evolution_line": "Malakar, Trono de Ossos",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/1b0b837c2_Ogro_dos_Cem_Dentes.webp",
+        "additional_info": "O descarte uma carta, é apenas do oponente. O jogador pode escolher qual carta ele vai descartar do campo, e se for da mão o jogador escolhe a carta e o oponente escolhe a carta.",
+        "lastUpdatedWhen": "2026-06-05",
+        "effect": "Crie 2 Pilha Ossos.",
+        "name": "Ogro dos Cem Dentes",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "692bba7f0d78f8c124fac89c",
+        "created_date": "2025-11-30T03:31:11.904000",
+        "updated_date": "2026-09-16T17:02:47.748000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "",
+        "year": "2025",
+        "description": "",
+        "type": "Criatura",
+        "turns": null,
+        "number": "279",
+        "updatedField": "Evolução",
+        "where_to_find": "Deck Precon Eras Místicas",
+        "class": "Seres da Floresta",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/edb816b97_Ogro_dos_Cem_Dentes_thumb.webp",
+        "level": "NV2",
+        "effect_data": {
+            "effects": [
+                {
+                    "metadata": {
+                        "message": "Se houver Ossário no campo, descarte uma carta do oponente"
+                    },
+                    "trapOptions": [],
+                    "subType": "Especial",
+                    "id": "ogro_cem_dentes_ossario",
+                    "type": "on_play",
+                    "conditions": [
+                        {
+                            "owner": null,
+                            "turnPhase": null,
+                            "card_class": null,
+                            "field": "any",
+                            "excludeSelf": null,
+                            "card_name": null,
+                            "countItself": null,
+                            "type": "if_card_in_field",
+                            "card_type": "Terreno/Ossário",
+                            "defeat_type": null,
+                            "message": "Requer Terreno/Ossário em campo",
+                            "effect_id": null
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": null,
+                            "field": null,
+                            "count": 1,
+                            "card_name": null,
+                            "from": null,
+                            "type": "force_opponent_discard",
+                            "message": "Descarte uma carta do oponente",
+                            "value": null,
+                            "card_id": null,
+                            "target": null
+                        }
+                    ],
+                    "target": {
+                        "type": "opponent_player",
+                        "filters": null
+                    }
+                },
+                {
+                    "metadata": {
+                        "message": "Crie 2 Pilha Ossos"
+                    },
+                    "trapOptions": [],
+                    "subType": "Efeito",
+                    "id": "ogro_cem_dentes_ossos",
+                    "type": "on_play",
+                    "conditions": [],
+                    "actions": [
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": null,
+                            "field": null,
+                            "count": 2,
+                            "card_name": "Ossos",
+                            "from": null,
+                            "type": "summon_token",
+                            "message": null,
+                            "value": null,
+                            "card_id": null,
+                            "target": null
+                        }
+                    ],
+                    "target": {
+                        "type": "no_target",
+                        "filters": null
+                    }
+                }
+            ]
+        },
+        "image_url": "https://ethertcgoficial.vercel.app/assets/dos-cem-dentes-deck-CPj_49es.jpg",
+        "evolution_data": {
+            "conditions": [
+                {
+                    "owner": "friendly",
+                    "card_class": null,
+                    "field": null,
+                    "card_name": null,
+                    "countItself": null,
+                    "from": null,
+                    "type": "creatures_defeated",
+                    "card_type": null,
+                    "defeat_type": "any",
+                    "value": 2
+                }
+            ],
+            "actions": [],
+            "evolution_type": "sequence",
+            "condition_operator": "AND"
+        },
+        "collection": "Eras Místicas",
+        "evolution": "SEQUÊNCIA: Veja 2 criaturas suas sendo derrotadas (0) ou descartadas do campo.",
+        "revisao": "Finalizada",
+        "special": "Se houver Ossário no campo, descarte uma carta do oponente.",
+        "power_life": "6",
+        "image_processing_error": null,
+        "evolution_line": "Malakar, Trono de Ossos",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/1b0b837c2_Ogro_dos_Cem_Dentes.webp",
+        "additional_info": "O descarte uma carta, é apenas do oponente. O jogador pode escolher qual carta ele vai descartar do campo, e se for da mão o jogador escolhe a carta e o oponente escolhe a carta.",
+        "lastUpdatedWhen": "2026-06-05",
+        "effect": "Crie 2 Pilha Ossos.",
+        "name": "Ogro dos Cem Dentes",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "692bba7f0d78f8c124fac89c",
+        "created_date": "2025-11-30T03:31:11.904000",
+        "updated_date": "2026-09-16T17:02:47.748000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "",
+        "year": "2025",
+        "description": "",
+        "type": "Criatura",
+        "turns": null,
+        "number": "279",
+        "updatedField": "Evolução",
+        "where_to_find": "Deck Precon Eras Místicas",
+        "class": "Seres da Floresta",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/edb816b97_Ogro_dos_Cem_Dentes_thumb.webp",
+        "level": "NV2",
+        "effect_data": {
+            "effects": [
+                {
+                    "metadata": {
+                        "message": "Se houver Ossário no campo, descarte uma carta do oponente"
+                    },
+                    "trapOptions": [],
+                    "subType": "Especial",
+                    "id": "ogro_cem_dentes_ossario",
+                    "type": "on_play",
+                    "conditions": [
+                        {
+                            "owner": null,
+                            "turnPhase": null,
+                            "card_class": null,
+                            "field": "any",
+                            "excludeSelf": null,
+                            "card_name": null,
+                            "countItself": null,
+                            "type": "if_card_in_field",
+                            "card_type": "Terreno/Ossário",
+                            "defeat_type": null,
+                            "message": "Requer Terreno/Ossário em campo",
+                            "effect_id": null
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": null,
+                            "field": null,
+                            "count": 1,
+                            "card_name": null,
+                            "from": null,
+                            "type": "force_opponent_discard",
+                            "message": "Descarte uma carta do oponente",
+                            "value": null,
+                            "card_id": null,
+                            "target": null
+                        }
+                    ],
+                    "target": {
+                        "type": "opponent_player",
+                        "filters": null
+                    }
+                },
+                {
+                    "metadata": {
+                        "message": "Crie 2 Pilha Ossos"
+                    },
+                    "trapOptions": [],
+                    "subType": "Efeito",
+                    "id": "ogro_cem_dentes_ossos",
+                    "type": "on_play",
+                    "conditions": [],
+                    "actions": [
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": null,
+                            "field": null,
+                            "count": 2,
+                            "card_name": "Ossos",
+                            "from": null,
+                            "type": "summon_token",
+                            "message": null,
+                            "value": null,
+                            "card_id": null,
+                            "target": null
+                        }
+                    ],
+                    "target": {
+                        "type": "no_target",
+                        "filters": null
+                    }
+                }
+            ]
+        },
+        "image_url": "https://ethertcgoficial.vercel.app/assets/dos-cem-dentes-deck-CPj_49es.jpg",
+        "evolution_data": {
+            "conditions": [
+                {
+                    "owner": "friendly",
+                    "card_class": null,
+                    "field": null,
+                    "card_name": null,
+                    "countItself": null,
+                    "from": null,
+                    "type": "creatures_defeated",
+                    "card_type": null,
+                    "defeat_type": "any",
+                    "value": 2
+                }
+            ],
+            "actions": [],
+            "evolution_type": "sequence",
+            "condition_operator": "AND"
+        },
+        "collection": "Eras Místicas",
+        "evolution": "SEQUÊNCIA: Veja 2 criaturas suas sendo derrotadas (0) ou descartadas do campo.",
+        "revisao": "Finalizada",
+        "special": "Se houver Ossário no campo, descarte uma carta do oponente.",
+        "power_life": "6",
+        "image_processing_error": null,
+        "evolution_line": "Malakar, Trono de Ossos",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/1b0b837c2_Ogro_dos_Cem_Dentes.webp",
+        "additional_info": "O descarte uma carta, é apenas do oponente. O jogador pode escolher qual carta ele vai descartar do campo, e se for da mão o jogador escolhe a carta e o oponente escolhe a carta.",
+        "lastUpdatedWhen": "2026-06-05",
+        "effect": "Crie 2 Pilha Ossos.",
+        "name": "Ogro dos Cem Dentes",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "692bba7f0d78f8c124fac89c",
+        "created_date": "2025-11-30T03:31:11.904000",
+        "updated_date": "2026-09-16T17:02:47.748000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "",
+        "year": "2025",
+        "description": "",
+        "type": "Criatura",
+        "turns": null,
+        "number": "199",
+        "updatedField": "Evolução",
+        "where_to_find": "Deck Precon Eras Místicas",
+        "class": "Ocultos",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/6c9f4230d_Cultista_Oss_fero_thumb.webp",
+        "level": "NV2",
+        "effect_data": {
+            "effects": [
+                {
+                    "metadata": {},
+                    "trapOptions": [],
+                    "subType": "Efeito",
+                    "id": "celestiais_down",
+                    "type": "aura",
+                    "conditions": [
+                        {
+                            "turnPhase": null,
+                            "card_class": "Celestiais",
+                            "field": "any",
+                            "excludeSelf": null,
+                            "card_name": null,
+                            "countItself": null,
+                            "type": "if_card_in_field",
+                            "card_type": null,
+                            "message": null,
+                            "effect_id": null
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": "power",
+                            "field": null,
+                            "count": null,
+                            "card_name": null,
+                            "from": null,
+                            "type": "stat_boost",
+                            "message": null,
+                            "value": -1,
+                            "card_id": null,
+                            "target": null
+                        }
+                    ],
+                    "target": {
+                        "type": "self",
+                        "filters": {}
+                    }
+                },
+                {
+                    "metadata": {
+                        "description": "Se houver Ossos no campo, descarte uma carta da mão do seu oponente."
+                    },
+                    "trapOptions": [],
+                    "subType": "Efeito",
+                    "id": "cultista_descarta_oponente",
+                    "type": "on_play",
+                    "conditions": [
+                        {
+                            "turnPhase": null,
+                            "card_class": null,
+                            "field": "any",
+                            "excludeSelf": null,
+                            "card_name": "Ossos",
+                            "countItself": null,
+                            "type": "if_card_in_field",
+                            "card_type": null,
+                            "message": null,
+                            "effect_id": null
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": null,
+                            "field": null,
+                            "count": 1,
+                            "card_name": null,
+                            "from": null,
+                            "type": "force_opponent_discard",
+                            "message": null,
+                            "value": null,
+                            "card_id": null,
+                            "target": null
+                        }
+                    ],
+                    "target": {
+                        "type": "no_target",
+                        "filters": {}
+                    }
+                }
+            ]
+        },
+        "image_url": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/1eef2e52d_240x-CultistaOssifero-OK.jpg",
+        "evolution_data": {
+            "conditions": [
+                {
+                    "owner": null,
+                    "card_class": null,
+                    "field": null,
+                    "card_name": null,
+                    "countItself": null,
+                    "from": null,
+                    "type": "discard_count",
+                    "card_type": null,
+                    "defeat_type": null,
+                    "value": 3
+                },
+                {
+                    "owner": null,
+                    "card_class": null,
+                    "field": "friendly",
+                    "card_name": "Ossos",
+                    "countItself": null,
+                    "from": null,
+                    "type": "card_in_field",
+                    "card_type": null,
+                    "defeat_type": null,
+                    "value": 3
+                }
+            ],
+            "actions": [],
+            "evolution_type": "sequence",
+            "condition_operator": "OR"
+        },
+        "collection": "Eras Místicas",
+        "evolution": "SEQUÊNCIA: Veja o descarte de 3 cartas ou tenha 3 Ossos no campo.",
+        "revisao": "Finalizada",
+        "special": "Se houver Ossos no campo, descarte uma carta da mão do seu oponente.",
+        "power_life": "3",
+        "image_processing_error": null,
+        "evolution_line": "Malakar, Trono de Ossos",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/c649f3e50_Cultista_Oss_fero.webp",
+        "lastUpdatedWhen": "2026-06-05",
+        "effect": "-1 com Celestiais no campo.",
+        "name": "Cultista Ossífero",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "692bba7f0d78f8c124fac88c",
+        "created_date": "2025-11-30T03:31:11.904000",
+        "updated_date": "2026-09-14T18:29:29.437000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "",
+        "year": "2025",
+        "description": "",
+        "type": "Criatura",
+        "turns": null,
+        "number": "199",
+        "updatedField": "Evolução",
+        "where_to_find": "Deck Precon Eras Místicas",
+        "class": "Ocultos",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/6c9f4230d_Cultista_Oss_fero_thumb.webp",
+        "level": "NV2",
+        "effect_data": {
+            "effects": [
+                {
+                    "metadata": {},
+                    "trapOptions": [],
+                    "subType": "Efeito",
+                    "id": "celestiais_down",
+                    "type": "aura",
+                    "conditions": [
+                        {
+                            "turnPhase": null,
+                            "card_class": "Celestiais",
+                            "field": "any",
+                            "excludeSelf": null,
+                            "card_name": null,
+                            "countItself": null,
+                            "type": "if_card_in_field",
+                            "card_type": null,
+                            "message": null,
+                            "effect_id": null
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": "power",
+                            "field": null,
+                            "count": null,
+                            "card_name": null,
+                            "from": null,
+                            "type": "stat_boost",
+                            "message": null,
+                            "value": -1,
+                            "card_id": null,
+                            "target": null
+                        }
+                    ],
+                    "target": {
+                        "type": "self",
+                        "filters": {}
+                    }
+                },
+                {
+                    "metadata": {
+                        "description": "Se houver Ossos no campo, descarte uma carta da mão do seu oponente."
+                    },
+                    "trapOptions": [],
+                    "subType": "Efeito",
+                    "id": "cultista_descarta_oponente",
+                    "type": "on_play",
+                    "conditions": [
+                        {
+                            "turnPhase": null,
+                            "card_class": null,
+                            "field": "any",
+                            "excludeSelf": null,
+                            "card_name": "Ossos",
+                            "countItself": null,
+                            "type": "if_card_in_field",
+                            "card_type": null,
+                            "message": null,
+                            "effect_id": null
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": null,
+                            "field": null,
+                            "count": 1,
+                            "card_name": null,
+                            "from": null,
+                            "type": "force_opponent_discard",
+                            "message": null,
+                            "value": null,
+                            "card_id": null,
+                            "target": null
+                        }
+                    ],
+                    "target": {
+                        "type": "no_target",
+                        "filters": {}
+                    }
+                }
+            ]
+        },
+        "image_url": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/1eef2e52d_240x-CultistaOssifero-OK.jpg",
+        "evolution_data": {
+            "conditions": [
+                {
+                    "owner": null,
+                    "card_class": null,
+                    "field": null,
+                    "card_name": null,
+                    "countItself": null,
+                    "from": null,
+                    "type": "discard_count",
+                    "card_type": null,
+                    "defeat_type": null,
+                    "value": 3
+                },
+                {
+                    "owner": null,
+                    "card_class": null,
+                    "field": "friendly",
+                    "card_name": "Ossos",
+                    "countItself": null,
+                    "from": null,
+                    "type": "card_in_field",
+                    "card_type": null,
+                    "defeat_type": null,
+                    "value": 3
+                }
+            ],
+            "actions": [],
+            "evolution_type": "sequence",
+            "condition_operator": "OR"
+        },
+        "collection": "Eras Místicas",
+        "evolution": "SEQUÊNCIA: Veja o descarte de 3 cartas ou tenha 3 Ossos no campo.",
+        "revisao": "Finalizada",
+        "special": "Se houver Ossos no campo, descarte uma carta da mão do seu oponente.",
+        "power_life": "3",
+        "image_processing_error": null,
+        "evolution_line": "Malakar, Trono de Ossos",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/c649f3e50_Cultista_Oss_fero.webp",
+        "lastUpdatedWhen": "2026-06-05",
+        "effect": "-1 com Celestiais no campo.",
+        "name": "Cultista Ossífero",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "692bba7f0d78f8c124fac88c",
+        "created_date": "2025-11-30T03:31:11.904000",
+        "updated_date": "2026-09-14T18:29:29.437000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "name": "Malakar, Trono de Ossos",
+        "type": "Criatura",
+        "level": "NV3",
+        "class": "Ocultos",
+        "collection": "Eras Místicas",
+        "number": "200",
+        "year": "2025",
+        "power_life": "5",
+        "rarity": "Comum",
+        "where_to_find": "Deck Precon Eras Místicas",
+        "special": "Se houver Ossário no campo, coloque 2 cartas do seu descarte na sua mão.",
+        "effect": "-1 com Celestiais no campo",
+        "synergy": "",
+        "description": "",
+        "evolution": "Descarte 6 cartas e cumpra as Condições do Kaz, Mestre dos Mil Ossos para substituir esta carta",
+        "evolution_line": "Kaz, Mestre dos Mil Ossos",
+        "image_url": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/94d411bfd_120x-MalakarTronodeOssos-OK.jpg",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/72ed52718_Malakar__Trono_de_Ossos.webp",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/c3385b860_Malakar__Trono_de_Ossos_thumb.webp",
+        "image_processing_error": null,
+        "illustrator": "Wellington Ferreira",
+        "additional_info": "",
+        "creation": "",
+        "turns": null,
+        "revisao": "Finalizada",
+        "lastUpdatedWhen": null,
+        "updatedField": null,
+        "effect_data": {
+            "effects": [
+                {
+                    "id": "celestiais_down",
+                    "type": "aura",
+                    "subType": "Efeito",
+                    "show_message": null,
+                    "trapOptions": [],
+                    "target": {
+                        "type": "self",
+                        "filters": {}
+                    },
+                    "conditions": [
+                        {
+                            "type": "if_card_in_field",
+                            "effect_id": null,
+                            "card_name": null,
+                            "card_type": null,
+                            "card_class": "Celestiais",
+                            "field": "any",
+                            "countItself": null,
+                            "excludeSelf": null,
+                            "owner": null,
+                            "defeat_type": null,
+                            "turnPhase": null,
+                            "message": null
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "type": "stat_boost",
+                            "value": -1,
+                            "count": null,
+                            "stat": "power",
+                            "duration": null,
+                            "from": null,
+                            "message": null,
+                            "card_id": null,
+                            "card_name": null,
+                            "max_count": null,
+                            "target": null,
+                            "field": null
+                        }
+                    ],
+                    "metadata": {}
+                },
+                {
+                    "id": "malakar_recupera_descarte",
+                    "type": "on_play",
+                    "subType": "Efeito",
+                    "show_message": null,
+                    "trapOptions": [],
+                    "target": {
+                        "type": "no_target",
+                        "filters": {}
+                    },
+                    "conditions": [
+                        {
+                            "type": "if_card_in_field",
+                            "effect_id": null,
+                            "card_name": null,
+                            "card_type": "Terreno/Ossário",
+                            "card_class": null,
+                            "field": "any",
+                            "countItself": null,
+                            "excludeSelf": null,
+                            "owner": null,
+                            "defeat_type": null,
+                            "turnPhase": null,
+                            "message": "É necessário ter um Ossário em campo para recuperar cartas do descarte"
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "type": "retrieve_cards_from_discard",
+                            "value": null,
+                            "count": 2,
+                            "stat": null,
+                            "duration": null,
+                            "from": null,
+                            "message": null,
+                            "card_id": null,
+                            "card_name": null,
+                            "max_count": null,
+                            "target": null,
+                            "field": null
+                        }
+                    ],
+                    "metadata": {
+                        "description": "Se houver Ossário no campo, coloque 2 cartas do seu descarte na sua mão."
+                    }
+                }
+            ]
+        },
+        "evolution_data": {
+            "evolution_type": "substitute",
+            "conditions": [
+                {
+                    "type": "card_in_prep",
+                    "value": 1,
+                    "card_name": "Kaz, Mestre dos Mil Ossos",
+                    "card_type": null,
+                    "card_class": null,
+                    "from": null,
+                    "owner": null,
+                    "defeat_type": null,
+                    "field": "friendly",
+                    "countItself": null
+                },
+                {
+                    "type": "discard_count",
+                    "value": 6,
+                    "card_name": null,
+                    "card_type": null,
+                    "card_class": null,
+                    "from": null,
+                    "owner": null,
+                    "defeat_type": null,
+                    "field": null,
+                    "countItself": null
+                }
+            ],
+            "condition_operator": "AND",
+            "actions": [
+                {
+                    "type": "discard_all_type",
+                    "card_type": "Criatura",
+                    "from": "field",
+                    "target": "self",
+                    "value": null,
+                    "duration": null
+                }
+            ]
+        },
+        "id": "692bba7f0d78f8c124fac881",
+        "created_date": "2025-11-30T03:31:11.903000",
+        "updated_date": "2026-10-24T04:46:56.539000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "",
+        "year": "2025",
+        "description": "",
+        "type": "Criatura",
+        "turns": null,
+        "number": "201",
+        "updatedField": null,
+        "where_to_find": "Booster Eras Místicas",
+        "class": "Ocultos",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/641556f01_Kaz__Mestre_dos_Mil_Ossos_thumb.webp",
+        "level": "NVE",
+        "effect_data": null,
+        "image_url": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/43eea5838_120x-Kaz-OK.jpg",
+        "evolution_data": null,
+        "collection": "Eras Místicas",
+        "evolution": "CONDIÇÕES: Cumpra as condições da NV3 e depois descarte todas as suas criaturas do campo para despertar Kaz.",
+        "revisao": null,
+        "special": "Cause 3 de dano nos pontos de vida do seu oponente por cada Ossos que tem no campo.",
+        "power_life": "9",
+        "image_processing_error": null,
+        "evolution_line": "",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/9ed360e93_Kaz__Mestre_dos_Mil_Ossos.webp",
+        "additional_info": "",
+        "lastUpdatedWhen": null,
+        "effect": "",
+        "name": "Kaz, Mestre dos Mil Ossos",
+        "rarity": "Texturizada",
+        "illustrator": "Wellington Ferreira",
+        "id": "69716b1ab7d729d6142b5fc3",
+        "created_date": "2026-01-22T00:11:06.212000",
+        "updated_date": "2026-07-16T18:09:08.279000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "",
+        "year": "2025",
+        "description": "Toda vez no seu turno, descarte uma carta da sua mão.",
+        "type": "Terreno/Ossário",
+        "turns": null,
+        "number": "228",
+        "updatedField": null,
+        "where_to_find": "Deck Precon Eras Místicas",
+        "class": "",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/a10d9e596_Oss_rio_Subterr_neo_thumb.webp",
+        "level": "",
+        "effect_data": {
+            "effects": [
+                {
+                    "metadata": {
+                        "description": "Toda vez no seu turno, descarte uma carta da sua mão."
+                    },
+                    "trapOptions": [],
+                    "subType": "Efeito",
+                    "id": "ossario_descarta_mao",
+                    "type": "trigger",
+                    "conditions": [
+                        {
+                            "turnPhase": "beginning",
+                            "card_class": null,
+                            "field": null,
+                            "excludeSelf": null,
+                            "card_name": null,
+                            "countItself": null,
+                            "type": "turn_phase",
+                            "card_type": null,
+                            "message": null,
+                            "effect_id": null
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": null,
+                            "field": null,
+                            "count": 1,
+                            "card_name": null,
+                            "from": "hand",
+                            "type": "discard_card",
+                            "message": null,
+                            "value": null,
+                            "card_id": null,
+                            "target": null
+                        }
+                    ],
+                    "target": {
+                        "type": "friendly_player",
+                        "filters": {}
+                    }
+                }
+            ]
+        },
+        "image_url": "https://ethertcgoficial.vercel.app/assets/ossario-subterraneo-deck-BgpZompj.jpg",
+        "evolution_data": null,
+        "collection": "Eras Místicas",
+        "evolution": "",
+        "revisao": "Finalizada",
+        "special": "",
+        "power_life": "",
+        "image_processing_error": null,
+        "evolution_line": "",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/a05c33f06_Oss_rio_Subterr_neo.webp",
+        "additional_info": "Após o jogador comprar uma carta é obrigatório o descarte de uma carta da mão. \nDurante o turno 0 (de preparação), essa carta não tem efeito.",
+        "lastUpdatedWhen": null,
+        "effect": "",
+        "name": "Ossário Subterrâneo",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "692bba7f0d78f8c124fac7d1",
+        "created_date": "2025-11-30T03:31:11.901000",
+        "updated_date": "2026-09-14T18:55:22.605000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "",
+        "year": "2025",
+        "description": "Toda vez no seu turno, descarte uma carta da sua mão.",
+        "type": "Terreno/Ossário",
+        "turns": null,
+        "number": "228",
+        "updatedField": null,
+        "where_to_find": "Deck Precon Eras Místicas",
+        "class": "",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/a10d9e596_Oss_rio_Subterr_neo_thumb.webp",
+        "level": "",
+        "effect_data": {
+            "effects": [
+                {
+                    "metadata": {
+                        "description": "Toda vez no seu turno, descarte uma carta da sua mão."
+                    },
+                    "trapOptions": [],
+                    "subType": "Efeito",
+                    "id": "ossario_descarta_mao",
+                    "type": "trigger",
+                    "conditions": [
+                        {
+                            "turnPhase": "beginning",
+                            "card_class": null,
+                            "field": null,
+                            "excludeSelf": null,
+                            "card_name": null,
+                            "countItself": null,
+                            "type": "turn_phase",
+                            "card_type": null,
+                            "message": null,
+                            "effect_id": null
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": null,
+                            "field": null,
+                            "count": 1,
+                            "card_name": null,
+                            "from": "hand",
+                            "type": "discard_card",
+                            "message": null,
+                            "value": null,
+                            "card_id": null,
+                            "target": null
+                        }
+                    ],
+                    "target": {
+                        "type": "friendly_player",
+                        "filters": {}
+                    }
+                }
+            ]
+        },
+        "image_url": "https://ethertcgoficial.vercel.app/assets/ossario-subterraneo-deck-BgpZompj.jpg",
+        "evolution_data": null,
+        "collection": "Eras Místicas",
+        "evolution": "",
+        "revisao": "Finalizada",
+        "special": "",
+        "power_life": "",
+        "image_processing_error": null,
+        "evolution_line": "",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/a05c33f06_Oss_rio_Subterr_neo.webp",
+        "additional_info": "Após o jogador comprar uma carta é obrigatório o descarte de uma carta da mão. \nDurante o turno 0 (de preparação), essa carta não tem efeito.",
+        "lastUpdatedWhen": null,
+        "effect": "",
+        "name": "Ossário Subterrâneo",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "692bba7f0d78f8c124fac7d1",
+        "created_date": "2025-11-30T03:31:11.901000",
+        "updated_date": "2026-09-14T18:55:22.605000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "",
+        "year": "2025",
+        "description": "Toda vez que uma criatura entrar em campo, ela recebe -1<br>O dano é causado a apenas 1 criatura por turno.<br><br>Coloque essa carta no seu campo ou no do oponente.",
+        "type": "Terreno/Noite",
+        "turns": null,
+        "number": "291",
+        "updatedField": null,
+        "where_to_find": "Deck Precon Eras Místicas",
+        "class": "",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/109c9328b_P_ntano_Sussurante_thumb.webp",
+        "level": "",
+        "effect_data": null,
+        "image_url": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/e9eed98bb_PantanoSussurrante3.jpg",
+        "evolution_data": null,
+        "collection": "Eras Místicas",
+        "evolution": "",
+        "revisao": "Finalizada",
+        "special": "",
+        "power_life": "",
+        "image_processing_error": null,
+        "evolution_line": "",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/7e39f812b_P_ntano_Sussurante.webp",
+        "additional_info": "Quando essa carta entra em campo, o jogador ao colocar uma criatura, essa criatura sofre -1, sendo apenas 1 criatura por turno, seja em preparação ou ativa.",
+        "lastUpdatedWhen": null,
+        "effect": "",
+        "name": "Pântano Sussurante",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "692bba7f0d78f8c124fac8a3",
+        "created_date": "2025-11-30T03:31:11.904000",
+        "updated_date": "2026-07-16T18:02:40.335000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "",
+        "year": "2025",
+        "description": "Toda vez que uma criatura entrar em campo, ela recebe -1<br>O dano é causado a apenas 1 criatura por turno.<br><br>Coloque essa carta no seu campo ou no do oponente.",
+        "type": "Terreno/Noite",
+        "turns": null,
+        "number": "291",
+        "updatedField": null,
+        "where_to_find": "Deck Precon Eras Místicas",
+        "class": "",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/109c9328b_P_ntano_Sussurante_thumb.webp",
+        "level": "",
+        "effect_data": null,
+        "image_url": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/e9eed98bb_PantanoSussurrante3.jpg",
+        "evolution_data": null,
+        "collection": "Eras Místicas",
+        "evolution": "",
+        "revisao": "Finalizada",
+        "special": "",
+        "power_life": "",
+        "image_processing_error": null,
+        "evolution_line": "",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/7e39f812b_P_ntano_Sussurante.webp",
+        "additional_info": "Quando essa carta entra em campo, o jogador ao colocar uma criatura, essa criatura sofre -1, sendo apenas 1 criatura por turno, seja em preparação ou ativa.",
+        "lastUpdatedWhen": null,
+        "effect": "",
+        "name": "Pântano Sussurante",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "692bba7f0d78f8c124fac8a3",
+        "created_date": "2025-11-30T03:31:11.904000",
+        "updated_date": "2026-07-16T18:02:40.335000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "",
+        "year": "2025",
+        "description": "No seu turno o oponente descarta 2 cartas e você compra 1.<br>Depois, descarte essa carta.<br>O efeito de ativação desta carta não pode ser anulado.",
+        "type": "Efeito de ativação",
+        "turns": null,
+        "number": "127",
+        "updatedField": null,
+        "where_to_find": "Deck Precon Eras Místicas",
+        "class": "",
+        "creation": "\"\"",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/bf05a20ff_Eco_do_Abismo_thumb.webp",
+        "level": "",
+        "effect_data": {
+            "effects": [
+                {
+                    "metadata": null,
+                    "trapOptions": [],
+                    "subType": null,
+                    "id": "eco_do_abismo_main",
+                    "type": "activated_ability",
+                    "conditions": [],
+                    "actions": [
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": null,
+                            "count": null,
+                            "card_name": null,
+                            "from": null,
+                            "type": "force_opponent_discard",
+                            "message": null,
+                            "value": 2,
+                            "card_id": null,
+                            "target": null
+                        },
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": null,
+                            "count": null,
+                            "card_name": null,
+                            "from": null,
+                            "type": "draw_card",
+                            "message": null,
+                            "value": 1,
+                            "card_id": null,
+                            "target": null
+                        }
+                    ],
+                    "target": {
+                        "type": "no_target",
+                        "filters": null
+                    }
+                }
+            ]
+        },
+        "image_url": "https://ethertcgoficial.vercel.app/assets/eco-do-abismo-deck-Dq0oirw9.jpg",
+        "evolution_data": null,
+        "collection": "Eras Místicas",
+        "evolution": "",
+        "revisao": "Finalizada",
+        "special": "",
+        "power_life": "",
+        "image_processing_error": null,
+        "evolution_line": "",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/eed726ec1_Eco_do_Abismo.webp",
+        "additional_info": "O oponente pode descartar cartas da mão e/ou do campo.",
+        "lastUpdatedWhen": null,
+        "effect": "",
+        "name": "Eco do Abismo",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "692bba7f0d78f8c124fac7fa",
+        "created_date": "2025-11-30T03:31:11.902000",
+        "updated_date": "2026-07-16T18:13:43.476000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "",
+        "year": "2025",
+        "description": "Compre 2 cartas do seu baralho para a sua mão.<br>Depois descarte essa carta.<br><br>Esse efeito pode ser anulado.",
+        "type": "Efeito de ativação",
+        "turns": null,
+        "number": "234",
+        "updatedField": null,
+        "where_to_find": "Deck Precon Eras Místicas",
+        "class": "",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/8bd02b785_Recupera__o__ssea_thumb.webp",
+        "level": "",
+        "effect_data": {
+            "effects": [
+                {
+                    "metadata": {
+                        "description": "Compre 2 cartas do seu baralho para a sua mão. Depois descarte essa carta."
+                    },
+                    "trapOptions": [],
+                    "subType": "Efeito",
+                    "id": "recuperacao_ossea_compra",
+                    "type": "on_play",
+                    "conditions": [],
+                    "actions": [
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": null,
+                            "field": null,
+                            "count": 2,
+                            "card_name": null,
+                            "from": null,
+                            "type": "draw_card",
+                            "message": null,
+                            "value": null,
+                            "card_id": null,
+                            "target": null
+                        }
+                    ],
+                    "target": {
+                        "type": "no_target",
+                        "filters": {}
+                    }
+                }
+            ]
+        },
+        "image_url": "https://ethertcgoficial.vercel.app/assets/recuperacao-ossea-deck-aZZgnQ_g.jpg",
+        "evolution_data": null,
+        "collection": "Eras Místicas",
+        "evolution": "",
+        "revisao": "Finalizada",
+        "special": "",
+        "power_life": "",
+        "image_processing_error": null,
+        "evolution_line": "",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/4e3928790_Recupera__o__ssea.webp",
+        "additional_info": "",
+        "lastUpdatedWhen": null,
+        "effect": "",
+        "name": "Recuperação Óssea",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "692bba7f0d78f8c124fac7ec",
+        "created_date": "2025-11-30T03:31:11.902000",
+        "updated_date": "2026-09-14T18:29:31.268000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "",
+        "year": "2025",
+        "description": "Envie uma carta do seu campo para o Éther.<br>Depois, uma criatura ativa sua recebe +2.<br><br>Esse efeito pode ser anulado.<br>Efeitos são colocados no descarte após a ativação.",
+        "type": "Efeito de ativação",
+        "turns": null,
+        "number": "236",
+        "updatedField": null,
+        "where_to_find": "Booster Eras Místicas",
+        "class": "",
+        "creation": null,
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/c950a3dc0_Eco_do_Vazio_thumb.webp",
+        "level": "",
+        "effect_data": null,
+        "image_url": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/public/6912332dab8c933c5d5a16ad/d5d64137b_EcodoVazio-OK.jpg",
+        "evolution_data": null,
+        "collection": "Eras Místicas",
+        "evolution": "",
+        "revisao": null,
+        "special": "",
+        "power_life": "",
+        "image_processing_error": null,
+        "evolution_line": "",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/8a24ece8a_Eco_do_Vazio.webp",
+        "additional_info": "",
+        "lastUpdatedWhen": null,
+        "effect": "",
+        "name": "Eco do Vazio",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "692bba7f0d78f8c124fac7eb",
+        "created_date": "2025-11-30T03:31:11.902000",
+        "updated_date": "2026-07-16T18:13:41.347000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "",
+        "year": "2026",
+        "description": "Descarte uma criatura nesse turno. Depois retorne essa carta para a sua  mão se houver 3 criaturas ativas no campo do seu oponente.<br><br>\nArmadilhas são ativadas a qualquer momento.<br>Armadilhas são colocados no descarte após a ativação.<br>ARMADILHA: Habilidade que só pode ser utilizada quando esta carta está no campo em preparação.",
+        "type": "Armadilha",
+        "turns": null,
+        "number": "379",
+        "updatedField": "Informações Adicionais",
+        "where_to_find": "Deck Precon Eras Místicas",
+        "class": "",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/b7d29cadb_Homem_do_Saco_thumb.webp",
+        "level": "",
+        "effect_data": {
+            "effects": [
+                {
+                    "metadata": null,
+                    "trapOptions": [
+                        {
+                            "hp_threshold": null,
+                            "level": null,
+                            "id": "opponent_place_creature_level"
+                        },
+                        {
+                            "hp_threshold": null,
+                            "level": null,
+                            "id": "opponent_creature_hp_above"
+                        },
+                        {
+                            "hp_threshold": null,
+                            "level": null,
+                            "id": "activation_effect_targets_my_life"
+                        }
+                    ],
+                    "subType": null,
+                    "id": "homem_saco_discard_bounce",
+                    "type": "on_play",
+                    "conditions": [
+                        {
+                            "turnPhase": null,
+                            "card_class": null,
+                            "field": "any",
+                            "excludeSelf": null,
+                            "card_name": null,
+                            "countItself": null,
+                            "type": "select_target",
+                            "card_type": null,
+                            "effect_id": null
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": null,
+                            "count": null,
+                            "card_name": null,
+                            "from": "field",
+                            "type": "discard_card",
+                            "message": null,
+                            "value": null,
+                            "card_id": null,
+                            "target": null
+                        },
+                        {
+                            "duration": null,
+                            "max_count": null,
+                            "stat": null,
+                            "count": null,
+                            "card_name": null,
+                            "from": null,
+                            "type": "bounce_self_if_opponent_min_creatures",
+                            "message": null,
+                            "value": 3,
+                            "card_id": null,
+                            "target": null
+                        }
+                    ],
+                    "target": {
+                        "type": "all_creatures_including_prep",
+                        "filters": null
+                    }
+                }
+            ]
+        },
+        "image_url": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/cae8c589a_HomemdoSaco.jpg",
+        "evolution_data": null,
+        "collection": "Eras Místicas",
+        "evolution": "",
+        "revisao": "Finalizada",
+        "special": "",
+        "power_life": "",
+        "image_processing_error": null,
+        "evolution_line": "",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/5024970b9_Homem_do_Saco.webp",
+        "additional_info": "Quando usada em uma evolução (NV2, NV3 ou NVE) que possui criaturas abaixo dela, a criatura alvo é descartada e a criatura abaixo dela fica ativa. (seus efeitos/especiais/sinergias, etc. também são ativados)",
+        "lastUpdatedWhen": "2026-04-28",
+        "effect": "",
+        "name": "Homem do Saco",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "698e2f885abd036955a1d7d1",
+        "created_date": "2026-02-12T19:52:40.907000",
+        "updated_date": "2026-08-19T15:46:04.864000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    },
+    {
+        "synergy": "",
+        "year": "2025",
+        "description": "Pilha: coloque quantas unidades quiser sobre esta carta e receba os efeitos das cartas no campo do seu controlador.<br><br>Coloque essa carta no seu campo ou no do oponente.",
+        "type": "Pilha",
+        "turns": null,
+        "number": "233",
+        "updatedField": null,
+        "where_to_find": "Deck Precon Eras Místicas",
+        "class": "",
+        "creation": "",
+        "thumbnail": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/d9677d82a_Ossos_thumb.webp",
+        "level": "",
+        "effect_data": null,
+        "image_url": "https://ethertcgoficial.vercel.app/assets/ossos1-deck-RjQa-fut.jpg",
+        "evolution_data": null,
+        "collection": "Eras Místicas",
+        "evolution": "",
+        "revisao": "Finalizada",
+        "special": "",
+        "power_life": "",
+        "image_processing_error": null,
+        "evolution_line": "",
+        "img_url_webp": "https://base44.app/api/apps/6912332dab8c933c5d5a16ad/files/mp/public/6912332dab8c933c5d5a16ad/4eff63fd4_Ossos.webp",
+        "additional_info": "",
+        "lastUpdatedWhen": null,
+        "effect": "",
+        "name": "Ossos",
+        "rarity": "Comum",
+        "illustrator": "Wellington Ferreira",
+        "id": "692bba7f0d78f8c124fac861",
+        "created_date": "2025-11-30T03:31:11.903000",
+        "updated_date": "2026-07-16T18:03:56.931000",
+        "created_by_id": "6912332eab8c933c5d5a16ae",
+        "created_by": "ketsumaru.lacerda@gmail.com",
+        "is_sample": false
+    }
+]
