@@ -1,7 +1,0 @@
-./playtest
-./doc
-/node_modules/
-/dist/
-/backend/dist/
-/frontend/dist/
-/.specs-fire/.builder-runtime/
