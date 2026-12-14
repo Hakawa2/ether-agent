@@ -1,0 +1,520 @@
+{
+  "title": "Oceano e Zoa",
+  "author": "GUIA DE PILOTAGEM    /    SERES DO OCEANO",
+  "cover": [
+    "Tritão Aprendiz",
+    "Zoa, Tridente Guerreiro",
+    "Tritão Campeão"
+  ],
+  "card_count": 37,
+  "cards": [
+    {
+      "card_id": "69a16aabe1c070735ac92571",
+      "name": "Sr. Vanik, O Mestre",
+      "quantity": 1,
+      "role": "Criar uma Pilha no início do seu turno.",
+      "level": "NV1"
+    },
+    {
+      "card_id": "692bba7f0d78f8c124fac818",
+      "name": "Tritão Guerreiro",
+      "quantity": 3,
+      "role": "Fortalecer o vizinho e chegar ao Oráculo."
+    },
+    {
+      "card_id": "692bba7f0d78f8c124fac863",
+      "name": "Tritão Aprendiz",
+      "quantity": 3,
+      "role": "Criar Tridente e evoluir para Campeão."
+    },
+    {
+      "card_id": "692bba7f0d78f8c124fac841",
+      "name": "Tritão Explorador",
+      "quantity": 3,
+      "role": "Comprar uma carta e conceder +1."
+    },
+    {
+      "card_id": "698b580dbeafc227178305b2",
+      "name": "Monstro Abissal",
+      "quantity": 3,
+      "role": "Colocar outra cópia da mão."
+    },
+    {
+      "card_id": "6a16541755467963ee7df8f3",
+      "name": "Tubarão Espectral",
+      "quantity": 2,
+      "role": "Atacar e retornar no próximo turno."
+    },
+    {
+      "card_id": "6a5ae73885606ffa67243f6a",
+      "name": "Batoides da Tivia",
+      "quantity": 3,
+      "role": "Usar Reação ou evoluir para Oráculo."
+    },
+    {
+      "card_id": "694576174e667b1c8c89d20e",
+      "name": "Oráculo das Marés",
+      "quantity": 2,
+      "role": "Ganhar 2 PV e conceder +2."
+    },
+    {
+      "card_id": "692bba7f0d78f8c124fac7e3",
+      "name": "Tritão Campeão",
+      "quantity": 2,
+      "role": "Dano na entrada ativa e após a compra."
+    },
+    {
+      "card_id": "6a5ae55bd6945b6a29ee1694",
+      "name": "Sereia Espectral",
+      "quantity": 1,
+      "role": "Compra condicional. Falta a base."
+    },
+    {
+      "card_id": "692bba7f0d78f8c124fac802",
+      "name": "Zoa, Tridente Guerreiro",
+      "quantity": 1,
+      "role": "Atacar duas vezes com dano dobrado."
+    },
+    {
+      "card_id": "692bba7f0d78f8c124fac7fa",
+      "name": "Eco do Abismo",
+      "quantity": 3,
+      "role": "Forçar dois descartes e comprar uma."
+    },
+    {
+      "card_id": "692bba7f0d78f8c124fac7ec",
+      "name": "Recuperação Óssea",
+      "quantity": 3,
+      "role": "Comprar duas."
+    },
+    {
+      "card_id": "69a16a3ca4a62413a613b22a",
+      "name": "Bartô, Negacionista",
+      "quantity": 2,
+      "role": "Atacar primeiro durante a defesa."
+    },
+    {
+      "card_id": "692bba7f0d78f8c124fac7fb",
+      "name": "Trono Submerso",
+      "quantity": 2,
+      "role": "Criar Tridente e fortalecer o Oceano."
+    },
+    {
+      "card_id": "695c41a9a92a32af1d6d6e27",
+      "name": "Maré",
+      "quantity": 3,
+      "role": "Contar para evoluir de Campeão a Zoa."
+    }
+  ],
+  "events": [
+    {
+      "label": "NV1 do Oceano",
+      "all": [
+        {
+          "any": [
+            "Tritão Guerreiro",
+            "Tritão Aprendiz",
+            "Tritão Explorador",
+            "Monstro Abissal",
+            "Tubarão Espectral",
+            "Batoides da Tivia"
+          ],
+          "min": 1
+        }
+      ]
+    },
+    {
+      "label": "Explorador ou Recuperação",
+      "all": [
+        {
+          "any": [
+            "Tritão Explorador",
+            "Recuperação Óssea"
+          ],
+          "min": 1
+        }
+      ]
+    },
+    {
+      "label": "Oráculo e uma de suas bases",
+      "all": [
+        {
+          "any": [
+            "Oráculo das Marés"
+          ],
+          "min": 1
+        },
+        {
+          "any": [
+            "Tritão Guerreiro",
+            "Batoides da Tivia"
+          ],
+          "min": 1
+        }
+      ]
+    },
+    {
+      "label": "Aprendiz e Campeão",
+      "all": [
+        {
+          "any": [
+            "Tritão Aprendiz"
+          ],
+          "min": 1
+        },
+        {
+          "any": [
+            "Tritão Campeão"
+          ],
+          "min": 1
+        }
+      ]
+    },
+    {
+      "label": "Pelo menos dois Abissais",
+      "all": [
+        {
+          "any": [
+            "Monstro Abissal"
+          ],
+          "min": 2
+        }
+      ]
+    },
+    {
+      "label": "Aprendiz, Trono e Campeão",
+      "all": [
+        {
+          "any": [
+            "Tritão Aprendiz"
+          ],
+          "min": 1
+        },
+        {
+          "any": [
+            "Trono Submerso"
+          ],
+          "min": 1
+        },
+        {
+          "any": [
+            "Tritão Campeão"
+          ],
+          "min": 1
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "tag": "MULLIGAN",
+      "title": "Três mãos para treinar",
+      "intro": "Priorize duas NV1 e uma compra. No Turno 0, escolha entre terreno, Pilha ou ativação preparada. A presença do Campeão na mão só se converte em dano após uma evolução válida.",
+      "blocks": [
+        {
+          "text": "Aprendiz, Trono, Campeão, Explorador, Eco e Maré. No Turno 0, baixe Aprendiz, prepare Campeão e coloque Trono. Com dois Tridentes e preparação cumprida, baixe Explorador antes de evoluir para incluir seu +1 no dano da entrada.",
+          "heading": "Mantenha  /  Tritão Aprendiz",
+          "cards": [
+            "Tritão Aprendiz",
+            "Monstro Abissal"
+          ]
+        },
+        {
+          "text": "Dois Abissais, Guerreiro, Oráculo, Bartô e Recuperação. Abra com os Abissais se houver espaço. Prepare Oráculo e uma ativação. No Turno 1, posicione Guerreiro ao lado de um atacante e comece a contar os turnos dele.",
+          "heading": "Mantenha  /  Tritão Guerreiro",
+          "cards": [
+            "Tritão Guerreiro",
+            "Oráculo das Marés"
+          ]
+        },
+        {
+          "text": "Zoa, Sereia, Campeão, duas Marés e Bartô. Você não tem uma NV1 para atacar ou defender. As evoluções ainda dependem de bases ausentes.",
+          "heading": "Devolva  /  Zoa, Tridente Guerreiro",
+          "cards": [
+            "Zoa, Tridente Guerreiro",
+            "Sereia Espectral"
+          ]
+        },
+        {
+          "note": "Com cinco, priorize uma NV1 que melhora a próxima jogada. Com quatro, preserve uma abertura funcional. O terceiro mulligan deixa três cartas e encerra as trocas."
+        }
+      ]
+    },
+    {
+      "tag": "ABERTURA",
+      "title": "Construa o primeiro ataque",
+      "intro": "Quatorze NV1 concedem +1 aos outros Seres do Oceano. A sinergia permanece mesmo quando a fonte sai. A criatura que a concede não recebe o próprio bônus.",
+      "blocks": [
+        {
+          "cards": [
+            "Tritão Explorador"
+          ],
+          "heading": "Explorador  /  procure a próxima peça",
+          "text": "Se falta uma base, uma evolução ou um terreno, comece pelo Explorador. A compra repõe a carta da mão e o +1 beneficia o próximo aliado. A evolução indicada nele é Guardião Coralino, ausente da lista. Aceite uma troca se preservar uma base mais importante."
+        },
+        {
+          "cards": [
+            "Monstro Abissal"
+          ],
+          "heading": "Monstro Abissal  /  ocupe duas vagas",
+          "text": "Com uma segunda cópia na mão, o primeiro coloca a outra em campo. Cada um começa com 2 e recebe +1 do parceiro. São dois corpos de força 3. Se já houver duas criaturas em campo, a dupla ocupa os últimos espaços. Confira antes se precisa preparar o Campeão."
+        },
+        {
+          "cards": [
+            "Tubarão Espectral"
+          ],
+          "heading": "Tubarão  /  calcule a volta",
+          "text": "Após atacar, o Tubarão vai ao descarte e retorna no seu próximo turno com +1. A imagem da carta informa que o efeito não se acumula. Não conte esse bônus em sequência como o do Zumbi. Verifique se a ausência dele na defesa abre um ataque decisivo para o rival."
+        },
+        {
+          "note": "Com dois Abissais e um Explorador, os Abissais ficam com 4 cada e o Explorador com 3. São 11 de força. Um bloqueador que segure um Abissal reduz o dano que passa para 7, antes de outras respostas."
+        }
+      ]
+    },
+    {
+      "tag": "EVOLUÇÃO",
+      "title": "O caminho até o Campeão",
+      "intro": "O Aprendiz precisa permanecer três turnos completos ou ter dois Tridentes ativos do seu lado. O Campeão também precisa passar pelo menos um turno em preparação. O Turno 0 não entra na contagem de permanência.",
+      "blocks": [
+        {
+          "cards": [
+            "Tritão Aprendiz"
+          ],
+          "heading": "Tritão Aprendiz  /  primeiro Tridente",
+          "text": "A entrada cria um Tridente. Se o Trono não aparecer, um segundo Aprendiz também cria o recurso que falta. Com o Campeão preparado pelo tempo exigido, verifique a condição assim que o segundo Tridente entrar. Ciência em campo aplica −1 ao Aprendiz."
+        },
+        {
+          "cards": [
+            "Trono Submerso"
+          ],
+          "heading": "Trono Submerso  /  segundo Tridente",
+          "text": "O Trono cria um Tridente e dá +1 aos Seres do Oceano enquanto estiver no seu campo. É uma boa escolha quando pode habilitar o Campeão ou reforçar dois ou mais atacantes. Se o terreno sair, retire o bônus do Trono e recalcule a vida de cada criatura ferida."
+        },
+        {
+          "cards": [
+            "Tritão Campeão"
+          ],
+          "heading": "Tritão Campeão  /  quando o dano ocorre",
+          "text": "Ao entrar ativo, o Campeão reconhece as sinergias e causa dano direto com seus PV atuais. Nos seus turnos seguintes, resolva o dano logo após comprar a carta do turno. A compra do Explorador não repete esse efeito. Não conte outra aplicação do Especial na fase de combate."
+        },
+        {
+          "note": "Ordem decisiva. Se o Campeão entraria com 5 PV, baixar o Explorador antes de evoluir eleva a entrada para 6. Evoluir primeiro causa 5. O +1 posterior vale para a próxima resolução, se continuar aplicável."
+        }
+      ]
+    },
+    {
+      "tag": "FINALIZAÇÃO",
+      "title": "Quando vale esperar por Zoa",
+      "intro": "A sequência do Campeão pede quatro turnos completos ou quatro Marés ativas no seu campo. A lista contém três Marés impressas. Planeje a evolução por tempo até ter uma quarta unidade válida.",
+      "blocks": [
+        {
+          "cards": [
+            "Zoa, Tridente Guerreiro"
+          ],
+          "heading": "Zoa  /  dois ataques, dano dobrado",
+          "text": "Prepare Zoa com antecedência quando a condição estiver próxima. Com força atual 5, cada ataque que alcançar a vida causa 10. Se ambos passarem, são 20. Zoa concede +2 aos outros Seres do Oceano. A própria carta não herda o ataque direto do Campeão."
+        },
+        {
+          "cards": [
+            "Sr. Vanik, O Mestre",
+            "Maré"
+          ],
+          "heading": "Vanik e Maré  /  conte as Pilhas",
+          "text": "Vanik cria uma Pilha no início do seu turno. O texto não identifica o tipo. Confirme se pode escolher Maré e como registrar suas unidades. Mesmo com quatro Marés somadas nos dois lados, a condição do Campeão exige as quatro no seu campo."
+        },
+        {
+          "cards": [
+            "Sereia Espectral"
+          ],
+          "heading": "Sereia Espectral  /  base ausente",
+          "text": "A base encontrada no catálogo é Sereia Curandeira, ausente da lista. O texto da Sereia Espectral prevê compra de duas com Maré em qualquer campo e ativação de uma NV2 preparada ao ir para o descarte. Não conte com a entrada normal nem com o disparo a partir da mão sem confirmação."
+        },
+        {
+          "note": "Antes de evoluir para Zoa, resolva o dano do Campeão ativo após a compra. Se ele deixar o rival a poucos PV, compare a chance de passar pelos bloqueadores com a de preservar o Campeão para outra compra."
+        }
+      ]
+    },
+    {
+      "tag": "ORÁCULO",
+      "title": "Quando ampliar o campo",
+      "intro": "Oráculo das Marés tem duas bases na lista. Preserve a que estiver mais perto de cumprir a condição. A sequência de três turnos ou Livro impressa no próprio Oráculo leva a Thalassa, ausente aqui.",
+      "blocks": [
+        {
+          "cards": [
+            "Tritão Guerreiro"
+          ],
+          "heading": "Guerreiro  /  a rota mais rápida",
+          "text": "Espere dois turnos completos ou tenha outro Tritão Guerreiro ativo no seu campo. Com Oráculo já preparado, baixar o segundo Guerreiro pode liberar a evolução do primeiro. O bônus de vizinhança beneficia uma criatura ao lado. Aplique −1 ao Guerreiro se houver Ciência."
+        },
+        {
+          "cards": [
+            "Batoides da Tivia"
+          ],
+          "heading": "Batoides  /  defenda com propósito",
+          "text": "Batoides precisa permanecer três turnos. Ao defender, a Reação permite escolher uma criatura para receber o dano defendido. Se perder Batoides nesse combate atrasar uma evolução decisiva, compare o valor da Reação com os PV que você pode aceitar perder."
+        },
+        {
+          "cards": [
+            "Oráculo das Marés"
+          ],
+          "heading": "Oráculo  /  transforme a vantagem",
+          "text": "Ao entrar, ganhe 2 PV. A sinergia concede +2 aos outros Seres do Oceano. Se três aliados puderem atacar, são até 6 pontos extras de força conjunta. Ciência aplica −1 ao Oráculo. Evoluir Batoides também remove a opção de usar sua Reação enquanto a base estiver coberta."
+        },
+        {
+          "note": "Com um único bloqueador e vários atacantes, o Oráculo pode fechar a partida. Se o Campeão já causou dano após a compra, o bônus novo do Oráculo só entra no próximo cálculo do Especial."
+        }
+      ]
+    },
+    {
+      "tag": "RESPOSTAS",
+      "title": "Compre, pressione ou defenda",
+      "intro": "No Turno 0, Trono, Maré e uma ativação preparada disputam a mesma colocação. Escolha pelo efeito que precisa resolver primeiro. As oito ativações da lista entram viradas para baixo.",
+      "blocks": [
+        {
+          "cards": [
+            "Eco do Abismo"
+          ],
+          "heading": "Eco do Abismo  /  com a mão rival curta",
+          "text": "Use no seu turno. O rival escolhe duas cartas da mão e/ou do campo, e você compra uma. Com uma carta na mão e alvos suficientes, ao menos uma carta sai do campo. Ele pode escolher um suporte em vez do bloqueador. A ativação não pode ser anulada."
+        },
+        {
+          "cards": [
+            "Recuperação Óssea"
+          ],
+          "heading": "Recuperação Óssea  /  reponha a mão",
+          "text": "A compra de duas cartas deixa uma de vantagem líquida após gastar a própria Recuperação. Quando falta uma peça, resolva a compra antes de comprometer a jogada de NV1. Se o rival tem muitos recursos descartáveis, essa compra tende a oferecer mais controle sobre seu turno que o Eco."
+        },
+        {
+          "cards": [
+            "Bartô, Negacionista"
+          ],
+          "heading": "Bartô  /  proteja a base de evolução",
+          "text": "Na defesa, escolha uma criatura sua para atacar primeiro a atacante. Se a sua tem força 4 e a rival tem 3 de vida, você pode derrotá-la antes da troca. Se a ameaça cair assim, evite contar também com dano defendido por Batoides. Bartô escolhe uma criatura."
+        },
+        {
+          "note": "Ativações podem ser usadas no seu turno, na sua defesa ou na transição para você, conforme o texto da carta. Eco exige seu turno e Bartô exige que você seja atacado. Recuperação é a opção mais flexível."
+        }
+      ]
+    },
+    {
+      "tag": "CONFRONTOS",
+      "title": "Como adaptar a abertura",
+      "intro": "Conte o dano do Campeão antes de planejar o combate. Depois, escolha os ataques pelo total de PV que ainda falta tirar e pelas respostas disponíveis ao oponente.",
+      "blocks": [
+        {
+          "table": [
+            [
+              "Confronto",
+              "Ajuste recomendado"
+            ],
+            [
+              "Handlock",
+              "Use Trono para substituir Ossário. Recupere a mão após o descarte."
+            ],
+            [
+              "Vazio",
+              "O Portal pode enviar seu Campeão marcado ao atacar ou passar."
+            ],
+            [
+              "Tóxicos",
+              "Com Valtheris, confira Ciência. Use Explorador para reforçar aliados."
+            ],
+            [
+              "Marionetes",
+              "Priorize dano cedo. Evite expor toda a força em uma única criatura."
+            ],
+            [
+              "Pesadelos",
+              "Conte os Espelhos. Oráculo recupera 2 PV e pode evitar o letal."
+            ],
+            [
+              "Saltimbancos",
+              "Gato dos Truques pode pagar Exibição com Aplausos de ambos os lados."
+            ],
+            [
+              "Necrolock",
+              "Considere se Eco alimenta o descarte. Preserve recursos na mão."
+            ],
+            [
+              "Oceano",
+              "Conte os bônus dos dois lados. Maré rival não paga a rota de Zoa."
+            ]
+          ]
+        },
+        {
+          "heading": "Três situações para treinar"
+        },
+        {
+          "text": "Rival com 7 PV e um bloqueador. Seus dois Abissais estão com 4 e o Explorador com 3. Se nada mudar, um único bloqueio deixa passar ao menos 7. Antes de gastar Eco, confira respostas preparadas."
+        },
+        {
+          "text": "Rival com 6 PV e dois bloqueadores. Seu Campeão já está ativo com 5 PV. Após a compra, ele causa 5 e o rival fica com 1. Baixar Explorador agora não completa o dano. Busque um terceiro atacante ou proteja o Campeão até a próxima compra."
+        },
+        {
+          "text": "Pântano no seu campo. O −1 incide em uma entrada por turno, inclusive em preparação. Se puder escolher a ordem, coloque primeiro uma criatura que sobreviva ao dano. Lembre que o terreno pode afetar a própria preparação do Campeão."
+        },
+        {
+          "note": "Quando estiver atrás, preserve a base que muda o combate na próxima rodada. Quando estiver à frente, guarde uma NV1 na mão se o quarto atacante não alterar o dano necessário."
+        }
+      ]
+    },
+    {
+      "tag": "CONSULTA",
+      "title": "Antes de passar a vez",
+      "intro": "Revise os quatro espaços de criatura, a contagem de turnos e as Pilhas do seu lado. Separe o bônus do Trono das sinergias que permanecem após a saída da fonte.",
+      "blocks": [
+        {
+          "table": [
+            [
+              "Base",
+              "Destino",
+              "Condição da base"
+            ],
+            [
+              "Tritão Guerreiro",
+              "Oráculo",
+              "2 turnos ou outro Guerreiro ativo seu."
+            ],
+            [
+              "Batoides da Tivia",
+              "Oráculo",
+              "3 turnos completos."
+            ],
+            [
+              "Tritão Aprendiz",
+              "Campeão",
+              "3 turnos ou 2 Tridentes ativos seus."
+            ],
+            [
+              "Tritão Campeão",
+              "Zoa",
+              "4 turnos ou 4 Marés ativas suas."
+            ]
+          ]
+        },
+        {
+          "heading": "Três verificações rápidas"
+        },
+        {
+          "text": "Campo  •  Há espaço para o Tubarão voltar? O segundo Abissal vai ocupar a vaga da evolução? Quem recebe o +1 de posição do Guerreiro?"
+        },
+        {
+          "text": "Dano  •  Na entrada ativa, aplique as sinergias antes de conferir os PV do Campeão. Nos turnos seguintes, registre o dano após a compra. Só então calcule o combate com os bloqueios mais favoráveis ao defensor."
+        },
+        {
+          "text": "Suporte  •  Se há risco de derrota, avalie Bartô. Se faltam opções, prefira Recuperação. Se a mão adversária já está curta, use Eco antes de calcular os bloqueios finais."
+        },
+        {
+          "heading": "O que confirmar na mesa"
+        },
+        {
+          "text": "Verifique a escolha da Pilha de Vanik, a contagem de Marés criadas, o gatilho da Sereia fora do campo e a janela de defesa em cada ataque de Zoa. Os exemplos evitam depender dessas interpretações."
+        }
+      ]
+    }
+  ],
+  "sources": "Lista de 37 cartas. Ether Agent, revisão fa5e0b2. Consulta em 14/12/2026 (UTC). Foram considerados o comunicado do Campeão e as notas adicionais de Bartô e Eco.",
+  "plan": "Como o Oceano vence",
+  "intro": "O plano mais consistente é colocar criaturas que fortalecem umas às outras. O Oráculo aumenta a pressão coletiva. O Campeão alcança a vida do rival quando os bloqueadores seguram o combate.",
+  "summary": "18 criaturas NV1, 5 NV2 e 1 NV3. Das 18 iniciais, 17 são do Oceano. Vanik é Artista/Goblin e sua sinergia beneficia Goblins. Reserve espaço para uma evolução ou para o retorno do Tubarão."
+}
