@@ -1,0 +1,168 @@
+{
+  "fonte": "https://ethertcg.com.br/Updates",
+  "consulta": "2026-12-14",
+  "comunicados": [
+    {
+      "titulo": "Ogro das Raízes",
+      "cartas": [
+        "Ogro Das Raizes"
+      ],
+      "aplicacao": "Resolva o bônus de defesa durante o combate. No exemplo com dois bloqueios, o Ogro de 2 chega a 3 a tempo de trocar com a atacante de 3.",
+      "sha256": "9a2c7ef10fd2e3e2689b4f96218124a6e3a6abf8ca930454a6f8c11f4e723818"
+    },
+    {
+      "titulo": "Criança de Diamante",
+      "cartas": [
+        "Criança de Diamante"
+      ],
+      "aplicacao": "O bônus pode mudar a defesa no próprio combate. No exemplo oficial a Criança de 1 chega a 2 e troca com uma atacante de 2. Mantenha o requisito de comando da NVE impresso, sem deduzir uma ativação automática fora desse exemplo.",
+      "sha256": "f487507eb3fe385f3f04373f6e63c9889863c7b4b6f12523d6cccce5a5c78d11"
+    },
+    {
+      "titulo": "Muskkys, Esuriente",
+      "cartas": [
+        "Muskkys, Esuriente"
+      ],
+      "aplicacao": "Colocar Fome permite escolher também criatura do descarte ou Éther de qualquer jogador para ficar sob Esuriente. Fome criada por efeito não serve. Consulte additional_info para a preparação e o destino das cartas quando a fonte sai.",
+      "sha256": "018893883fdcbad7c30c41564a4ae7272107b44b183428cb452c052be4dacbff"
+    },
+    {
+      "titulo": "Fadas dos Fungos",
+      "cartas": [
+        "Fadas dos Fungos"
+      ],
+      "aplicacao": "Na entrada de uma Fada no seu lado, a Pilha descartada pode pertencer a qualquer jogador.",
+      "sha256": "b929547398db810b6678f3921257d489c62dc0d05fa0933bb05bd5df468713be"
+    },
+    {
+      "titulo": "Gato das Máscaras e o Gato dos Truques",
+      "cartas": [
+        "Gato das Máscaras",
+        "Gato dos Truques"
+      ],
+      "aplicacao": "O custo pode consumir Aplausos do lado rival ou do próprio. Preserve quantidade, frequência e janelas de cada Gato. Reavalie recursos disponíveis nos dois lados antes da Exibição.",
+      "sha256": "cf5d81b7010d1c86b043eef321317329ae409693fe092d3d548d46a05daa0b0c"
+    },
+    {
+      "titulo": "Lar dos Saltimbancos",
+      "cartas": [
+        "Lar dos Saltimbancos"
+      ],
+      "aplicacao": "Se o controlador acumular Aplausos em qualquer lado, todas as suas criaturas recebem +1, inclusive outras classes. Um evento de vários Aplausos dá +1 total. Não extrapole a duração nem o empilhamento de eventos separados.",
+      "sha256": "6049c1904047775af1b1ddb56975ce3a2696646e03baa7e31787a0ec34ed6f1c"
+    },
+    {
+      "titulo": "Muskkys, Kokedama",
+      "cartas": [
+        "Muskkys, Kokedama"
+      ],
+      "aplicacao": "O descarte do baralho também compra uma carta, assim como da mão ou do campo. O Especial dispensa estar ativo. Diferencie envio ao Éther de descarte.",
+      "sha256": "1f9c6fd0e87a05eb6328b66ab90fa9184ea3489b620a8b9b73304fa96632bbbe"
+    },
+    {
+      "titulo": "Kov, Rei do Vazio",
+      "cartas": [
+        "Kov, Rei do Vazio"
+      ],
+      "aplicacao": "O descarte exige Kov ativo para disparar seu Especial. Encerre a sequência ao retornar ao campo, sem repetir o ciclo pelo retorno.",
+      "sha256": "439fea898b02c00287e1eeb41e43e8e025d254b607a719f9a4bd3f0277b1a08e"
+    },
+    {
+      "titulo": "Tritão Campeão",
+      "cartas": [
+        "Tritão Campeão"
+      ],
+      "aplicacao": "Na entrada ativa aplique as sinergias antes de causar dano direto. Nos turnos seguintes do controlador, resolva logo após a compra, usando os PV atuais do Campeão. Bônus posteriores não aumentam o dano já resolvido. Não conte outra aplicação do Especial no combate.",
+      "sha256": "19c55fe83a31a692b4bcedc6e61ff2bfd01fb62b1cc418b0fc46f95a36dd208f"
+    },
+    {
+      "titulo": "Bosque Antese",
+      "cartas": [
+        "Bosque Antese"
+      ],
+      "aplicacao": "No lado do terreno, ganhe 1 PV por criatura que entra, inclusive em preparação, ativa ou de volta ao campo. Conte cada entrada em vez de limitar a uma cura por turno.",
+      "sha256": "81d8e452a329b910cfa3f74a71ea06bce3d7991f03f939dd4e20580d8250edce"
+    },
+    {
+      "titulo": "Fada Arteira",
+      "cartas": [
+        "Fada Arteira"
+      ],
+      "aplicacao": "Somente o controlador paga o descarte. Ele pode usar carta da própria mão ou do próprio campo.",
+      "sha256": "031d95dc448c89e7eb7e9aa8054224689bc37fdbdd24e1b045b7a15880f0dec7"
+    },
+    {
+      "titulo": "Pep",
+      "cartas": [
+        "Pep, Fada da Confusão"
+      ],
+      "aplicacao": "Depois de Pep entrar, outra Fada precisa entrar ativa do lado do controlador. Some cartas nos descartes dos dois jogadores para calcular o dano. A própria entrada de Pep não dispara o Especial.",
+      "sha256": "5a76a78ba085b0163cc2473febecea25168fdadfa87fe5044813b82a0b43176e"
+    },
+    {
+      "titulo": "Borboleta Etérea",
+      "cartas": [
+        "Borboleta Etéria"
+      ],
+      "aplicacao": "A proteção cobre combate. Efeitos e Especiais podem causar dano. Exceção explícita ao −1 do Pântano Sussurrante. Ainda é preciso garantir PV positivos à criatura de base zero.",
+      "sha256": "a05dd4e2e72d3698207f309507693c30a1a6a5c7a3d531b7d0720af3bcdbe866"
+    },
+    {
+      "titulo": "Pântano Sussurrante",
+      "cartas": [
+        "Pântano Sussurante"
+      ],
+      "aplicacao": "Aplique −1 na entrada de apenas uma criatura por turno no lado do terreno, inclusive se entrar em preparação. Verifique a exceção da Borboleta Etéria e a nota de retorno do Zumbi de Umbra.",
+      "sha256": "0f9db22baf56902ffaf7dde6b53634bd17b8edc9d0c600e707bfe8dd8903d86a"
+    },
+    {
+      "titulo": "Ogro Famélico",
+      "cartas": [
+        "Ogro Famélico"
+      ],
+      "aplicacao": "Com Fome e vizinhos dos dois lados, descarte ambos, mesmo em preparação. O total do bônus é +2. A Pilha criada pelo Ogro não é colocada para o gatilho de Esuriente.",
+      "sha256": "f0d46734e0846b8243c872cfc948af98e536cfd1a01ee7683578be25d8db17a4"
+    },
+    {
+      "titulo": "Naiá",
+      "cartas": [
+        "Naiá, Estrela das Águas",
+        "Vitória-Régia, Renasce"
+      ],
+      "aplicacao": "Prepare Vitória-Régia, mantenha Naiá na mão e Noite em qualquer lado antes de trazê-la. Com Noite, Vitória-Régia permanece e sustenta o ciclo. No turno do controlador, Naiá fica ativa e cura 1 PV. No rival, fica em preparação. Sem Noite entra ativa e não inicia o Especial.",
+      "sha256": "0cda06b97400af1980e9f60dc69a3b253b5fc8b6ae693b5fc571a5de3759d0bc"
+    },
+    {
+      "titulo": "Serpente de Brasa",
+      "cartas": [
+        "Serpente de Brasa"
+      ],
+      "aplicacao": "O −2 na última criatura colocada pelo oponente depende da aplicação efetiva de −1 no vizinho aliado da direita. Sem esse pagamento, o alvo rival não é afetado.",
+      "sha256": "6a5963f250f5bc106534ef1cd26fd0694b1a7c5a63a1b89c3f8d3e4371ab51e7"
+    },
+    {
+      "titulo": "Caminho Proibido",
+      "cartas": [
+        "Caminho Proibido"
+      ],
+      "aplicacao": "Adie o primeiro dano até o turno seguinte. Aplique na criatura de maior PV do lado do terreno. Se houver empate, quem tem o terreno escolhe entre as empatadas.",
+      "sha256": "a6faa5aebe8abd3db734c68d99085c512e44fbb7ef5fba1d0bf75eb46deb0c80"
+    },
+    {
+      "titulo": "Câmera de Contenção",
+      "cartas": [
+        "Câmara de Contenção"
+      ],
+      "aplicacao": "O ataque de uma criatura marcada com Toxina de qualquer lado dispara +1 só para os Tóxicos do lado do terreno. Verifique a marca na atacante, não apenas sua classe.",
+      "sha256": "1313f3561edd0b5899b33657fcc1768f4a5e74d64430c4545e87784a2581c64e"
+    },
+    {
+      "titulo": "Portal do Vazio",
+      "cartas": [
+        "Portal Do Vazio"
+      ],
+      "aplicacao": "Ao atacar ou passar, o controlador pode escolher uma criatura marcada de qualquer lado e enviá-la ao Éther. A ação é opcional mesmo com um alvo único. Não antecipe a remoção para antes do combate.",
+      "sha256": "82425e457a43d51418779b81abd6932c25817bba0d1bb3ba4d332b85ffe94ba2"
+    }
+  ]
+}
